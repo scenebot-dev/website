@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Video editor for screen recordings | Scenebot</title>
+    <meta name="description" content="Edit recordings without changing the original: auto-zoom on clicks, transitions, titles, local subtitles, and export to MP4 or GIF. Free for Windows." />
+    <link rel="canonical" href="https://scenebot.dev/video-editor.html" />
+    <meta property="og:site_name" content="Scenebot" />
+    <meta property="og:title" content="Video editor for screen recordings | Scenebot" />
+    <meta property="og:description" content="Edit recordings without changing the original: auto-zoom on clicks, transitions, titles, local subtitles, and export to MP4 or GIF. Free for Windows." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://scenebot.dev/video-editor.html" />
+    <meta property="og:image" content="https://scenebot.dev/assets/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f1f4f9" />
+    <link rel="icon" href="assets/icon.png" />
+    <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does editing change my recording?","acceptedAnswer":{"@type":"Answer","text":"No. The edit is saved beside the recording and applied when you export. You can export the same project with and without the edit."}},{"@type":"Question","name":"Which videos can I import?","acceptedAnswer":{"@type":"Answer","text":"MP4, MOV, WebM and MKV files in H.264, VP8, VP9 or AV1."}},{"@type":"Question","name":"Is the transcription really local?","acceptedAnswer":{"@type":"Answer","text":"Yes. It runs whisper.cpp on your computer. The first time, Scenebot asks before downloading the engine and a model, from 66 MB to 556 MB depending on the quality you choose."}},{"@type":"Question","name":"Can an AI agent edit a video?","acceptedAnswer":{"@type":"Answer","text":"Yes. Through MCP an agent reads and saves the same edit you make by hand, and an open editor shows its changes as they happen."}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Scenebot","item":"https://scenebot.dev/"},{"@type":"ListItem","position":2,"name":"Video editor","item":"https://scenebot.dev/video-editor.html"}]}</script>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="f7b0e318-70bd-424d-a22c-73d31cc3fffa" data-domains="scenebot.dev,www.scenebot.dev"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the content</a>
+
+    <header class="bar" id="bar">
+      <a class="brand" href="index.html" aria-label="Scenebot, home">
+        <img src="assets/icon.png" alt="" width="28" height="28" />
+        <span class="wordmark">Scene<span>bot</span></span>
+      </a>
+      <nav aria-label="Site">
+        <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mega">What it does</button>
+        <a href="mcp.html">Agents</a>
+        <a href="index.html#yours">Privacy</a>
+        <a href="https://github.com/scenebot-dev/scenebot">GitHub</a>
+      </nav>
+      <a class="button small" href="index.html#get">Get Scenebot</a>
+      <div class="mega" id="mega">
+        <div class="mega-group">
+          <p class="mega-title">What you make</p>
+          <ul>
+            <li><a href="product-demos.html"><strong>Product demos</strong><span>Your AI agent records your web app and makes the video again when it changes.</span></a></li>
+            <li><a href="podcast-video-editor.html"><strong>Interviews and podcasts</strong><span>Find the people, follow who you choose, and cut live in director mode.</span></a></li>
+            <li><a href="reels.html"><strong>Reels and shorts</strong><span>Short vertical clips out of a long video, never cut mid-sentence.</span></a></li>
+          </ul>
+        </div>
+        <div class="mega-group">
+          <p class="mega-title">The app</p>
+          <ul>
+            <li><a href="screen-recorder.html"><strong>Screen recorder</strong><span>A screen or a window, with a camera, that notes where you clicked.</span></a></li>
+            <li><a href="video-editor.html" aria-current="page"><strong>Video editor</strong><span>Auto-zoom, titles, transitions, subtitles and export. The recording is never changed.</span></a></li>
+            <li><a href="mcp.html"><strong>AI agents (MCP)</strong><span>The tools Claude and other agents get, and what they must ask you first.</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="hero-words">
+          <h1>Edit the video. The recording is never changed.</h1>
+          <p class="lede">Trim, cut, zoom, title and subtitle a recording while the preview shows what will come out. The edit is a small file beside the video, applied when you export, so you can always go back.</p>
+          <div class="actions">
+            <a class="button" href="index.html#get">Get Scenebot for Windows</a>
+            <a class="link" href="screen-recorder.html">How the recording is made</a>
+          </div>
+        </div>
+        <figure class="plate">
+          <img src="assets/shots/app-styles.webp" alt="The gallery of title styles in the editor, each tile drawn as it will look on the video" width="2160" height="1350" loading="eager" decoding="async" />
+          <figcaption>Title styles are picked by eye: each tile is the style itself.</figcaption>
+        </figure>
+      </section>
+
+      <section class="row">
+        <div class="words">
+          <h2>Cuts that join the way you choose</h2>
+          <p>Two handles set where the video starts and ends, and the scissors take a section out at the playhead. Each cut can stay a cut or become a dissolve, a slide, a wipe, a zoom or a blur.</p>
+          <ul class="points">
+            <li>The video stays exactly as long as with plain cuts, so subtitles and music do not move.</li>
+            <li>Speed from 0.5× to 4×, sound included.</li>
+            <li>Fade in from black and out to it.</li>
+            <li>Undo and redo go through every change, the corrections to subtitles included.</li>
+          </ul>
+        </div>
+        <figure class="plate">
+          <img src="assets/shots/transitions.webp" alt="A gallery of transitions for one cut: dissolve, through black, slides, wipes, zoom and blur" width="1440" height="900" loading="lazy" decoding="async" />
+          <figcaption>The transitions offered at a cut.</figcaption>
+        </figure>
+      </section>
+
+      <section class="row flip">
+        <div class="words">
+          <h2>Titles, shapes, pictures and sound</h2>
+          <p>A strip of tools beside the video adds a text, a rectangle, an arrow, a block to cover something, a picture, another video or music. Each gets a row under the timeline to say when it shows.</p>
+          <ul class="points">
+            <li>Fourteen looks for a title: label, banner, quote, neon, stamp, tape, ticket and more.</li>
+            <li>A cover before the video and an ending after it, as a title card or another video.</li>
+            <li>A background behind the video: a colour, a gradient or a picture.</li>
+            <li>Music with its own volume, and a voice-over read by a voice of your computer.</li>
+            <li>Templates save the look of one video to put on the next.</li>
+          </ul>
+        </div>
+        <figure class="plate">
+          <img src="assets/shots/app-editor.webp" alt="The editor with the camera moved in on a click of a recording" width="2160" height="1350" loading="lazy" decoding="async" />
+          <figcaption>The preview follows the camera as the export will.</figcaption>
+        </figure>
+      </section>
+
+      <section class="row">
+        <div class="words">
+          <h2>Subtitles made on your computer</h2>
+          <p>What is said is transcribed locally with Whisper: no sound is sent anywhere. Correct the text in a list, split and join lines, and drag them on the timeline.</p>
+          <ul class="points">
+            <li>Drawn plain or in any of the title looks, lighting up each word as it is said.</li>
+            <li>Cut the video from the text: take a line out, or all the long pauses at once.</li>
+            <li>Other languages: an agent can translate the subtitles and save each language with the project.</li>
+            <li>Export them as an SRT or WebVTT file as well.</li>
+          </ul>
+        </div>
+        <figure class="plate">
+          <img src="assets/shots/subtitles.webp" alt="A vertical video with a subtitle in which one word is highlighted, and the list of subtitle lines beside it" width="1440" height="900" loading="lazy" decoding="async" />
+          <figcaption>Subtitles that light up word by word, and the list to correct them in.</figcaption>
+        </figure>
+      </section>
+
+      <section class="row flip">
+        <div class="words">
+          <h2>Export for where it is going</h2>
+          <p>Pick a destination and Scenebot fills in the rest, or choose each setting yourself.</p>
+          <ul class="points">
+            <li>MP4 in H.264, which plays everywhere, or HEVC for smaller files; or a looping GIF.</li>
+            <li>Four levels of quality, the resolution and the frame rate.</li>
+            <li>The whole video, a part of it, or each named clip as a file of its own.</li>
+            <li>An export runs in the background while you go on working.</li>
+          </ul>
+        </div>
+        <figure class="plate">
+          <img src="assets/shots/export.webp" alt="The export menu of the editor with resolution, quality, frames per second and codec" width="1440" height="900" loading="lazy" decoding="async" />
+          <figcaption>The export menu.</figcaption>
+        </figure>
+      </section>
+
+      <section class="faq">
+        <h2>Questions people ask</h2>
+        <dl>
+          <div><dt>Does editing change my recording?</dt><dd>No. The edit is saved beside the recording and applied when you export. You can export the same project with and without the edit.</dd></div>
+          <div><dt>Which videos can I import?</dt><dd>MP4, MOV, WebM and MKV files in H.264, VP8, VP9 or AV1.</dd></div>
+          <div><dt>Is the transcription really local?</dt><dd>Yes. It runs whisper.cpp on your computer. The first time, Scenebot asks before downloading the engine and a model, from 66 MB to 556 MB depending on the quality you choose.</dd></div>
+          <div><dt>Can an AI agent edit a video?</dt><dd>Yes. Through MCP an agent reads and saves the same edit you make by hand, and an open editor shows its changes as they happen.</dd></div>
+        </dl>
+      </section>
+
+      <section class="more">
+        <h2>Goes well with</h2>
+        <ul>
+          <li><a href="screen-recorder.html"><strong>Screen recorder</strong><span>A screen or a window, with a camera, that notes where you clicked.</span></a></li>
+          <li><a href="reels.html"><strong>Reels and shorts</strong><span>Short vertical clips out of a long video, never cut mid-sentence.</span></a></li>
+          <li><a href="podcast-video-editor.html"><strong>Interviews and podcasts</strong><span>Find the people, follow who you choose, and cut live in director mode.</span></a></li>
+        </ul>
+      </section>
+
+      <section class="get">
+        <h2>Get Scenebot</h2>
+        <p>Scenebot is in early development. It runs on Windows 10 and 11 today, and a macOS version is being worked on. It is free software: no account, no watermark, and nothing about you is sent anywhere.</p>
+        <div class="actions">
+          <a class="button" href="https://github.com/scenebot-dev/scenebot/releases/latest">Download for Windows</a>
+          <a class="link" href="https://github.com/scenebot-dev/scenebot">Source on GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-top">
+        <span class="wordmark">Scene<span>bot</span></span>
+        <span>Free software under the AGPL-3.0.</span>
+      </div>
+      <nav class="foot-links" aria-label="All pages">
+        <a href="product-demos.html">Product demos</a>
+        <a href="podcast-video-editor.html">Interviews and podcasts</a>
+        <a href="reels.html">Reels and shorts</a>
+        <a href="screen-recorder.html">Screen recorder</a>
+        <a href="video-editor.html">Video editor</a>
+        <a href="mcp.html">AI agents (MCP)</a>
+        <a href="https://github.com/scenebot-dev/scenebot">GitHub</a>
+        <a href="https://github.com/scenebot-dev/scenebot/issues/new/choose">Send feedback</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+# Scenebot
+
+> A screen recorder and video editor for Windows that AI agents drive over MCP: demo videos of your app, made by your AI agent. Free software (AGPL-3.0); everything runs on the user's computer.
+
+## Pages
+
+- [Product demos](https://scenebot.dev/product-demos.html): Your AI agent records your web app in a browser of its own, zooms in on every click and exports the video. When the app changes, it makes the demo again.
+- [Screen recorder](https://scenebot.dev/screen-recorder.html): A free screen recorder for Windows that notes where you clicked, so the video zooms in on each click. Screen, window, sound and camera. No watermark.
+- [Video editor](https://scenebot.dev/video-editor.html): Edit recordings without changing the original: auto-zoom on clicks, transitions, titles, local subtitles, and export to MP4 or GIF. Free for Windows.
+- [Interviews and podcasts](https://scenebot.dev/podcast-video-editor.html): Edit an interview or video podcast on your computer: Scenebot finds the people, the frame follows who you choose, and you cut live with the number keys.
+- [Reels and shorts](https://scenebot.dev/reels.html): Make vertical reels out of a long video on your own computer: clips that begin and end on a sentence, framed on the people, with word-by-word subtitles.
+- [AI agents (MCP)](https://scenebot.dev/mcp.html): Scenebot runs an MCP server on your computer, so Claude and other AI agents can record, edit and export videos. Anything on your screen asks you first.
+
+## Source
+
+- [Repository](https://github.com/scenebot-dev/scenebot)

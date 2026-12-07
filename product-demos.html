@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Product demo videos made by your AI agent | Scenebot</title>
+    <meta name="description" content="Your AI agent records your web app in a browser of its own, zooms in on every click and exports the video. When the app changes, it makes the demo again." />
+    <link rel="canonical" href="https://scenebot.dev/product-demos.html" />
+    <meta property="og:site_name" content="Scenebot" />
+    <meta property="og:title" content="Product demo videos made by your AI agent | Scenebot" />
+    <meta property="og:description" content="Your AI agent records your web app in a browser of its own, zooms in on every click and exports the video. When the app changes, it makes the demo again." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://scenebot.dev/product-demos.html" />
+    <meta property="og:image" content="https://scenebot.dev/assets/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f1f4f9" />
+    <link rel="icon" href="assets/icon.png" />
+    <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does it record my screen?","acceptedAnswer":{"@type":"Answer","text":"Not for a web demo. The steps are played in a separate browser window and only that page is recorded. Desktop scripts and ordinary recordings do record the screen, and an agent has to ask you before it starts one."}},{"@type":"Question","name":"Which AI agents can use it?","acceptedAnswer":{"@type":"Answer","text":"Any client that speaks the Model Context Protocol (MCP): Claude Code, Claude Desktop and others. Scenebot runs the MCP server on your own computer."}},{"@type":"Question","name":"Can I make a demo without an agent?","acceptedAnswer":{"@type":"Answer","text":"Yes. Write the steps in a demo file and run it with the --demo option, or record the app yourself with the screen recorder and edit it by hand."}},{"@type":"Question","name":"My app needs a login. Does that work?","acceptedAnswer":{"@type":"Answer","text":"Each run starts from a clean browser with no cookies, so signing in has to be one of the steps. Use an account made for demos, on staging, since what is typed shows in the video."}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Scenebot","item":"https://scenebot.dev/"},{"@type":"ListItem","position":2,"name":"Product demos","item":"https://scenebot.dev/product-demos.html"}]}</script>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="f7b0e318-70bd-424d-a22c-73d31cc3fffa" data-domains="scenebot.dev,www.scenebot.dev"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the content</a>
+
+    <header class="bar" id="bar">
+      <a class="brand" href="index.html" aria-label="Scenebot, home">
+        <img src="assets/icon.png" alt="" width="28" height="28" />
+        <span class="wordmark">Scene<span>bot</span></span>
+      </a>
+      <nav aria-label="Site">
+        <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mega">What it does</button>
+        <a href="mcp.html">Agents</a>
+        <a href="index.html#yours">Privacy</a>
+        <a href="https://github.com/scenebot-dev/scenebot">GitHub</a>
+      </nav>
+      <a class="button small" href="index.html#get">Get Scenebot</a>
+      <div class="mega" id="mega">
+        <div class="mega-group">
+          <p class="mega-title">What you make</p>
+          <ul>
+            <li><a href="product-demos.html" aria-current="page"><strong>Product demos</strong><span>Your AI agent records your web app and makes the video again when it changes.</span></a></li>
+            <li><a href="podcast-video-editor.html"><strong>Interviews and podcasts</strong><span>Find the people, follow who you choose, and cut live in director mode.</span></a></li>
+            <li><a href="reels.html"><strong>Reels and shorts</strong><span>Short vertical clips out of a long video, never cut mid-sentence.</span></a></li>
+          </ul>
+        </div>
+        <div class="mega-group">
+          <p class="mega-title">The app</p>
+          <ul>
+            <li><a href="screen-recorder.html"><strong>Screen recorder</strong><span>A screen or a window, with a camera, that notes where you clicked.</span></a></li>
+            <li><a href="video-editor.html"><strong>Video editor</strong><span>Auto-zoom, titles, transitions, subtitles and export. The recording is never changed.</span></a></li>
+            <li><a href="mcp.html"><strong>AI agents (MCP)</strong><span>The tools Claude and other agents get, and what they must ask you first.</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="hero-words">
+          <h1>Product demos your AI agent records for you.</h1>
+          <p class="lede">Say what to show. Scenebot plays the steps in a browser of its own, moves the camera in on every click and hands back the video. When the interface changes, the same steps make the demo again.</p>
+          <div class="actions">
+            <a class="button" href="index.html#get">Get Scenebot for Windows</a>
+            <a class="link" href="mcp.html">How an agent connects</a>
+          </div>
+        </div>
+        <figure class="plate">
+          <video src="assets/demo.mp4" poster="assets/demo-poster.jpg" autoplay muted loop playsinline controls preload="metadata" width="1280" height="720" aria-label="A nine-second demo: a form is filled in to create a workspace, and the camera moves in on each click"></video>
+          <figcaption>Made by Scenebot from nine steps, of a made-up app. Nothing in it was edited by hand.</figcaption>
+        </figure>
+      </section>
+
+      <section class="row">
+        <div class="words">
+          <h2>Recorded in a browser of its own</h2>
+          <p>A web script is a list of steps: go here, click this, type that, wait for this to show. Scenebot plays them in its own browser window and records only the page, so your desktop, your notifications and your other tabs are never in the video.</p>
+          <ul class="points">
+            <li>A pointer glides to each target, so the viewer sees where the click is going.</li>
+            <li>Every run starts from a clean profile, with no cookies and no logins of yours: a demo that signs in does it as one of its steps.</li>
+            <li>It uses the Edge or Chrome already on the computer. No browser is downloaded.</li>
+            <li>If a step fails, you are told which one, and the video up to there is kept.</li>
+          </ul>
+        </div>
+        <figure class="plate">
+          <img src="assets/shots/app-editor.webp" alt="The Scenebot editor on a recorded web form, the camera moved in on the button that was just clicked" width="2160" height="1350" loading="lazy" decoding="async" />
+          <figcaption>What a web script leaves: a project, open in the editor.</figcaption>
+        </figure>
+      </section>
+
+      <section class="row flip">
+        <div class="words">
+          <h2>The camera follows every click</h2>
+          <p>A demo recorded by a script starts with auto-zoom on: the camera moves in on each click and typed field, pans between targets that are close together and pulls back when the page scrolls or changes.</p>
+          <ul class="points">
+            <li>Set how far in and how fast, for the whole video or for one click.</li>
+            <li>Mark clicks with a ripple, a flash or a spot.</li>
+            <li>Put the video on a background with rounded corners and a shadow.</li>
+            <li>Add a voice-over read by a voice of your computer, and titles in fourteen styles.</li>
+            <li>Save the look as a template so every demo of the product matches.</li>
+          </ul>
+        </div>
+        <figure class="plate">
+          <img src="assets/shots/export.webp" alt="The editor with the demo on a blue gradient background and the export menu open" width="1440" height="900" loading="lazy" decoding="async" />
+          <figcaption>The same recording on a background, ready to export.</figcaption>
+        </figure>
+      </section>
+
+      <section class="again-row">
+        <div class="words">
+          <h2>When the app changes, make the video again</h2>
+          <p>A demo goes out of date the day the interface changes. Keep the steps, the edit and the export in one file, and Scenebot makes the whole video from it with one command, with no window and nothing to click.</p>
+          <ul class="points">
+            <li>It ends with an exit code and prints the result as JSON, so it fits in a script or a scheduled job on a Windows machine.</li>
+            <li>It only plays web scripts, never your screen: that is what lets it run without asking.</li>
+            <li>The project it makes is in your library like any other, to open and adjust.</li>
+          </ul>
+        </div>
+        <div class="file">
+          <pre><code>{
+  &quot;title&quot;: &quot;Create a workspace&quot;,
+  &quot;script&quot;: {
+    &quot;steps&quot;: [
+      { &quot;action&quot;: &quot;goto&quot;, &quot;url&quot;: &quot;https://staging.your-app.example/workspaces/new&quot; },
+      { &quot;action&quot;: &quot;type&quot;, &quot;selector&quot;: &quot;#name&quot;, &quot;text&quot;: &quot;Design team&quot; },
+      { &quot;action&quot;: &quot;click&quot;, &quot;selector&quot;: &quot;[data-plan=\&quot;Team\&quot;]&quot; },
+      { &quot;action&quot;: &quot;click&quot;, &quot;selector&quot;: &quot;#create&quot; },
+      { &quot;action&quot;: &quot;wait_for&quot;, &quot;selector&quot;: &quot;text=Workspace ready&quot; }
+    ]
+  },
+  &quot;edit&quot;: { &quot;autoZoom&quot;: true, &quot;clickEffect&quot;: &quot;ripple&quot; },
+  &quot;voiceover&quot;: [{ &quot;text&quot;: &quot;Name the workspace and pick a plan.&quot;, &quot;at&quot;: 0.2 }],
+  &quot;export&quot;: { &quot;format&quot;: &quot;mp4&quot; }
+}</code></pre>
+          <pre class="command"><code>Scenebot.exe --demo create-workspace.json --out create-workspace.mp4</code></pre>
+          <p class="fine">A demo file: the steps, the edit, what a voice says and how to export.</p>
+        </div>
+      </section>
+
+      <section class="plain">
+        <div class="words">
+          <h2>For apps that are not on the web</h2>
+          <p>A desktop script plays its steps with the real mouse and keyboard while Scenebot records the screen. Because it acts on your actual desktop, it is the one kind of script that is never run without you.</p>
+          <ul class="points">
+            <li>You see the full list of steps before every run, and decide.</li>
+            <li>Esc stops it at once.</li>
+            <li>Windows only for now.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="faq">
+        <h2>Questions people ask</h2>
+        <dl>
+          <div><dt>Does it record my screen?</dt><dd>Not for a web demo. The steps are played in a separate browser window and only that page is recorded. Desktop scripts and ordinary recordings do record the screen, and an agent has to ask you before it starts one.</dd></div>
+          <div><dt>Which AI agents can use it?</dt><dd>Any client that speaks the Model Context Protocol (MCP): Claude Code, Claude Desktop and others. Scenebot runs the MCP server on your own computer.</dd></div>
+          <div><dt>Can I make a demo without an agent?</dt><dd>Yes. Write the steps in a demo file and run it with the --demo option, or record the app yourself with the screen recorder and edit it by hand.</dd></div>
+          <div><dt>My app needs a login. Does that work?</dt><dd>Each run starts from a clean browser with no cookies, so signing in has to be one of the steps. Use an account made for demos, on staging, since what is typed shows in the video.</dd></div>
+        </dl>
+      </section>
+
+      <section class="more">
+        <h2>Goes well with</h2>
+        <ul>
+          <li><a href="mcp.html"><strong>AI agents (MCP)</strong><span>The tools Claude and other agents get, and what they must ask you first.</span></a></li>
+          <li><a href="video-editor.html"><strong>Video editor</strong><span>Auto-zoom, titles, transitions, subtitles and export. The recording is never changed.</span></a></li>
+          <li><a href="screen-recorder.html"><strong>Screen recorder</strong><span>A screen or a window, with a camera, that notes where you clicked.</span></a></li>
+        </ul>
+      </section>
+
+      <section class="get">
+        <h2>Get Scenebot</h2>
+        <p>Scenebot is in early development. It runs on Windows 10 and 11 today, and a macOS version is being worked on. It is free software: no account, no watermark, and nothing about you is sent anywhere.</p>
+        <div class="actions">
+          <a class="button" href="https://github.com/scenebot-dev/scenebot/releases/latest">Download for Windows</a>
+          <a class="link" href="https://github.com/scenebot-dev/scenebot">Source on GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-top">
+        <span class="wordmark">Scene<span>bot</span></span>
+        <span>Free software under the AGPL-3.0.</span>
+      </div>
+      <nav class="foot-links" aria-label="All pages">
+        <a href="product-demos.html">Product demos</a>
+        <a href="podcast-video-editor.html">Interviews and podcasts</a>
+        <a href="reels.html">Reels and shorts</a>
+        <a href="screen-recorder.html">Screen recorder</a>
+        <a href="video-editor.html">Video editor</a>
+        <a href="mcp.html">AI agents (MCP)</a>
+        <a href="https://github.com/scenebot-dev/scenebot">GitHub</a>
+        <a href="https://github.com/scenebot-dev/scenebot/issues/new/choose">Send feedback</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

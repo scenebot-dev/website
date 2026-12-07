@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Podcast video editor with director mode | Scenebot</title>
+    <meta name="description" content="Edit an interview or video podcast on your computer: Scenebot finds the people, the frame follows who you choose, and you cut live with the number keys." />
+    <link rel="canonical" href="https://scenebot.dev/podcast-video-editor.html" />
+    <meta property="og:site_name" content="Scenebot" />
+    <meta property="og:title" content="Podcast video editor with director mode | Scenebot" />
+    <meta property="og:description" content="Edit an interview or video podcast on your computer: Scenebot finds the people, the frame follows who you choose, and you cut live with the number keys." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://scenebot.dev/podcast-video-editor.html" />
+    <meta property="og:image" content="https://scenebot.dev/assets/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f1f4f9" />
+    <link rel="icon" href="assets/icon.png" />
+    <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is my footage uploaded to find the faces?","acceptedAnswer":{"@type":"Answer","text":"No. Finding people runs on your computer with models that ship with Scenebot. Nothing is downloaded or sent for it."}},{"@type":"Question","name":"Does it know who is speaking?","acceptedAnswer":{"@type":"Answer","text":"It guesses, from whose mouth moves while there is a voice. On the one real interview it was measured on, it was right about three quarters of the time. Treat it as a first cut and correct it."}},{"@type":"Question","name":"What if it takes one person for two?","acceptedAnswer":{"@type":"Answer","text":"Say so: the menu beside each person joins them with another, removes them, or marks one stretch as \"not them\". You can also point at the faces that matter and have only those people looked for."}},{"@type":"Question","name":"Can I record the interview with Scenebot?","acceptedAnswer":{"@type":"Answer","text":"You can record a screen or a window, for example a video call, with a camera alongside. For footage from cameras, import the files."}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Scenebot","item":"https://scenebot.dev/"},{"@type":"ListItem","position":2,"name":"Interviews and podcasts","item":"https://scenebot.dev/podcast-video-editor.html"}]}</script>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="f7b0e318-70bd-424d-a22c-73d31cc3fffa" data-domains="scenebot.dev,www.scenebot.dev"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the content</a>
+
+    <header class="bar" id="bar">
+      <a class="brand" href="index.html" aria-label="Scenebot, home">
+        <img src="assets/icon.png" alt="" width="28" height="28" />
+        <span class="wordmark">Scene<span>bot</span></span>
+      </a>
+      <nav aria-label="Site">
+        <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mega">What it does</button>
+        <a href="mcp.html">Agents</a>
+        <a href="index.html#yours">Privacy</a>
+        <a href="https://github.com/scenebot-dev/scenebot">GitHub</a>
+      </nav>
+      <a class="button small" href="index.html#get">Get Scenebot</a>
+      <div class="mega" id="mega">
+        <div class="mega-group">
+          <p class="mega-title">What you make</p>
+          <ul>
+            <li><a href="product-demos.html"><strong>Product demos</strong><span>Your AI agent records your web app and makes the video again when it changes.</span></a></li>
+            <li><a href="podcast-video-editor.html" aria-current="page"><strong>Interviews and podcasts</strong><span>Find the people, follow who you choose, and cut live in director mode.</span></a></li>
+            <li><a href="reels.html"><strong>Reels and shorts</strong><span>Short vertical clips out of a long video, never cut mid-sentence.</span></a></li>
+          </ul>
+        </div>
+        <div class="mega-group">
+          <p class="mega-title">The app</p>
+          <ul>
+            <li><a href="screen-recorder.html"><strong>Screen recorder</strong><span>A screen or a window, with a camera, that notes where you clicked.</span></a></li>
+            <li><a href="video-editor.html"><strong>Video editor</strong><span>Auto-zoom, titles, transitions, subtitles and export. The recording is never changed.</span></a></li>
+            <li><a href="mcp.html"><strong>AI agents (MCP)</strong><span>The tools Claude and other agents get, and what they must ask you first.</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="hero-words">
+          <h1>Cut an interview like a live programme.</h1>
+          <p class="lede">Scenebot finds the people in a video. Play it and press a number to cut to each one, as a director does; what you cut while it plays becomes the edit. Everything runs on your computer.</p>
+          <div class="actions">
+            <a class="button" href="index.html#get">Get Scenebot for Windows</a>
+            <a class="link" href="reels.html">Make reels out of it</a>
+          </div>
+        </div>
+        <figure class="plate">
+          <video src="assets/director.mp4" poster="assets/director-poster.jpg" autoplay muted loop playsinline controls preload="metadata" width="1440" height="900" aria-label="Director mode: the recording with a box on each face, a small camera for each person and the vertical result, cut between two people and a split screen while it plays"></video>
+          <figcaption>Director mode on a vertical video: the keys 2, 1 and T cut between the two people and both together. Stock footage.</figcaption>
+        </figure>
+      </section>
+
+      <section class="row">
+        <div class="words">
+          <h2>It finds the people</h2>
+          <p>Give the video another shape (9:16, 1:1, 4:5) and press "Find people". Each person found gets a picture, a name you can change and a row on the timeline with the stretches in which the frame is on them.</p>
+          <ul class="points">
+            <li>The frame cuts to a person and then moves only when they do.</li>
+            <li>Two or three people can share the frame: stacked in a vertical video, side by side in a wide one.</li>
+            <li>Place each person in their part by dragging, and bring them closer with a slider.</li>
+            <li>The models that find and tell faces apart come with the app. Nothing is uploaded, and what a face reads like is never written to a file.</li>
+          </ul>
+        </div>
+        <figure class="plate">
+          <img src="assets/shots/people.webp" alt="A vertical video split between the two people of an interview, with a row for each on the timeline" width="1440" height="900" loading="lazy" decoding="async" />
+          <figcaption>A split screen, and each person's stretches on the timeline.</figcaption>
+        </figure>
+      </section>
+
+      <section class="plain">
+        <div class="words">
+          <h2>Director mode</h2>
+          <p>One screen shows the whole recording with a box on each face, a camera on each person and the result. Play, and cut with the keys.</p>
+          <ul class="points">
+            <li>A number cuts to that person, T to those ticked together, 0 to the whole picture.</li>
+            <li>What you cut while it plays replaces what was there, up to where you pause, as one step you can undo.</li>
+            <li>"Auto cut" makes a first cut from who seems to be speaking. It is a guess from whose mouth moves while there is a voice: on the interview it was measured on it was right about three quarters of the time, so correct it on the timeline.</li>
+            <li>Back in the editor, each shot can be fine-tuned.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="plain">
+        <div class="words">
+          <h2>More than one camera</h2>
+          <p>Add the videos of other cameras that filmed the same moment, a second camera or a phone. Scenebot lines each one up with the recording by their sound.</p>
+          <ul class="points">
+            <li>Each camera has a key in director mode and a row on the timeline.</li>
+            <li>Cameras can dissolve into each other instead of cutting.</li>
+            <li>"Cut by sound" does the cutting when each camera recorded its own microphone: each shows while its sound is the loudest.</li>
+            <li>A wide camera in a vertical video is cropped around the person it films.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="row flip">
+        <div class="words">
+          <h2>What is said, on the video</h2>
+          <p>The conversation is transcribed on your computer and shown as subtitles you can correct, in a style of your choice.</p>
+          <ul class="points">
+            <li>Words light up as they are said.</li>
+            <li>Cut the pauses, or a whole answer, from the text.</li>
+            <li>With a bucket of your own connected, each export gets a page to share it by, with the transcript to read and search.</li>
+          </ul>
+        </div>
+        <figure class="plate">
+          <img src="assets/shots/subtitles.webp" alt="A vertical video of a person speaking with a highlighted subtitle" width="1440" height="900" loading="lazy" decoding="async" />
+          <figcaption>Subtitles in the "marker" look.</figcaption>
+        </figure>
+      </section>
+
+      <section class="faq">
+        <h2>Questions people ask</h2>
+        <dl>
+          <div><dt>Is my footage uploaded to find the faces?</dt><dd>No. Finding people runs on your computer with models that ship with Scenebot. Nothing is downloaded or sent for it.</dd></div>
+          <div><dt>Does it know who is speaking?</dt><dd>It guesses, from whose mouth moves while there is a voice. On the one real interview it was measured on, it was right about three quarters of the time. Treat it as a first cut and correct it.</dd></div>
+          <div><dt>What if it takes one person for two?</dt><dd>Say so: the menu beside each person joins them with another, removes them, or marks one stretch as "not them". You can also point at the faces that matter and have only those people looked for.</dd></div>
+          <div><dt>Can I record the interview with Scenebot?</dt><dd>You can record a screen or a window, for example a video call, with a camera alongside. For footage from cameras, import the files.</dd></div>
+        </dl>
+      </section>
+
+      <section class="more">
+        <h2>Goes well with</h2>
+        <ul>
+          <li><a href="reels.html"><strong>Reels and shorts</strong><span>Short vertical clips out of a long video, never cut mid-sentence.</span></a></li>
+          <li><a href="video-editor.html"><strong>Video editor</strong><span>Auto-zoom, titles, transitions, subtitles and export. The recording is never changed.</span></a></li>
+          <li><a href="mcp.html"><strong>AI agents (MCP)</strong><span>The tools Claude and other agents get, and what they must ask you first.</span></a></li>
+        </ul>
+      </section>
+
+      <section class="get">
+        <h2>Get Scenebot</h2>
+        <p>Scenebot is in early development. It runs on Windows 10 and 11 today, and a macOS version is being worked on. It is free software: no account, no watermark, and nothing about you is sent anywhere.</p>
+        <div class="actions">
+          <a class="button" href="https://github.com/scenebot-dev/scenebot/releases/latest">Download for Windows</a>
+          <a class="link" href="https://github.com/scenebot-dev/scenebot">Source on GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-top">
+        <span class="wordmark">Scene<span>bot</span></span>
+        <span>Free software under the AGPL-3.0.</span>
+      </div>
+      <nav class="foot-links" aria-label="All pages">
+        <a href="product-demos.html">Product demos</a>
+        <a href="podcast-video-editor.html">Interviews and podcasts</a>
+        <a href="reels.html">Reels and shorts</a>
+        <a href="screen-recorder.html">Screen recorder</a>
+        <a href="video-editor.html">Video editor</a>
+        <a href="mcp.html">AI agents (MCP)</a>
+        <a href="https://github.com/scenebot-dev/scenebot">GitHub</a>
+        <a href="https://github.com/scenebot-dev/scenebot/issues/new/choose">Send feedback</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Screen recorder with auto-zoom on your clicks | Scenebot</title>
+    <meta name="description" content="A free screen recorder for Windows that notes where you clicked, so the video zooms in on each click. Screen, window, sound and camera. No watermark." />
+    <link rel="canonical" href="https://scenebot.dev/screen-recorder.html" />
+    <meta property="og:site_name" content="Scenebot" />
+    <meta property="og:title" content="Screen recorder with auto-zoom on your clicks | Scenebot" />
+    <meta property="og:description" content="A free screen recorder for Windows that notes where you clicked, so the video zooms in on each click. Screen, window, sound and camera. No watermark." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://scenebot.dev/screen-recorder.html" />
+    <meta property="og:image" content="https://scenebot.dev/assets/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f1f4f9" />
+    <link rel="icon" href="assets/icon.png" />
+    <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is there a watermark or a time limit?","acceptedAnswer":{"@type":"Answer","text":"No. Scenebot is free software under the AGPL-3.0, and it needs no account."}},{"@type":"Question","name":"Does it record what I type?","acceptedAnswer":{"@type":"Answer","text":"No. Click tracking keeps only when and where you clicked and where the pointer was. Shortcuts are noted only if you tick \"Show shortcuts\", and then only combinations such as Ctrl+S, never ordinary typing."}},{"@type":"Question","name":"Does it work on a Mac?","acceptedAnswer":{"@type":"Answer","text":"Not yet. Scenebot runs on Windows 10 and 11 today; a macOS version is being worked on."}},{"@type":"Question","name":"Can an AI agent start a recording?","acceptedAnswer":{"@type":"Answer","text":"Yes, through MCP, and it has to ask you first. You can allow one agent for an hour; never all agents, and never for good."}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Scenebot","item":"https://scenebot.dev/"},{"@type":"ListItem","position":2,"name":"Screen recorder","item":"https://scenebot.dev/screen-recorder.html"}]}</script>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="f7b0e318-70bd-424d-a22c-73d31cc3fffa" data-domains="scenebot.dev,www.scenebot.dev"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the content</a>
+
+    <header class="bar" id="bar">
+      <a class="brand" href="index.html" aria-label="Scenebot, home">
+        <img src="assets/icon.png" alt="" width="28" height="28" />
+        <span class="wordmark">Scene<span>bot</span></span>
+      </a>
+      <nav aria-label="Site">
+        <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mega">What it does</button>
+        <a href="mcp.html">Agents</a>
+        <a href="index.html#yours">Privacy</a>
+        <a href="https://github.com/scenebot-dev/scenebot">GitHub</a>
+      </nav>
+      <a class="button small" href="index.html#get">Get Scenebot</a>
+      <div class="mega" id="mega">
+        <div class="mega-group">
+          <p class="mega-title">What you make</p>
+          <ul>
+            <li><a href="product-demos.html"><strong>Product demos</strong><span>Your AI agent records your web app and makes the video again when it changes.</span></a></li>
+            <li><a href="podcast-video-editor.html"><strong>Interviews and podcasts</strong><span>Find the people, follow who you choose, and cut live in director mode.</span></a></li>
+            <li><a href="reels.html"><strong>Reels and shorts</strong><span>Short vertical clips out of a long video, never cut mid-sentence.</span></a></li>
+          </ul>
+        </div>
+        <div class="mega-group">
+          <p class="mega-title">The app</p>
+          <ul>
+            <li><a href="screen-recorder.html" aria-current="page"><strong>Screen recorder</strong><span>A screen or a window, with a camera, that notes where you clicked.</span></a></li>
+            <li><a href="video-editor.html"><strong>Video editor</strong><span>Auto-zoom, titles, transitions, subtitles and export. The recording is never changed.</span></a></li>
+            <li><a href="mcp.html"><strong>AI agents (MCP)</strong><span>The tools Claude and other agents get, and what they must ask you first.</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="hero-words">
+          <h1>A screen recorder that remembers where you clicked.</h1>
+          <p class="lede">Record a screen or a window with its sound, your microphone and a camera. Scenebot notes each click and where the pointer went, so afterwards the camera can move in on what you were doing.</p>
+          <div class="actions">
+            <a class="button" href="index.html#get">Get Scenebot for Windows</a>
+            <a class="link" href="video-editor.html">What you can do with the recording</a>
+          </div>
+        </div>
+        <figure class="plate">
+          <img src="assets/shots/app-editor.webp" alt="The editor on a recording, the camera moved in on a click that is marked with a ring" width="2160" height="1350" loading="eager" decoding="async" />
+          <figcaption>Auto-zoom on a click, worked out from the recording itself.</figcaption>
+        </figure>
+      </section>
+
+      <section class="plain">
+        <div class="words">
+          <h2>What it records</h2>
+          <p>Choose a screen or one window, and what goes with it. The recording is saved as it is and never rewritten: every edit is applied when you export.</p>
+          <ul class="points">
+            <li>The sound of the computer, in stereo, and your microphone.</li>
+            <li>A camera recorded alongside: shown in a round picture in a corner, or kept as a second camera to cut to.</li>
+            <li>Pause and resume; the paused stretch is not in the video.</li>
+            <li>Shortcuts that work from any app: Ctrl+Shift+F9 starts and stops, Ctrl+Shift+F10 pauses.</li>
+            <li>A countdown before it starts, gone before the capture begins.</li>
+            <li>Scenebot keeps its own windows out of the recording.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="row flip">
+        <div class="words">
+          <h2>Clicks, pointer and shortcuts</h2>
+          <p>While it records, Scenebot keeps the time and place of each click and the path of the pointer. That is what the editor uses afterwards.</p>
+          <ul class="points">
+            <li>Auto-zoom moves the camera in on each click; you tune or turn off each one.</li>
+            <li>Draw a bigger pointer, a highlight or a ring over the recorded one, and smooth its path.</li>
+            <li>With "Show shortcuts" ticked, the shortcuts you press (Ctrl+S, Alt+Tab, F5) appear on the video.</li>
+            <li>What you type is never noted: letters, digits and Enter alone are not looked at as shortcuts and reach no file.</li>
+          </ul>
+        </div>
+        <figure class="plate">
+          <img src="assets/shots/transitions.webp" alt="The editor with a recording on a background and a gallery of transitions open at a cut" width="1440" height="900" loading="lazy" decoding="async" />
+          <figcaption>A recording in the editor: a cut, and how it joins what follows.</figcaption>
+        </figure>
+      </section>
+
+      <section class="row">
+        <div class="words">
+          <h2>Kept as plain folders</h2>
+          <p>A project is a folder with the recording, a small file that describes it and its exports. Open it, copy it, back it up.</p>
+          <ul class="points">
+            <li>A video and the versions made from it stay together, with tags and a search box.</li>
+            <li>Bring in a video you already have: MP4, MOV, WebM or MKV.</li>
+            <li>A recording survives the app closing, and one cut short by a crash is restored at the next start.</li>
+          </ul>
+        </div>
+        <figure class="plate">
+          <img src="assets/shots/projects.webp" alt="The projects window: cards of recordings with tags, a search box and versions of the same video" width="1440" height="540" loading="lazy" decoding="async" />
+          <figcaption>The projects window.</figcaption>
+        </figure>
+      </section>
+
+      <section class="plain">
+        <div class="words">
+          <h2>Cleaner sound</h2>
+          <p>The recording's own sound can be cleaned at export: the hum taken out, the noise turned down and the level evened out. A button plays eight seconds of the result before you decide.</p>
+          <ul class="points">
+            <li>Only the recording's sound is touched, never music or a voice-over.</li>
+            <li>"Cut the pauses" and "Cut the fillers" shorten a take from its transcript.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="faq">
+        <h2>Questions people ask</h2>
+        <dl>
+          <div><dt>Is there a watermark or a time limit?</dt><dd>No. Scenebot is free software under the AGPL-3.0, and it needs no account.</dd></div>
+          <div><dt>Does it record what I type?</dt><dd>No. Click tracking keeps only when and where you clicked and where the pointer was. Shortcuts are noted only if you tick "Show shortcuts", and then only combinations such as Ctrl+S, never ordinary typing.</dd></div>
+          <div><dt>Does it work on a Mac?</dt><dd>Not yet. Scenebot runs on Windows 10 and 11 today; a macOS version is being worked on.</dd></div>
+          <div><dt>Can an AI agent start a recording?</dt><dd>Yes, through MCP, and it has to ask you first. You can allow one agent for an hour; never all agents, and never for good.</dd></div>
+        </dl>
+      </section>
+
+      <section class="more">
+        <h2>Goes well with</h2>
+        <ul>
+          <li><a href="video-editor.html"><strong>Video editor</strong><span>Auto-zoom, titles, transitions, subtitles and export. The recording is never changed.</span></a></li>
+          <li><a href="product-demos.html"><strong>Product demos</strong><span>Your AI agent records your web app and makes the video again when it changes.</span></a></li>
+          <li><a href="mcp.html"><strong>AI agents (MCP)</strong><span>The tools Claude and other agents get, and what they must ask you first.</span></a></li>
+        </ul>
+      </section>
+
+      <section class="get">
+        <h2>Get Scenebot</h2>
+        <p>Scenebot is in early development. It runs on Windows 10 and 11 today, and a macOS version is being worked on. It is free software: no account, no watermark, and nothing about you is sent anywhere.</p>
+        <div class="actions">
+          <a class="button" href="https://github.com/scenebot-dev/scenebot/releases/latest">Download for Windows</a>
+          <a class="link" href="https://github.com/scenebot-dev/scenebot">Source on GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-top">
+        <span class="wordmark">Scene<span>bot</span></span>
+        <span>Free software under the AGPL-3.0.</span>
+      </div>
+      <nav class="foot-links" aria-label="All pages">
+        <a href="product-demos.html">Product demos</a>
+        <a href="podcast-video-editor.html">Interviews and podcasts</a>
+        <a href="reels.html">Reels and shorts</a>
+        <a href="screen-recorder.html">Screen recorder</a>
+        <a href="video-editor.html">Video editor</a>
+        <a href="mcp.html">AI agents (MCP)</a>
+        <a href="https://github.com/scenebot-dev/scenebot">GitHub</a>
+        <a href="https://github.com/scenebot-dev/scenebot/issues/new/choose">Send feedback</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

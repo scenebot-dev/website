@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Turn a long video into reels and shorts | Scenebot</title>
+    <meta name="description" content="Make vertical reels out of a long video on your own computer: clips that begin and end on a sentence, framed on the people, with word-by-word subtitles." />
+    <link rel="canonical" href="https://scenebot.dev/reels.html" />
+    <meta property="og:site_name" content="Scenebot" />
+    <meta property="og:title" content="Turn a long video into reels and shorts | Scenebot" />
+    <meta property="og:description" content="Make vertical reels out of a long video on your own computer: clips that begin and end on a sentence, framed on the people, with word-by-word subtitles." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://scenebot.dev/reels.html" />
+    <meta property="og:image" content="https://scenebot.dev/assets/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f1f4f9" />
+    <link rel="icon" href="assets/icon.png" />
+    <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need an AI key to find reels?","acceptedAnswer":{"@type":"Answer","text":"No. Without one, Scenebot picks stretches by pace. With your own Claude API key it picks by what is said, which finds better clips; only the transcript text is sent to the provider."}},{"@type":"Question","name":"Does it predict which reel will go viral?","acceptedAnswer":{"@type":"Answer","text":"No. The number beside each proposal only ranks it within your video. Scores that claim to predict reach were looked at and found to predict little."}},{"@type":"Question","name":"Is my video uploaded?","acceptedAnswer":{"@type":"Answer","text":"No. Transcription, finding people and rendering all run on your computer."}},{"@type":"Question","name":"Which lengths can a reel have?","acceptedAnswer":{"@type":"Answer","text":"You tick the ranges: under 30 seconds, 30 to 60, 60 to 90, or 90 seconds to three minutes. A reel may run a little over to end on a good sentence."}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Scenebot","item":"https://scenebot.dev/"},{"@type":"ListItem","position":2,"name":"Reels and shorts","item":"https://scenebot.dev/reels.html"}]}</script>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="f7b0e318-70bd-424d-a22c-73d31cc3fffa" data-domains="scenebot.dev,www.scenebot.dev"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the content</a>
+
+    <header class="bar" id="bar">
+      <a class="brand" href="index.html" aria-label="Scenebot, home">
+        <img src="assets/icon.png" alt="" width="28" height="28" />
+        <span class="wordmark">Scene<span>bot</span></span>
+      </a>
+      <nav aria-label="Site">
+        <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mega">What it does</button>
+        <a href="mcp.html">Agents</a>
+        <a href="index.html#yours">Privacy</a>
+        <a href="https://github.com/scenebot-dev/scenebot">GitHub</a>
+      </nav>
+      <a class="button small" href="index.html#get">Get Scenebot</a>
+      <div class="mega" id="mega">
+        <div class="mega-group">
+          <p class="mega-title">What you make</p>
+          <ul>
+            <li><a href="product-demos.html"><strong>Product demos</strong><span>Your AI agent records your web app and makes the video again when it changes.</span></a></li>
+            <li><a href="podcast-video-editor.html"><strong>Interviews and podcasts</strong><span>Find the people, follow who you choose, and cut live in director mode.</span></a></li>
+            <li><a href="reels.html" aria-current="page"><strong>Reels and shorts</strong><span>Short vertical clips out of a long video, never cut mid-sentence.</span></a></li>
+          </ul>
+        </div>
+        <div class="mega-group">
+          <p class="mega-title">The app</p>
+          <ul>
+            <li><a href="screen-recorder.html"><strong>Screen recorder</strong><span>A screen or a window, with a camera, that notes where you clicked.</span></a></li>
+            <li><a href="video-editor.html"><strong>Video editor</strong><span>Auto-zoom, titles, transitions, subtitles and export. The recording is never changed.</span></a></li>
+            <li><a href="mcp.html"><strong>AI agents (MCP)</strong><span>The tools Claude and other agents get, and what they must ask you first.</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="hero-words">
+          <h1>Reels out of a long video, never cut mid-sentence.</h1>
+          <p class="lede">Scenebot reads what is said and proposes the parts that stand on their own. Each one begins and ends on a sentence. Tick the ones you want and they become clips, with a vertical version that follows the people.</p>
+          <div class="actions">
+            <a class="button" href="index.html#get">Get Scenebot for Windows</a>
+            <a class="link" href="podcast-video-editor.html">How it follows people</a>
+          </div>
+        </div>
+        <figure class="plate">
+          <img src="assets/shots/find-reels.webp" alt="The Find reels dialog: four proposed clips with their first words, start and end times and length" width="1440" height="860" loading="eager" decoding="async" />
+          <figcaption>"Find reels" on a stock video with a made-up transcript, chosen by pace.</figcaption>
+        </figure>
+      </section>
+
+      <section class="plain">
+        <div class="words">
+          <h2>How the clips are chosen</h2>
+          <p>The transcript becomes numbered sentences, and a reel is always a run of whole sentences. Lengths are ranges to prefer: under 30 seconds, 30 to 60, 60 to 90, or up to three minutes.</p>
+          <ul class="points">
+            <li>With your own Claude API key connected, a language model picks the parts by what they say. Only the text of the transcript is sent, and only when you press the button.</li>
+            <li>Without one, clips are picked by pace: said steadily, between two breaths. Clean to cut, not necessarily interesting, and the dialog says so.</li>
+            <li>Each proposal notes what can be measured, such as a long pause inside it.</li>
+            <li>The order is a ranking within your video. Scenebot gives no "virality score".</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="row flip">
+        <div class="words">
+          <h2>A vertical frame that follows people</h2>
+          <p>A reel made from a wide video shows only part of the picture. Scenebot finds the people and keeps the frame on whoever you choose, or splits it between two or three.</p>
+          <ul class="points">
+            <li>9:16 for reels and shorts, 1:1 and 4:5 for posts.</li>
+            <li>The frame cuts to a person and moves only when they do.</li>
+            <li>Director mode lets you cut between people while the video plays.</li>
+          </ul>
+        </div>
+        <figure class="plate">
+          <img src="assets/shots/people.webp" alt="A vertical video split between two people, each followed in their half" width="1440" height="900" loading="lazy" decoding="async" />
+          <figcaption>Two people sharing a vertical frame.</figcaption>
+        </figure>
+      </section>
+
+      <section class="row">
+        <div class="words">
+          <h2>Subtitles that light up as they are said</h2>
+          <p>Most reels are watched without sound. The subtitles come from the transcript, in any of the title looks, with each word lit as it is spoken.</p>
+          <ul class="points">
+            <li>Correct a word in the list and the video shows it.</li>
+            <li>Titles in the same looks for the hook at the top.</li>
+          </ul>
+        </div>
+        <figure class="plate">
+          <img src="assets/shots/subtitles.webp" alt="A vertical reel with a subtitle in which the word being said is highlighted in yellow" width="1440" height="900" loading="lazy" decoding="async" />
+          <figcaption>Word by word, in the "marker" look.</figcaption>
+        </figure>
+      </section>
+
+      <section class="row flip">
+        <div class="words">
+          <h2>One video, every format</h2>
+          <p>The ticked proposals become named clips, and "Export all clips" makes a file of each. "Another format" makes the same edit again for a frame of another shape.</p>
+          <ul class="points">
+            <li>The wide original and its vertical version are kept together as one family of projects.</li>
+            <li>Texts and pictures keep their place and the size they looked.</li>
+            <li>Tags and a search box find a video among hundreds.</li>
+          </ul>
+        </div>
+        <figure class="plate">
+          <img src="assets/shots/projects.webp" alt="The projects window with a video and its 9:16 version grouped together" width="1440" height="540" loading="lazy" decoding="async" />
+          <figcaption>A video and its vertical version, kept together.</figcaption>
+        </figure>
+      </section>
+
+      <section class="faq">
+        <h2>Questions people ask</h2>
+        <dl>
+          <div><dt>Do I need an AI key to find reels?</dt><dd>No. Without one, Scenebot picks stretches by pace. With your own Claude API key it picks by what is said, which finds better clips; only the transcript text is sent to the provider.</dd></div>
+          <div><dt>Does it predict which reel will go viral?</dt><dd>No. The number beside each proposal only ranks it within your video. Scores that claim to predict reach were looked at and found to predict little.</dd></div>
+          <div><dt>Is my video uploaded?</dt><dd>No. Transcription, finding people and rendering all run on your computer.</dd></div>
+          <div><dt>Which lengths can a reel have?</dt><dd>You tick the ranges: under 30 seconds, 30 to 60, 60 to 90, or 90 seconds to three minutes. A reel may run a little over to end on a good sentence.</dd></div>
+        </dl>
+      </section>
+
+      <section class="more">
+        <h2>Goes well with</h2>
+        <ul>
+          <li><a href="podcast-video-editor.html"><strong>Interviews and podcasts</strong><span>Find the people, follow who you choose, and cut live in director mode.</span></a></li>
+          <li><a href="video-editor.html"><strong>Video editor</strong><span>Auto-zoom, titles, transitions, subtitles and export. The recording is never changed.</span></a></li>
+          <li><a href="mcp.html"><strong>AI agents (MCP)</strong><span>The tools Claude and other agents get, and what they must ask you first.</span></a></li>
+        </ul>
+      </section>
+
+      <section class="get">
+        <h2>Get Scenebot</h2>
+        <p>Scenebot is in early development. It runs on Windows 10 and 11 today, and a macOS version is being worked on. It is free software: no account, no watermark, and nothing about you is sent anywhere.</p>
+        <div class="actions">
+          <a class="button" href="https://github.com/scenebot-dev/scenebot/releases/latest">Download for Windows</a>
+          <a class="link" href="https://github.com/scenebot-dev/scenebot">Source on GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-top">
+        <span class="wordmark">Scene<span>bot</span></span>
+        <span>Free software under the AGPL-3.0.</span>
+      </div>
+      <nav class="foot-links" aria-label="All pages">
+        <a href="product-demos.html">Product demos</a>
+        <a href="podcast-video-editor.html">Interviews and podcasts</a>
+        <a href="reels.html">Reels and shorts</a>
+        <a href="screen-recorder.html">Screen recorder</a>
+        <a href="video-editor.html">Video editor</a>
+        <a href="mcp.html">AI agents (MCP)</a>
+        <a href="https://github.com/scenebot-dev/scenebot">GitHub</a>
+        <a href="https://github.com/scenebot-dev/scenebot/issues/new/choose">Send feedback</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
