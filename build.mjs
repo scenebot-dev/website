@@ -122,6 +122,7 @@ const foot = () => `<footer class="foot">
       </div>
       <nav class="foot-links" aria-label="All pages">
 ${MENU.flatMap((g) => g.items).map((i) => `        <a href="${i.href}">${i.name}</a>`).join('\n')}
+        <a href="webhooks.html">Webhooks</a>
         <a href="https://github.com/scenebot-dev/website/issues/new">Send feedback</a>
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
@@ -599,6 +600,16 @@ const TEXTS = [
     ]
   },
   {
+    file: 'webhooks.html',
+    guide: true,
+    crumb: 'Webhooks',
+    title: 'Webhooks: events, payload and signature | Scenebot',
+    description: 'Start a workflow in n8n, Zapier, Make or your own server when Scenebot saves a recording, finishes a transcript or an export. The JSON, the headers and the signature.',
+    h1: 'Webhooks',
+    lede: 'A webhook connection tells another service when something has happened in Scenebot, so a workflow can go on from there: post the finished video to a channel, open a ticket, start a build. Nothing is sent until you add one.',
+    parts: [["Add the connection","In Scenebot, open the preferences (the gear), go to <strong>Connections</strong> and add a <strong>Webhook</strong>. It asks for three things:","<div class=\"table\"><table><thead><tr><th>Field</th><th>What to write</th></tr></thead><tbody><tr><td>Address</td><td>Where the message is sent: an <code>http</code> or <code>https</code> address, without a user or password in it. In Floogos, n8n, Zapier or Make it is the URL their webhook trigger gives you.</td></tr><tr><td>Signing secret</td><td>Optional. Any text only you and the other side know. With one, every message is signed so the other side can check it came from your Scenebot.</td></tr><tr><td>Events</td><td>Which of the three events below this connection is told about.</td></tr></tbody></table></div>","<strong>Test</strong> sends a message with the event <code>test</code> and a made-up project, and says whether the address accepted it. A connection can be switched off without deleting it."],["Events","<div class=\"table\"><table><thead><tr><th>Event</th><th>When</th><th>What the message carries</th></tr></thead><tbody><tr><td><code>recording.saved</code></td><td>A recording has been saved as a project.</td><td><code>project</code></td></tr><tr><td><code>transcript.done</code></td><td>A transcription has finished.</td><td><code>project</code>, <code>transcript</code></td></tr><tr><td><code>export.done</code></td><td>An export has finished.</td><td><code>project</code>, <code>export</code></td></tr><tr><td><code>test</code></td><td>You pressed Test.</td><td>a made-up <code>project</code></td></tr></tbody></table></div>"],["The message","Each event is one <code>POST</code> with a JSON body. This is an export that a bucket connection also uploaded:","<pre><code>{\n  \"event\": \"export.done\",\n  \"at\": \"2026-12-08T10:15:42.120Z\",\n  \"app\": {\n    \"name\": \"Scenebot\",\n    \"version\": \"0.1.0\"\n  },\n  \"project\": {\n    \"id\": \"p_8f3k2a\",\n    \"title\": \"Onboarding demo\",\n    \"kind\": \"recording\",\n    \"durationSeconds\": 84.5\n  },\n  \"export\": {\n    \"file\": \"onboarding-demo.mp4\",\n    \"format\": \"mp4\",\n    \"bytes\": 18432771,\n    \"url\": \"https://videos.example.com/scenebot/p_8f3k2a/onboarding-demo.mp4\",\n    \"page\": \"https://videos.example.com/scenebot/p_8f3k2a/onboarding-demo.html\"\n  }\n}</code></pre>","<div class=\"table\"><table><thead><tr><th>Field</th><th>What it is</th></tr></thead><tbody><tr><td><code>event</code></td><td>What happened: one of the events above.</td></tr><tr><td><code>at</code></td><td>When, in ISO 8601 (UTC).</td></tr><tr><td><code>app</code></td><td>Always <code>Scenebot</code>, and the version that sent it.</td></tr><tr><td><code>project.id</code></td><td>The id of the project, the same one the MCP tools use.</td></tr><tr><td><code>project.title</code></td><td>Its title.</td></tr><tr><td><code>project.kind</code></td><td>How it was made, such as <code>recording</code> or <code>import</code>.</td></tr><tr><td><code>project.durationSeconds</code></td><td>How long the recording is, to a tenth of a second.</td></tr><tr><td><code>export.file</code></td><td>The name of the exported file. Only the name: never where it is on the computer.</td></tr><tr><td><code>export.format</code></td><td>Its format, such as <code>mp4</code> or <code>gif</code>.</td></tr><tr><td><code>export.bytes</code></td><td>Its size.</td></tr><tr><td><code>export.url</code></td><td>Where the file was uploaded. Only there when a bucket connection uploaded it.</td></tr><tr><td><code>export.page</code></td><td>The page to share it by, made beside it in the bucket. Only there when one was made.</td></tr><tr><td><code>transcript.language</code></td><td>The language that was heard.</td></tr><tr><td><code>transcript.words</code></td><td>How many words were written down.</td></tr></tbody></table></div>","No video, sound, picture or text of a transcript is ever in a message, and neither is any path of your computer. To get the video itself to your workflow, add a bucket connection as well: Scenebot uploads the export first and puts its link in <code>export.url</code>."],["Headers","<div class=\"table\"><table><thead><tr><th>Header</th><th>Value</th></tr></thead><tbody><tr><td><code>Content-Type</code></td><td><code>application/json</code></td></tr><tr><td><code>User-Agent</code></td><td><code>Scenebot/</code> and the version</td></tr><tr><td><code>X-Scenebot-Event</code></td><td>The same as <code>event</code> in the body, to route on without reading it.</td></tr><tr><td><code>X-Scenebot-Signature</code></td><td>Only with a signing secret: <code>sha256=</code> and the HMAC-SHA256 of the body, in hex.</td></tr></tbody></table></div>"],["Check the signature","With a signing secret, work out the HMAC-SHA256 of the body exactly as it arrived, with the secret as the key, and compare it with the header. In Node:","<pre><code>import { createHmac, timingSafeEqual } from 'node:crypto'\n\n// body: the request's body exactly as it arrived, before any JSON parsing\nfunction fromScenebot(body, header, secret) {\n  const expected = 'sha256=' + createHmac('sha256', secret).update(body).digest('hex')\n  const a = Buffer.from(expected)\n  const b = Buffer.from(header ?? '')\n  return a.length === b.length &amp;&amp; timingSafeEqual(a, b)\n}</code></pre>","Sign the bytes you received, not the JSON written out again: a different spacing gives a different signature. The secret is kept encrypted by Windows on your computer and is never shown again after you save it."],["Delivery","Your address has ten seconds to answer with a 2xx status. Anything else, a redirect or no answer counts as a failure: the reason is shown on the connection in the preferences, and the message is not sent again. A connection that fails never stops the app, the export or the other connections.","Messages are sent once and in no guaranteed order, so a workflow that must not run twice or miss an event should check the project with the MCP tools instead of relying on the webhook alone."],["With Floogos, n8n, Zapier or Make","Create a workflow that starts with a webhook trigger, copy its URL into the Address field, press Test in Scenebot and look at what arrived on the other side: its fields are then there to use in the following steps. A common one: on <code>export.done</code>, take <code>export.page</code> and post it to a channel, or attach <code>export.url</code> to a ticket."]]
+  },
+  {
     file: '404.html',
     title: 'Page not found | Scenebot',
     description: 'This address leads nowhere.',
@@ -609,7 +620,7 @@ const TEXTS = [
   }
 ]
 const draft = !OWNER.name || !OWNER.email
-const hidden = (d) => d.robots || (draft && d.parts.length ? 'noindex' : '')
+const hidden = (d) => d.robots || (draft && d.parts.length && !d.guide ? 'noindex' : '')
 const text = (d) => `<!doctype html>
 <html lang="en">
   <head>
@@ -625,8 +636,8 @@ const text = (d) => `<!doctype html>
     <main id="main">
       <article class="doc">
         <h1>${d.h1}</h1>
-        <p class="lede">${d.lede}</p>${d.parts.length && draft ? '\n        <p class="draft">Draft: the details marked in yellow are still to be filled in, and a lawyer should read this page before the site goes public.</p>' : ''}
-${d.parts.map(([title, ...paragraphs]) => `        <h2>${title}</h2>\n` + paragraphs.map((p) => `        <p>${p}</p>`).join('\n')).join('\n')}
+        <p class="lede">${d.lede}</p>${d.parts.length && draft && !d.guide ? '\n        <p class="draft">Draft: the details marked in yellow are still to be filled in, and a lawyer should read this page before the site goes public.</p>' : ''}
+${d.parts.map(([title, ...paragraphs]) => `        <h2>${title}</h2>\n` + paragraphs.map((p) => (p.startsWith('<pre') || p.startsWith('<div') ? `        ${p}` : `        <p>${p}</p>`)).join('\n')).join('\n')}
       </article>
     </main>
 
@@ -640,7 +651,7 @@ for (const d of TEXTS) writeFileSync(join(here, d.file), text(d))
 
 // ---- For search engines and for language models that read the site ----
 // The legal pages are kept out of search results while they are drafts.
-const listed = ['index.html', ...PAGES.map((p) => p.file), ...(draft ? [] : ['privacy.html', 'terms.html'])]
+const listed = ['index.html', ...PAGES.map((p) => p.file), ...TEXTS.filter((d) => d.guide).map((d) => d.file), ...(draft ? [] : ['privacy.html', 'terms.html'])]
 if (SITE) {
   writeFileSync(join(here, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${listed.map((f) => `  <url><loc>${address(f)}</loc></url>`).join('\n')}\n</urlset>\n`)
   writeFileSync(join(here, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`)
@@ -652,7 +663,7 @@ if (SITE) writeFileSync(join(here, 'CNAME'), new URL(SITE).hostname + String.fro
 writeFileSync(join(here, '.nojekyll'), '')
 writeFileSync(
   join(here, 'llms.txt'),
-  `# Scenebot\n\n> A screen recorder and video editor for Windows that AI agents drive over MCP: demo videos of your app, made by your AI agent. Free software (AGPL-3.0); everything runs on the user's computer.\n\n## Pages\n\n${PAGES.map((p) => `- [${p.crumb}](${address(p.file)}): ${p.description}`).join('\n')}\n\n## Source\n\n- [Downloads and release notes](https://github.com/scenebot-dev/website/releases/latest)\n`
+  `# Scenebot\n\n> A screen recorder and video editor for Windows that AI agents drive over MCP: demo videos of your app, made by your AI agent. Free software (AGPL-3.0); everything runs on the user's computer.\n\n## Pages\n\n${[...PAGES, ...TEXTS.filter((d) => d.guide)].map((p) => `- [${p.crumb}](${address(p.file)}): ${p.description}`).join('\n')}\n\n## Source\n\n- [Downloads and release notes](https://github.com/scenebot-dev/website/releases/latest)\n`
 )
 
 // The home page keeps its own body; its head, bar and footer are the shared ones.
