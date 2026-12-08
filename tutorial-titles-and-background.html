@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Titles, shapes, background, cover and ending | Scenebot tutorial</title>
+    <meta name="description" content="Add titles with a look, arrows and shapes, pictures, music and a voice-over; put the video on a background; begin with a cover and finish with an ending." />
+    <link rel="canonical" href="https://scenebot.dev/tutorial-titles-and-background.html" />
+    <meta property="og:site_name" content="Scenebot" />
+    <meta property="og:title" content="Titles, shapes, background, cover and ending | Scenebot tutorial" />
+    <meta property="og:description" content="Add titles with a look, arrows and shapes, pictures, music and a voice-over; put the video on a background; begin with a cover and finish with an ending." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://scenebot.dev/tutorial-titles-and-background.html" />
+    <meta property="og:image" content="https://scenebot.dev/assets/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f1f4f9" />
+    <link rel="icon" href="assets/icon.png" />
+    <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="f7b0e318-70bd-424d-a22c-73d31cc3fffa" data-domains="scenebot.dev,www.scenebot.dev"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the content</a>
+
+    <header class="bar" id="bar">
+      <a class="brand" href="index.html" aria-label="Scenebot, home">
+        <img src="assets/icon.png" alt="" width="28" height="28" />
+        <span class="wordmark">Scene<span>bot</span></span>
+      </a>
+      <nav aria-label="Site">
+        <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mega">What it does</button>
+        <a href="mcp.html">Agents</a>
+        <a href="index.html#yours">Privacy</a>
+      </nav>
+      <a class="button small" href="index.html#get">Get Scenebot</a>
+      <div class="mega" id="mega">
+        <div class="mega-group">
+          <p class="mega-title">What you make</p>
+          <ul>
+            <li><a href="product-demos.html"><strong>Product demos</strong><span>Your AI agent records your web app and makes the video again when it changes.</span></a></li>
+            <li><a href="podcast-video-editor.html"><strong>Interviews and podcasts</strong><span>Find the people, follow who you choose, and cut live in director mode.</span></a></li>
+            <li><a href="reels.html"><strong>Reels and shorts</strong><span>Short vertical clips out of a long video, never cut mid-sentence.</span></a></li>
+          </ul>
+        </div>
+        <div class="mega-group">
+          <p class="mega-title">The app</p>
+          <ul>
+            <li><a href="screen-recorder.html"><strong>Screen recorder</strong><span>A screen or a window, with a camera, that notes where you clicked.</span></a></li>
+            <li><a href="video-editor.html"><strong>Video editor</strong><span>Auto-zoom, titles, transitions, subtitles and export. The recording is never changed.</span></a></li>
+            <li><a href="mcp.html"><strong>AI agents (MCP)</strong><span>The tools Claude and other agents get, and what they must ask you first.</span></a></li>
+          </ul>
+        </div>
+        <div class="mega-group">
+          <p class="mega-title">Learn</p>
+          <ul>
+            <li><a href="tutorials.html"><strong>Tutorials</strong><span>Step by step: record, edit, make reels, export and share.</span></a></li>
+            <li><a href="tutorial-webcam.html"><strong>Webcam and its layouts</strong><span>See yourself while you record, then a circle, a split screen or the whole frame.</span></a></li>
+            <li><a href="webhooks.html"><strong>Webhooks</strong><span>Start a workflow when a recording, a transcript or an export is ready.</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <article class="doc">
+        <h1>Titles, shapes and the background</h1>
+        <p class="lede">Everything laid over the video is an overlay: it has a place, a moment it comes on and a moment it goes. The editor shows it exactly as the export will draw it.</p>
+        <figure class="lead"><img src="assets/shots/app-styles.webp" alt="The gallery of title styles in the Scenebot editor" width="2160" height="1350" loading="eager" decoding="async" /></figure>
+        <h2>Add something</h2>
+        <p>The strip beside the video has a tool for each kind. Click one to add it in the middle of the video at the playhead, or drag it onto the video where it should go.</p>
+        <div class="table"><table><thead><tr><th>Tool</th><th>For</th></tr></thead><tbody><tr><td>Text</td><td>A title or a note.</td></tr><tr><td>Rectangle, Ellipse, Arrow</td><td>Pointing at something.</td></tr><tr><td>Block</td><td>Covering or dimming part of the picture, such as a name or a key.</td></tr><tr><td>Image</td><td>A logo or any picture from your computer.</td></tr><tr><td>Video</td><td>Another video on top, such as a webcam recorded separately.</td></tr><tr><td>Music</td><td>A sound file played along with the recording.</td></tr><tr><td>Voice-over</td><td>A voice of this computer reads what you write, from the playhead on.</td></tr></tbody></table></div>
+        <h2>Place it and time it</h2>
+        <ul><li>Drag it on the video to move it, and its corner to resize it.</li><li>Its bar on the timeline is when it shows: drag the bar, or its ends. <strong>From (s)</strong> and <strong>To (s)</strong> in its panel are the same numbers.</li><li><strong>Duplicate</strong> makes another like it; <strong>Delete</strong> removes it.</li></ul>
+        <h2>Titles with a look</h2>
+        <p>A text can be plain or have a look: a label, a banner, a quote, neon, a stamp and more. Click the styles button in the strip to open the gallery and pick one by eye, or <strong>See all</strong> in the panel of a selected text to change its style.</p>
+        <ul><li>Words between asterisks are the marked ones: <code>Ship it *today*</code> draws "today" in the accent colour.</li><li>When a look has several lines, the first is the small label above the title.</li></ul>
+        <h2>A background</h2>
+        <p>In the <strong>Background</strong> card, tick <strong>Put the video on a background</strong>. The video becomes a window on a colour, a gradient or an image of yours.</p>
+        <ul><li><strong>Size</strong> is how much of the frame the video takes, and <strong>Centre</strong> puts it back in the middle.</li><li><strong>Corners</strong> rounds the video's corners, and <strong>Shadow</strong> lifts it off the background.</li></ul>
+        <h2>A cover and an ending</h2>
+        <p>Above the timeline there are two blocks at the ends of the video. Click the first to add a cover and the last to add an ending: a title card, or a video of yours. Each is chosen from a gallery of looks, has its own length, and meets the video by a cut, through black or by a dissolve. The × beside a block removes it.</p>
+        <h2>Use the same look again</h2>
+        <p><strong>Save as template…</strong> in the <strong>Template</strong> menu at the top saves the look of this video (background, zoom settings, the texts you choose, sound, subtitles) to put on others. A template can also be chosen in the recording form, so every new recording starts with it.</p>
+        <nav class="next" aria-label="More tutorials">
+          <a href="tutorial-subtitles.html"><span>Next</span>Subtitles and cutting by text</a>
+          <a href="tutorials.html"><span>All</span>Every tutorial</a>
+          <a href="https://github.com/scenebot-dev/website/releases/latest"><span>Free</span>Download Scenebot for Windows</a>
+        </nav>
+      </article>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-top">
+        <span class="wordmark">Scene<span>bot</span></span>
+        <span>Free software under the AGPL-3.0.</span>
+      </div>
+      <nav class="foot-links" aria-label="All pages">
+        <a href="product-demos.html">Product demos</a>
+        <a href="podcast-video-editor.html">Interviews and podcasts</a>
+        <a href="reels.html">Reels and shorts</a>
+        <a href="screen-recorder.html">Screen recorder</a>
+        <a href="video-editor.html">Video editor</a>
+        <a href="mcp.html">AI agents (MCP)</a>
+        <a href="tutorials.html">Tutorials</a>
+        <a href="tutorial-webcam.html">Webcam and its layouts</a>
+        <a href="webhooks.html">Webhooks</a>
+        <a href="https://github.com/scenebot-dev/website/issues/new">Send feedback</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

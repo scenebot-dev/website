@@ -5,6 +5,8 @@ import { existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
+import { tutorials } from './tutorials.mjs'
+
 const here = dirname(fileURLToPath(import.meta.url))
 const esc = (s) => s.split('&').join('&amp;').split('<').join('&lt;').split('>').join('&gt;').split('"').join('&quot;')
 
@@ -89,6 +91,14 @@ const MENU = [
       { href: 'video-editor.html', name: 'Video editor', says: 'Auto-zoom, titles, transitions, subtitles and export. The recording is never changed.' },
       { href: 'mcp.html', name: 'AI agents (MCP)', says: 'The tools Claude and other agents get, and what they must ask you first.' }
     ]
+  },
+  {
+    title: 'Learn',
+    items: [
+      { href: 'tutorials.html', name: 'Tutorials', says: 'Step by step: record, edit, make reels, export and share.' },
+      { href: 'tutorial-webcam.html', name: 'Webcam and its layouts', says: 'See yourself while you record, then a circle, a split screen or the whole frame.' },
+      { href: 'webhooks.html', name: 'Webhooks', says: 'Start a workflow when a recording, a transcript or an export is ready.' }
+    ]
   }
 ]
 
@@ -122,7 +132,6 @@ const foot = () => `<footer class="foot">
       </div>
       <nav class="foot-links" aria-label="All pages">
 ${MENU.flatMap((g) => g.items).map((i) => `        <a href="${i.href}">${i.name}</a>`).join('\n')}
-        <a href="webhooks.html">Webhooks</a>
         <a href="https://github.com/scenebot-dev/website/issues/new">Send feedback</a>
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
@@ -619,6 +628,38 @@ const TEXTS = [
     parts: []
   }
 ]
+const GUIDES = tutorials({ shot }).map((g) => ({ ...g, guide: true }))
+const DOWNLOAD = 'https://github.com/scenebot-dev/website/releases/latest'
+for (const [i, g] of GUIDES.entries()) {
+  const next = GUIDES[(i + 1) % GUIDES.length]
+  g.after = `
+        <nav class="next" aria-label="More tutorials">
+          <a href="${next.file}"><span>Next</span>${next.crumb}</a>
+          <a href="tutorials.html"><span>All</span>Every tutorial</a>
+          <a href="${DOWNLOAD}"><span>Free</span>Download Scenebot for Windows</a>
+        </nav>`
+}
+TEXTS.splice(
+  TEXTS.findIndex((d) => d.file === '404.html'),
+  0,
+  {
+    file: 'tutorials.html',
+    guide: true,
+    crumb: 'Tutorials',
+    title: 'Scenebot tutorials: record, edit, make reels and share',
+    description: 'Step-by-step guides to Scenebot: record your screen and webcam, auto-zoom, cuts, titles, subtitles, vertical reels, export and sharing.',
+    h1: 'Tutorials',
+    lede: 'One page per task, in the order most videos are made: record, tidy up, dress it, and send it out. Every word in bold is what the app shows on screen.',
+    parts: [],
+    after: `
+        <ol class="guide-list">
+${GUIDES.map((g) => `          <li><a href="${g.file}"><strong>${g.crumb}</strong><span>${g.says}</span></a></li>`).join('\n')}
+          <li><a href="webhooks.html"><strong>Webhooks</strong><span>Start a workflow in another service when a recording, a transcript or an export is ready.</span></a></li>
+          <li><a href="mcp.html"><strong>AI agents (MCP)</strong><span>Let Claude or another agent record, edit and export for you, and what it must ask first.</span></a></li>
+        </ol>`
+  },
+  ...GUIDES
+)
 const draft = !OWNER.name || !OWNER.email
 const hidden = (d) => d.robots || (draft && d.parts.length && !d.guide ? 'noindex' : '')
 const text = (d) => `<!doctype html>
@@ -636,8 +677,8 @@ const text = (d) => `<!doctype html>
     <main id="main">
       <article class="doc">
         <h1>${d.h1}</h1>
-        <p class="lede">${d.lede}</p>${d.parts.length && draft && !d.guide ? '\n        <p class="draft">Draft: the details marked in yellow are still to be filled in, and a lawyer should read this page before the site goes public.</p>' : ''}
-${d.parts.map(([title, ...paragraphs]) => `        <h2>${title}</h2>\n` + paragraphs.map((p) => (p.startsWith('<pre') || p.startsWith('<div') ? `        ${p}` : `        <p>${p}</p>`)).join('\n')).join('\n')}
+        <p class="lede">${d.lede}</p>${d.image ? `\n        <figure class="lead">${shot(d.image[0], d.image[1], true)}</figure>` : ''}${d.parts.length && draft && !d.guide ? '\n        <p class="draft">Draft: the details marked in yellow are still to be filled in, and a lawyer should read this page before the site goes public.</p>' : ''}
+${d.parts.map(([title, ...paragraphs]) => `        <h2>${title}</h2>\n` + paragraphs.map((p) => (/^<(pre|div|ol|ul|figure)/.test(p) ? `        ${p}` : `        <p>${p}</p>`)).join('\n')).join('\n')}${d.after ?? ''}
       </article>
     </main>
 

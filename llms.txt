@@ -11,6 +11,15 @@
 - [Reels and shorts](https://scenebot.dev/reels.html): Make vertical reels out of a long video on your own computer: clips that begin and end on a sentence, framed on the people, with word-by-word subtitles.
 - [AI agents (MCP)](https://scenebot.dev/mcp.html): Scenebot runs an MCP server on your computer, so Claude and other AI agents can record, edit and export videos. Anything on your screen asks you first.
 - [Webhooks](https://scenebot.dev/webhooks.html): Start a workflow in n8n, Zapier, Make or your own server when Scenebot saves a recording, finishes a transcript or an export. The JSON, the headers and the signature.
+- [Tutorials](https://scenebot.dev/tutorials.html): Step-by-step guides to Scenebot: record your screen and webcam, auto-zoom, cuts, titles, subtitles, vertical reels, export and sharing.
+- [Record your screen](https://scenebot.dev/tutorial-record-your-screen.html): Record a screen or a window with sound and a webcam: the countdown, the floating bar to pause and stop, the shortcuts, and what happens when you stop.
+- [Webcam and its layouts](https://scenebot.dev/tutorial-webcam.html): Record your webcam with the screen, see yourself while recording, and place it in the video: a circle, a split screen for reels, or the whole frame.
+- [Auto-zoom and clicks](https://scenebot.dev/tutorial-auto-zoom.html): Make the camera follow each click: how deep and how fast it zooms, one click at a time, with click effects and a bigger pointer.
+- [Trim, cut and speed](https://scenebot.dev/tutorial-trim-and-cut.html): Take out the start, the end and the mistakes in the middle, change the speed, put a transition on the cuts and clean the sound.
+- [Titles and background](https://scenebot.dev/tutorial-titles-and-background.html): Add titles with a look, arrows and shapes, pictures, music and a voice-over; put the video on a background; begin with a cover and finish with an ending.
+- [Subtitles and cutting by text](https://scenebot.dev/tutorial-subtitles.html): Transcribe on your own computer, correct the subtitles, give them a look, light up each word, cut pauses and fillers, and export an .srt file.
+- [Reels, people and director mode](https://scenebot.dev/tutorial-reels-and-people.html): Give a video another shape, find the people in it and follow who you choose, cut between them in director mode, and find reels in a long video.
+- [Export and share](https://scenebot.dev/tutorial-export-and-share.html): Choose where the video is going and export it as MP4 or GIF; upload it to your own bucket with a page to share it, and tell your workflows.
 
 ## Source
 

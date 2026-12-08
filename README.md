@@ -59,3 +59,9 @@ do it by themselves).
 Google Search Console has the domain (verified by a TXT record at the DNS) and the sitemap. `48dc10ffeb4b9822dfc07dbb76d5b46f.txt` is the
 site's IndexNow key: after changing pages, tell Bing, Yandex and the others with a POST to
 `https://api.indexnow.org/indexnow` listing the addresses of `sitemap.xml`.
+
+## Tutorials
+
+`tutorials.mjs` holds the tutorials as data (one page per task); `build.mjs` turns each into a page and makes
+`tutorials.html`, the list of them. They are written from the app's own labels: when a label changes in the app,
+change it here. The four layouts of the webcam are drawn as SVG by `layouts()`, not screenshots.

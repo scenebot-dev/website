@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How to record your screen with Scenebot | Tutorial</title>
+    <meta name="description" content="Record a screen or a window with sound and a webcam: the countdown, the floating bar to pause and stop, the shortcuts, and what happens when you stop." />
+    <link rel="canonical" href="https://scenebot.dev/tutorial-record-your-screen.html" />
+    <meta property="og:site_name" content="Scenebot" />
+    <meta property="og:title" content="How to record your screen with Scenebot | Tutorial" />
+    <meta property="og:description" content="Record a screen or a window with sound and a webcam: the countdown, the floating bar to pause and stop, the shortcuts, and what happens when you stop." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://scenebot.dev/tutorial-record-your-screen.html" />
+    <meta property="og:image" content="https://scenebot.dev/assets/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f1f4f9" />
+    <link rel="icon" href="assets/icon.png" />
+    <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="f7b0e318-70bd-424d-a22c-73d31cc3fffa" data-domains="scenebot.dev,www.scenebot.dev"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the content</a>
+
+    <header class="bar" id="bar">
+      <a class="brand" href="index.html" aria-label="Scenebot, home">
+        <img src="assets/icon.png" alt="" width="28" height="28" />
+        <span class="wordmark">Scene<span>bot</span></span>
+      </a>
+      <nav aria-label="Site">
+        <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mega">What it does</button>
+        <a href="mcp.html">Agents</a>
+        <a href="index.html#yours">Privacy</a>
+      </nav>
+      <a class="button small" href="index.html#get">Get Scenebot</a>
+      <div class="mega" id="mega">
+        <div class="mega-group">
+          <p class="mega-title">What you make</p>
+          <ul>
+            <li><a href="product-demos.html"><strong>Product demos</strong><span>Your AI agent records your web app and makes the video again when it changes.</span></a></li>
+            <li><a href="podcast-video-editor.html"><strong>Interviews and podcasts</strong><span>Find the people, follow who you choose, and cut live in director mode.</span></a></li>
+            <li><a href="reels.html"><strong>Reels and shorts</strong><span>Short vertical clips out of a long video, never cut mid-sentence.</span></a></li>
+          </ul>
+        </div>
+        <div class="mega-group">
+          <p class="mega-title">The app</p>
+          <ul>
+            <li><a href="screen-recorder.html"><strong>Screen recorder</strong><span>A screen or a window, with a camera, that notes where you clicked.</span></a></li>
+            <li><a href="video-editor.html"><strong>Video editor</strong><span>Auto-zoom, titles, transitions, subtitles and export. The recording is never changed.</span></a></li>
+            <li><a href="mcp.html"><strong>AI agents (MCP)</strong><span>The tools Claude and other agents get, and what they must ask you first.</span></a></li>
+          </ul>
+        </div>
+        <div class="mega-group">
+          <p class="mega-title">Learn</p>
+          <ul>
+            <li><a href="tutorials.html"><strong>Tutorials</strong><span>Step by step: record, edit, make reels, export and share.</span></a></li>
+            <li><a href="tutorial-webcam.html"><strong>Webcam and its layouts</strong><span>See yourself while you record, then a circle, a split screen or the whole frame.</span></a></li>
+            <li><a href="webhooks.html"><strong>Webhooks</strong><span>Start a workflow when a recording, a transcript or an export is ready.</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <article class="doc">
+        <h1>Record your screen</h1>
+        <p class="lede">A recording in Scenebot is a project: the video, where you clicked and where the pointer went. This is how to make one, from the form to the editor.</p>
+        <h2>Start a recording</h2>
+        <ol class="steps"><li>Open Scenebot and click <strong>New recording</strong>, the first card of your projects.</li><li>Give it a <strong>Title</strong> if you like. Without one it is called "Untitled recording"; it can be renamed later.</li><li>Choose the <strong>Source</strong>: a whole screen or one window. A window opened after the list was made appears with the <strong>↻</strong> button beside it.</li><li>Tick the sound you want: <strong>Computer audio</strong> (what the computer plays) and <strong>Microphone</strong> (your voice). Both can be on.</li><li>Click <strong>Start recording</strong>. A countdown runs in the middle of the screen, then the recording begins.</li></ol>
+        <p>Scenebot keeps its own windows out of the video, so it does not matter where its window is while you record.</p>
+        <h2>The options of the form</h2>
+        <div class="table"><table><thead><tr><th>Option</th><th>What it does</th></tr></thead><tbody><tr><td><strong>Show shortcuts</strong></td><td>Notes the shortcuts you press (Ctrl + S, Alt + Tab, Esc…) so the video can show them as badges. Only shortcuts: what you type is never noted.</td></tr><tr><td><strong>Camera</strong></td><td>Records a webcam along with the screen, as its own video in the project. See <a href="tutorial-webcam.html">Record with your webcam</a>.</td></tr><tr><td><strong>Template</strong></td><td>A look you saved in the editor (background, zoom, texts, sound, subtitles) put on the recording as soon as it is saved.</td></tr></tbody></table></div>
+        <h2>While it records</h2>
+        <figure><img src="assets/shots/recording-bar.webp" alt="The recording bar: a red dot, the time recorded, a pause button and a stop button" width="636" height="192" loading="lazy" decoding="async" /><figcaption>The bar that floats over the screen while you record. It is not in the video.</figcaption></figure>
+        <p>A small bar floats over the screen with a pulsing red dot and the time recorded so far.</p>
+        <ul><li><strong>Pause</strong> stops the recording without ending it: the dot turns amber and the time stands still. The same button resumes.</li><li><strong>Stop</strong> ends the recording and saves it.</li><li>Drag the bar by any part but its buttons to move it out of the way. It never takes the focus from the window you are recording.</li></ul>
+        <p>Two shortcuts work from any app, with Scenebot out of sight: <strong>Ctrl + Shift + F9</strong> starts and stops a recording, and <strong>Ctrl + Shift + F10</strong> pauses and resumes it. They are listed in <strong>Preferences</strong> &gt; <strong>Recording</strong>.</p>
+        <h2>When you stop</h2>
+        <p>The bar and the window say <strong>Saving…</strong> for a moment, a little longer when a camera was recorded. Then the editor opens on what you just recorded.</p>
+        <p>To go back to your projects instead, open <strong>Preferences</strong> (the gear), choose <strong>Recording</strong> and turn off <strong>Open the editor when a recording ends</strong>. The new recording is then the first card of the list; a click on it opens the editor.</p>
+        <h2>The countdown</h2>
+        <p>In <strong>Preferences</strong> &gt; <strong>Recording</strong>, <strong>Countdown before a recording starts</strong> can be Off, 3, 5 or 10 seconds. Clicking the button again while it counts cancels it.</p>
+        <nav class="next" aria-label="More tutorials">
+          <a href="tutorial-webcam.html"><span>Next</span>Webcam and its layouts</a>
+          <a href="tutorials.html"><span>All</span>Every tutorial</a>
+          <a href="https://github.com/scenebot-dev/website/releases/latest"><span>Free</span>Download Scenebot for Windows</a>
+        </nav>
+      </article>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-top">
+        <span class="wordmark">Scene<span>bot</span></span>
+        <span>Free software under the AGPL-3.0.</span>
+      </div>
+      <nav class="foot-links" aria-label="All pages">
+        <a href="product-demos.html">Product demos</a>
+        <a href="podcast-video-editor.html">Interviews and podcasts</a>
+        <a href="reels.html">Reels and shorts</a>
+        <a href="screen-recorder.html">Screen recorder</a>
+        <a href="video-editor.html">Video editor</a>
+        <a href="mcp.html">AI agents (MCP)</a>
+        <a href="tutorials.html">Tutorials</a>
+        <a href="tutorial-webcam.html">Webcam and its layouts</a>
+        <a href="webhooks.html">Webhooks</a>
+        <a href="https://github.com/scenebot-dev/website/issues/new">Send feedback</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

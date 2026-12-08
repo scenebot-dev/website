@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Auto-zoom on clicks, click effects and the pointer | Scenebot tutorial</title>
+    <meta name="description" content="Make the camera follow each click: how deep and how fast it zooms, one click at a time, with click effects and a bigger pointer." />
+    <link rel="canonical" href="https://scenebot.dev/tutorial-auto-zoom.html" />
+    <meta property="og:site_name" content="Scenebot" />
+    <meta property="og:title" content="Auto-zoom on clicks, click effects and the pointer | Scenebot tutorial" />
+    <meta property="og:description" content="Make the camera follow each click: how deep and how fast it zooms, one click at a time, with click effects and a bigger pointer." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://scenebot.dev/tutorial-auto-zoom.html" />
+    <meta property="og:image" content="https://scenebot.dev/assets/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f1f4f9" />
+    <link rel="icon" href="assets/icon.png" />
+    <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="f7b0e318-70bd-424d-a22c-73d31cc3fffa" data-domains="scenebot.dev,www.scenebot.dev"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the content</a>
+
+    <header class="bar" id="bar">
+      <a class="brand" href="index.html" aria-label="Scenebot, home">
+        <img src="assets/icon.png" alt="" width="28" height="28" />
+        <span class="wordmark">Scene<span>bot</span></span>
+      </a>
+      <nav aria-label="Site">
+        <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mega">What it does</button>
+        <a href="mcp.html">Agents</a>
+        <a href="index.html#yours">Privacy</a>
+      </nav>
+      <a class="button small" href="index.html#get">Get Scenebot</a>
+      <div class="mega" id="mega">
+        <div class="mega-group">
+          <p class="mega-title">What you make</p>
+          <ul>
+            <li><a href="product-demos.html"><strong>Product demos</strong><span>Your AI agent records your web app and makes the video again when it changes.</span></a></li>
+            <li><a href="podcast-video-editor.html"><strong>Interviews and podcasts</strong><span>Find the people, follow who you choose, and cut live in director mode.</span></a></li>
+            <li><a href="reels.html"><strong>Reels and shorts</strong><span>Short vertical clips out of a long video, never cut mid-sentence.</span></a></li>
+          </ul>
+        </div>
+        <div class="mega-group">
+          <p class="mega-title">The app</p>
+          <ul>
+            <li><a href="screen-recorder.html"><strong>Screen recorder</strong><span>A screen or a window, with a camera, that notes where you clicked.</span></a></li>
+            <li><a href="video-editor.html"><strong>Video editor</strong><span>Auto-zoom, titles, transitions, subtitles and export. The recording is never changed.</span></a></li>
+            <li><a href="mcp.html"><strong>AI agents (MCP)</strong><span>The tools Claude and other agents get, and what they must ask you first.</span></a></li>
+          </ul>
+        </div>
+        <div class="mega-group">
+          <p class="mega-title">Learn</p>
+          <ul>
+            <li><a href="tutorials.html"><strong>Tutorials</strong><span>Step by step: record, edit, make reels, export and share.</span></a></li>
+            <li><a href="tutorial-webcam.html"><strong>Webcam and its layouts</strong><span>See yourself while you record, then a circle, a split screen or the whole frame.</span></a></li>
+            <li><a href="webhooks.html"><strong>Webhooks</strong><span>Start a workflow when a recording, a transcript or an export is ready.</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <article class="doc">
+        <h1>Auto-zoom, click effects and the pointer</h1>
+        <p class="lede">Scenebot notes where you click while you record. In the editor that becomes a camera that moves in on each click, without keyframes.</p>
+        <figure class="lead"><img src="assets/shots/app-editor.webp" alt="The Scenebot editor with a recording, its timeline and the side panel" width="2160" height="1350" loading="eager" decoding="async" /></figure>
+        <h2>Turn it on</h2>
+        <p>A recording with clicks starts with auto-zoom on. It is in the <strong>Zoom and clicks</strong> card: <strong>Auto-zoom: follow each click with the camera</strong>. Play the video to see it.</p>
+        <ul><li>The slider beside it is how far the camera goes in, from 1.2× to 3×.</li><li><strong>Motion</strong> is how fast it moves in and back out, for the whole video.</li><li>A recording with no clicks, or an imported video, has nothing to follow: the card says so.</li></ul>
+        <h2>One click at a time</h2>
+        <p>Each click is a dot on the timeline. Click a dot to select that click; its own controls appear in the card:</p>
+        <ul><li><strong>Zoom in on it</strong>: untick it and the camera stays wide through that click.</li><li><strong>Depth</strong> and <strong>Motion</strong> for this click only, when it should be closer or calmer than the rest.</li></ul>
+        <h2>Click effects</h2>
+        <p><strong>Click effect</strong> marks each click in the picture: <strong>Ripple</strong>, <strong>Flash</strong>, <strong>Spot</strong>, or <strong>None</strong>.</p>
+        <h2>The pointer</h2>
+        <p><strong>Pointer</strong> draws another pointer over the recorded one, so it can be seen in a small video: <strong>Bigger arrow</strong>, <strong>Highlight</strong> or <strong>Ring</strong>, with its size and colour. <strong>Smooth the pointer's path</strong> evens out a shaky hand.</p>
+        <h2>Shortcuts on the video</h2>
+        <p>If you ticked <strong>Show shortcuts</strong> when recording, each shortcut you pressed shows as a badge at its moment. <strong>Show the shortcuts pressed</strong>, in the same card, turns them off and on.</p>
+        <nav class="next" aria-label="More tutorials">
+          <a href="tutorial-trim-and-cut.html"><span>Next</span>Trim, cut and speed</a>
+          <a href="tutorials.html"><span>All</span>Every tutorial</a>
+          <a href="https://github.com/scenebot-dev/website/releases/latest"><span>Free</span>Download Scenebot for Windows</a>
+        </nav>
+      </article>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-top">
+        <span class="wordmark">Scene<span>bot</span></span>
+        <span>Free software under the AGPL-3.0.</span>
+      </div>
+      <nav class="foot-links" aria-label="All pages">
+        <a href="product-demos.html">Product demos</a>
+        <a href="podcast-video-editor.html">Interviews and podcasts</a>
+        <a href="reels.html">Reels and shorts</a>
+        <a href="screen-recorder.html">Screen recorder</a>
+        <a href="video-editor.html">Video editor</a>
+        <a href="mcp.html">AI agents (MCP)</a>
+        <a href="tutorials.html">Tutorials</a>
+        <a href="tutorial-webcam.html">Webcam and its layouts</a>
+        <a href="webhooks.html">Webhooks</a>
+        <a href="https://github.com/scenebot-dev/website/issues/new">Send feedback</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

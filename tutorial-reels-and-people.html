@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Make vertical reels, follow people and cut live | Scenebot tutorial</title>
+    <meta name="description" content="Give a video another shape, find the people in it and follow who you choose, cut between them in director mode, and find reels in a long video." />
+    <link rel="canonical" href="https://scenebot.dev/tutorial-reels-and-people.html" />
+    <meta property="og:site_name" content="Scenebot" />
+    <meta property="og:title" content="Make vertical reels, follow people and cut live | Scenebot tutorial" />
+    <meta property="og:description" content="Give a video another shape, find the people in it and follow who you choose, cut between them in director mode, and find reels in a long video." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://scenebot.dev/tutorial-reels-and-people.html" />
+    <meta property="og:image" content="https://scenebot.dev/assets/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f1f4f9" />
+    <link rel="icon" href="assets/icon.png" />
+    <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="f7b0e318-70bd-424d-a22c-73d31cc3fffa" data-domains="scenebot.dev,www.scenebot.dev"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the content</a>
+
+    <header class="bar" id="bar">
+      <a class="brand" href="index.html" aria-label="Scenebot, home">
+        <img src="assets/icon.png" alt="" width="28" height="28" />
+        <span class="wordmark">Scene<span>bot</span></span>
+      </a>
+      <nav aria-label="Site">
+        <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mega">What it does</button>
+        <a href="mcp.html">Agents</a>
+        <a href="index.html#yours">Privacy</a>
+      </nav>
+      <a class="button small" href="index.html#get">Get Scenebot</a>
+      <div class="mega" id="mega">
+        <div class="mega-group">
+          <p class="mega-title">What you make</p>
+          <ul>
+            <li><a href="product-demos.html"><strong>Product demos</strong><span>Your AI agent records your web app and makes the video again when it changes.</span></a></li>
+            <li><a href="podcast-video-editor.html"><strong>Interviews and podcasts</strong><span>Find the people, follow who you choose, and cut live in director mode.</span></a></li>
+            <li><a href="reels.html"><strong>Reels and shorts</strong><span>Short vertical clips out of a long video, never cut mid-sentence.</span></a></li>
+          </ul>
+        </div>
+        <div class="mega-group">
+          <p class="mega-title">The app</p>
+          <ul>
+            <li><a href="screen-recorder.html"><strong>Screen recorder</strong><span>A screen or a window, with a camera, that notes where you clicked.</span></a></li>
+            <li><a href="video-editor.html"><strong>Video editor</strong><span>Auto-zoom, titles, transitions, subtitles and export. The recording is never changed.</span></a></li>
+            <li><a href="mcp.html"><strong>AI agents (MCP)</strong><span>The tools Claude and other agents get, and what they must ask you first.</span></a></li>
+          </ul>
+        </div>
+        <div class="mega-group">
+          <p class="mega-title">Learn</p>
+          <ul>
+            <li><a href="tutorials.html"><strong>Tutorials</strong><span>Step by step: record, edit, make reels, export and share.</span></a></li>
+            <li><a href="tutorial-webcam.html"><strong>Webcam and its layouts</strong><span>See yourself while you record, then a circle, a split screen or the whole frame.</span></a></li>
+            <li><a href="webhooks.html"><strong>Webhooks</strong><span>Start a workflow when a recording, a transcript or an export is ready.</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <article class="doc">
+        <h1>Reels, people and director mode</h1>
+        <p class="lede">A wide recording can become a vertical video without recording it again: the frame takes another shape and decides, moment by moment, which part of the picture shows.</p>
+        <figure class="lead"><img src="assets/shots/people.webp" alt="The people found in a video, each with a row on the timeline, in the Scenebot editor" width="1440" height="900" loading="eager" decoding="async" /></figure>
+        <h2>Give the video another shape</h2>
+        <p>In the <strong>Frame</strong> card choose the shape: <strong>16:9 · wide</strong>, <strong>9:16 · vertical (reels, shorts)</strong>, <strong>1:1 · square</strong> or <strong>4:5 · portrait</strong>.</p>
+        <ul><li><strong>Fill</strong> crops the recording to fill the frame. Drag on the preview to choose which part shows, and <strong>Zoom</strong> to go in.</li><li><strong>Fit</strong> shows the whole recording inside the frame, on its background.</li><li><strong>Move here</strong> makes the frame move to where it is now from the playhead on, so it can follow the action.</li></ul>
+        <h2>Find the people</h2>
+        <ol class="steps"><li>With a shape chosen and <strong>Fill</strong>, click <strong>Find people</strong>. The video is looked through on your computer.</li><li>Each person found gets a name you can change and a row on the timeline.</li><li>Go to a moment and give the frame to somebody "from here", like switching cameras. Their stretches are bars you can drag.</li></ol>
+        <ul><li><strong>Choose who to follow</strong>: in a video with an audience or passers-by, point at the faces that matter and only those people are looked for.</li><li>The <strong>⋯</strong> of a person shows their faces to check; one that is not them can be taken away, and two that are the same person merged.</li><li>Tick two or three people and they share the frame, stacked or side by side.</li><li><strong>Follow who speaks</strong> gives the frame to whoever seems to be talking. It is a guess from mouths and sound: check it.</li></ul>
+        <h2>Director mode</h2>
+        <p><strong>Director mode</strong> shows the whole recording, a camera on each person and the result at once. Play the video and click a camera to cut to it, as in a live programme; pause, and what you cut replaces what was there. It is one step to undo.</p>
+        <h2>Other cameras</h2>
+        <p><strong>Add camera</strong> in the <strong>Cameras</strong> card brings in another video of the same moment. Scenebot lines it up by its sound, and it fills the frame for the stretches you give it. <strong>Cut by sound</strong> switches to whichever camera's own microphone is loudest.</p>
+        <h2>Reels out of a long video</h2>
+        <ol class="steps"><li>Transcribe the video first.</li><li>In the <strong>Clips</strong> card click <strong>Find reels</strong>, choose how many, and click <strong>Find</strong>.</li><li>Tick the ones you want and click <strong>Add as clips</strong>. With <strong>Also make the vertical version</strong>, a 9:16 version of the project is made with them.</li><li><strong>Export all clips</strong> writes each as its own video.</li></ol>
+        <p>A reel never begins or ends in the middle of a sentence. With a language model connected in Preferences (your own key), the parts are chosen by what is said; without one, by the pace of the speech, which finds clean cuts rather than interesting ones.</p>
+        <p>From the projects window, <strong>Another format</strong> on a card makes a copy of a finished edit for another shape.</p>
+        <nav class="next" aria-label="More tutorials">
+          <a href="tutorial-export-and-share.html"><span>Next</span>Export and share</a>
+          <a href="tutorials.html"><span>All</span>Every tutorial</a>
+          <a href="https://github.com/scenebot-dev/website/releases/latest"><span>Free</span>Download Scenebot for Windows</a>
+        </nav>
+      </article>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-top">
+        <span class="wordmark">Scene<span>bot</span></span>
+        <span>Free software under the AGPL-3.0.</span>
+      </div>
+      <nav class="foot-links" aria-label="All pages">
+        <a href="product-demos.html">Product demos</a>
+        <a href="podcast-video-editor.html">Interviews and podcasts</a>
+        <a href="reels.html">Reels and shorts</a>
+        <a href="screen-recorder.html">Screen recorder</a>
+        <a href="video-editor.html">Video editor</a>
+        <a href="mcp.html">AI agents (MCP)</a>
+        <a href="tutorials.html">Tutorials</a>
+        <a href="tutorial-webcam.html">Webcam and its layouts</a>
+        <a href="webhooks.html">Webhooks</a>
+        <a href="https://github.com/scenebot-dev/website/issues/new">Send feedback</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

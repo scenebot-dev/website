@@ -622,8 +622,8 @@ code {
   top: 100%;
   left: 0;
   right: 0;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 8px clamp(28px, 6vw, 96px);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px clamp(24px, 4vw, 64px);
   padding: 26px var(--edge) 32px;
   background: var(--sheet);
   border-bottom: 1px solid var(--line);
@@ -865,6 +865,100 @@ code {
 }
 .doc td:first-child {
   white-space: nowrap;
+}
+.doc ol,
+.doc ul {
+  margin-top: 14px;
+  padding-left: 1.4em;
+}
+.doc li {
+  margin-top: 8px;
+}
+.doc ol.steps li::marker {
+  font-weight: 700;
+  color: var(--lens);
+}
+.doc figure {
+  margin: 22px 0 0;
+}
+.doc figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+}
+.doc figcaption {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: var(--soft);
+}
+.doc .layouts {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 18px;
+}
+.doc .layout {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.doc .layout .pair {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+}
+.doc .layout svg {
+  border-radius: 6px;
+  height: auto;
+}
+.doc .layout svg:first-child {
+  width: 96px;
+}
+.doc .layout svg:last-child {
+  width: 40px;
+}
+.doc .next {
+  margin-top: 56px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+.doc .next a,
+.doc .guide-list a {
+  display: grid;
+  gap: 4px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--sheet);
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 600;
+}
+.doc .next a:hover,
+.doc .guide-list a:hover {
+  border-color: var(--lens);
+}
+.doc .next span,
+.doc .guide-list span {
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--soft);
+}
+.doc .guide-list {
+  margin-top: 32px;
+  padding: 0;
+  list-style: none;
+  counter-reset: guide;
+  display: grid;
+  gap: 12px;
+}
+.doc .guide-list li {
+  margin: 0;
 }
 .doc .draft {
   margin-top: 26px;
