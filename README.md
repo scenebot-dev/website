@@ -53,3 +53,9 @@ do it by themselves).
   the title, the episode and the transcript in them are made up.
 - `assets/icon.png` is Scenebot's own icon.
 - Fonts: Bricolage Grotesque and Instrument Sans, both under the SIL Open Font License (texts beside the files).
+
+## Search engines
+
+Google Search Console has the domain (verified by a TXT record at the DNS) and the sitemap. `48dc10ffeb4b9822dfc07dbb76d5b46f.txt` is the
+site's IndexNow key: after changing pages, tell Bing, Yandex and the others with a POST to
+`https://api.indexnow.org/indexnow` listing the addresses of `sitemap.xml`.
