@@ -64,16 +64,17 @@
     </header>
 
     <main id="main">
-      <article class="doc">
+      <article class="doc wide">
+        <div class="doc-main">
         <h1>Webhooks</h1>
         <p class="lede">A webhook connection tells another service when something has happened in Scenebot, so a workflow can go on from there: post the finished video to a channel, open a ticket, start a build. Nothing is sent until you add one.</p>
-        <h2>Add the connection</h2>
+        <h2 id="add-the-connection">Add the connection</h2>
         <p>In Scenebot, open the preferences (the gear), go to <strong>Connections</strong> and add a <strong>Webhook</strong>. It asks for three things:</p>
         <div class="table"><table><thead><tr><th>Field</th><th>What to write</th></tr></thead><tbody><tr><td>Address</td><td>Where the message is sent: an <code>http</code> or <code>https</code> address, without a user or password in it. In Floogos, n8n, Zapier or Make it is the URL their webhook trigger gives you.</td></tr><tr><td>Signing secret</td><td>Optional. Any text only you and the other side know. With one, every message is signed so the other side can check it came from your Scenebot.</td></tr><tr><td>Events</td><td>Which of the three events below this connection is told about.</td></tr></tbody></table></div>
         <p><strong>Test</strong> sends a message with the event <code>test</code> and a made-up project, and says whether the address accepted it. A connection can be switched off without deleting it.</p>
-        <h2>Events</h2>
+        <h2 id="events">Events</h2>
         <div class="table"><table><thead><tr><th>Event</th><th>When</th><th>What the message carries</th></tr></thead><tbody><tr><td><code>recording.saved</code></td><td>A recording has been saved as a project.</td><td><code>project</code></td></tr><tr><td><code>transcript.done</code></td><td>A transcription has finished.</td><td><code>project</code>, <code>transcript</code></td></tr><tr><td><code>export.done</code></td><td>An export has finished.</td><td><code>project</code>, <code>export</code></td></tr><tr><td><code>test</code></td><td>You pressed Test.</td><td>a made-up <code>project</code></td></tr></tbody></table></div>
-        <h2>The message</h2>
+        <h2 id="the-message">The message</h2>
         <p>Each event is one <code>POST</code> with a JSON body. This is an export that a bucket connection also uploaded:</p>
         <pre><code>{
   "event": "export.done",
@@ -98,9 +99,9 @@
 }</code></pre>
         <div class="table"><table><thead><tr><th>Field</th><th>What it is</th></tr></thead><tbody><tr><td><code>event</code></td><td>What happened: one of the events above.</td></tr><tr><td><code>at</code></td><td>When, in ISO 8601 (UTC).</td></tr><tr><td><code>app</code></td><td>Always <code>Scenebot</code>, and the version that sent it.</td></tr><tr><td><code>project.id</code></td><td>The id of the project, the same one the MCP tools use.</td></tr><tr><td><code>project.title</code></td><td>Its title.</td></tr><tr><td><code>project.kind</code></td><td>How it was made, such as <code>recording</code> or <code>import</code>.</td></tr><tr><td><code>project.durationSeconds</code></td><td>How long the recording is, to a tenth of a second.</td></tr><tr><td><code>export.file</code></td><td>The name of the exported file. Only the name: never where it is on the computer.</td></tr><tr><td><code>export.format</code></td><td>Its format, such as <code>mp4</code> or <code>gif</code>.</td></tr><tr><td><code>export.bytes</code></td><td>Its size.</td></tr><tr><td><code>export.url</code></td><td>Where the file was uploaded. Only there when a bucket connection uploaded it.</td></tr><tr><td><code>export.page</code></td><td>The page to share it by, made beside it in the bucket. Only there when one was made.</td></tr><tr><td><code>transcript.language</code></td><td>The language that was heard.</td></tr><tr><td><code>transcript.words</code></td><td>How many words were written down.</td></tr></tbody></table></div>
         <p>No video, sound, picture or text of a transcript is ever in a message, and neither is any path of your computer. To get the video itself to your workflow, add a bucket connection as well: Scenebot uploads the export first and puts its link in <code>export.url</code>.</p>
-        <h2>Headers</h2>
+        <h2 id="headers">Headers</h2>
         <div class="table"><table><thead><tr><th>Header</th><th>Value</th></tr></thead><tbody><tr><td><code>Content-Type</code></td><td><code>application/json</code></td></tr><tr><td><code>User-Agent</code></td><td><code>Scenebot/</code> and the version</td></tr><tr><td><code>X-Scenebot-Event</code></td><td>The same as <code>event</code> in the body, to route on without reading it.</td></tr><tr><td><code>X-Scenebot-Signature</code></td><td>Only with a signing secret: <code>sha256=</code> and the HMAC-SHA256 of the body, in hex.</td></tr></tbody></table></div>
-        <h2>Check the signature</h2>
+        <h2 id="check-the-signature">Check the signature</h2>
         <p>With a signing secret, work out the HMAC-SHA256 of the body exactly as it arrived, with the secret as the key, and compare it with the header. In Node:</p>
         <pre><code>import { createHmac, timingSafeEqual } from 'node:crypto'
 
@@ -112,12 +113,37 @@ function fromScenebot(body, header, secret) {
   return a.length === b.length &amp;&amp; timingSafeEqual(a, b)
 }</code></pre>
         <p>Sign the bytes you received, not the JSON written out again: a different spacing gives a different signature. The secret is kept encrypted by Windows on your computer and is never shown again after you save it.</p>
-        <h2>Delivery</h2>
+        <h2 id="delivery">Delivery</h2>
         <p>Your address has ten seconds to answer with a 2xx status. Anything else, a redirect or no answer counts as a failure: the reason is shown on the connection in the preferences, and the message is not sent again. A connection that fails never stops the app, the export or the other connections.</p>
         <p>Messages are sent once and in no guaranteed order, so a workflow that must not run twice or miss an event should check the project with the MCP tools instead of relying on the webhook alone.</p>
-        <h2>With Floogos, n8n, Zapier or Make</h2>
+        <h2 id="with-floogos-n8n-zapier-or-make">With Floogos, n8n, Zapier or Make</h2>
         <p>Create a workflow that starts with a webhook trigger, copy its URL into the Address field, press Test in Scenebot and look at what arrived on the other side: its fields are then there to use in the following steps. A common one: on <code>export.done</code>, take <code>export.page</code> and post it to a channel, or attach <code>export.url</code> to a ticket.</p>
         <p>In <a href="https://floogos.com">Floogos</a> you do not have to start from nothing: its <a href="https://floogos.com/templates">library of templates</a> has ready-made example apps for Scenebot, among them one that publishes each finished video to your social networks and one that asks somebody to approve a video before it goes out. Search the library for <strong>Scenebot</strong>, add the example to your account and paste the address of its webhook trigger into the connection.</p>
+        </div>
+        <aside class="doc-side">
+          <nav aria-label="On this page">
+            <strong>On this page</strong>
+            <a href="#add-the-connection">Add the connection</a>
+            <a href="#events">Events</a>
+            <a href="#the-message">The message</a>
+            <a href="#headers">Headers</a>
+            <a href="#check-the-signature">Check the signature</a>
+            <a href="#delivery">Delivery</a>
+            <a href="#with-floogos-n8n-zapier-or-make">With Floogos, n8n, Zapier or Make</a>
+          </nav>
+          <nav aria-label="Tutorials">
+            <strong>Tutorials</strong>
+            <a href="tutorial-record-your-screen.html">Record your screen</a>
+            <a href="tutorial-webcam.html">Webcam and its layouts</a>
+            <a href="tutorial-auto-zoom.html">Auto-zoom and clicks</a>
+            <a href="tutorial-trim-and-cut.html">Trim, cut and speed</a>
+            <a href="tutorial-titles-and-background.html">Titles and background</a>
+            <a href="tutorial-subtitles.html">Subtitles and cutting by text</a>
+            <a href="tutorial-reels-and-people.html">Reels, people and director mode</a>
+            <a href="tutorial-export-and-share.html">Export and share</a>
+            <a href="webhooks.html" aria-current="page">Webhooks</a>
+          </nav>
+        </aside>
       </article>
     </main>
 

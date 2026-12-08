@@ -64,27 +64,50 @@
     </header>
 
     <main id="main">
-      <article class="doc">
+      <article class="doc wide">
+        <div class="doc-main">
         <h1>Export and share</h1>
         <p class="lede">Exporting applies the edit to the recording and writes a new file. The recording stays as it was, so the same project can be exported again in another size or shape.</p>
         <figure class="lead"><img src="assets/shots/export.webp" alt="The Export menu of the Scenebot editor" width="1440" height="900" loading="eager" decoding="async" /></figure>
-        <h2>Export</h2>
+        <h2 id="export">Export</h2>
         <ol class="steps"><li>Open the <strong>Export</strong> menu at the top of the editor.</li><li>In <strong>For</strong>, choose where the video is going. That fills in the settings below, which can still be changed.</li><li>Click <strong>MP4 video</strong>. The bar at the top shows how far it has got; <strong>In background</strong> hides the windows while it works.</li></ol>
         <div class="table"><table><thead><tr><th>Setting</th><th>What it is</th></tr></thead><tbody><tr><td><strong>Resolution</strong></td><td>The size of the video. It is never made bigger than the recording.</td></tr><tr><td><strong>Quality</strong></td><td>How good the picture is and how big the file. Higher levels take longer.</td></tr><tr><td><strong>Frames per second</strong></td><td>More makes zooms and moving titles smoother; it adds no detail the recording lacks.</td></tr><tr><td><strong>MP4 codec</strong></td><td>H.264 plays everywhere. HEVC makes a smaller file of the same picture and takes longer.</td></tr></tbody></table></div>
-        <h2>Other things to export</h2>
+        <h2 id="other-things-to-export">Other things to export</h2>
         <ul><li><strong>Animated GIF</strong>, for a short loop in a README or a chat.</li><li><strong>Subtitles (.srt)</strong>, the subtitles as a file, timed for the finished video.</li><li><strong>The video without the edit</strong>, whole and as it was recorded.</li><li><strong>Export all clips</strong> in the <strong>Clips</strong> card, each clip as its own video.</li></ul>
         <p>A project can also be exported from its card in the projects window, without opening the editor.</p>
-        <h2>Share it with a link</h2>
+        <h2 id="share-it-with-a-link">Share it with a link</h2>
         <p>Scenebot has no cloud of its own. To share by link, connect a storage bucket of yours (Amazon S3, Cloudflare R2, MinIO, Backblaze B2):</p>
         <ol class="steps"><li>Open <strong>Preferences</strong> &gt; <strong>Connections</strong> and add a <strong>Bucket</strong> connection with its name, region and keys.</li><li>From then on every finished export is uploaded there, with a page to share it by: the video in a player, its title and, when it has subtitles, what is said in it with a search box.</li><li>A notification offers the link; a click copies it.</li></ol>
         <p>With a public address for the bucket the links never expire; without one each link is signed and lasts seven days.</p>
-        <h2>Tell your workflows</h2>
+        <h2 id="tell-your-workflows">Tell your workflows</h2>
         <p>A webhook connection tells another service when an export is finished, with the link in the message: to post it to a channel, ask for approval or publish it. See the <a href="webhooks.html">webhooks guide</a>.</p>
         <nav class="next" aria-label="More tutorials">
           <a href="tutorial-record-your-screen.html"><span>Next</span>Record your screen</a>
           <a href="tutorials.html"><span>All</span>Every tutorial</a>
           <a href="https://github.com/scenebot-dev/website/releases/latest"><span>Free</span>Download Scenebot for Windows</a>
         </nav>
+        </div>
+        <aside class="doc-side">
+          <nav aria-label="On this page">
+            <strong>On this page</strong>
+            <a href="#export">Export</a>
+            <a href="#other-things-to-export">Other things to export</a>
+            <a href="#share-it-with-a-link">Share it with a link</a>
+            <a href="#tell-your-workflows">Tell your workflows</a>
+          </nav>
+          <nav aria-label="Tutorials">
+            <strong>Tutorials</strong>
+            <a href="tutorial-record-your-screen.html">Record your screen</a>
+            <a href="tutorial-webcam.html">Webcam and its layouts</a>
+            <a href="tutorial-auto-zoom.html">Auto-zoom and clicks</a>
+            <a href="tutorial-trim-and-cut.html">Trim, cut and speed</a>
+            <a href="tutorial-titles-and-background.html">Titles and background</a>
+            <a href="tutorial-subtitles.html">Subtitles and cutting by text</a>
+            <a href="tutorial-reels-and-people.html">Reels, people and director mode</a>
+            <a href="tutorial-export-and-share.html" aria-current="page">Export and share</a>
+            <a href="webhooks.html">Webhooks</a>
+          </nav>
+        </aside>
       </article>
     </main>
 

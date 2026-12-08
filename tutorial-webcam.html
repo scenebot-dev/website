@@ -64,13 +64,14 @@
     </header>
 
     <main id="main">
-      <article class="doc">
+      <article class="doc wide">
+        <div class="doc-main">
         <h1>Record with your webcam, and choose its layout</h1>
         <p class="lede">The webcam is recorded as its own video beside the screen, so nothing is decided while you record: in the editor it can be a circle in a corner, half of a split screen, or the whole frame.</p>
-        <h2>Record the webcam</h2>
+        <h2 id="record-the-webcam">Record the webcam</h2>
         <ol class="steps"><li>In the recording form, choose your webcam in <strong>Camera</strong>. (The row only shows when the computer has a camera.)</li><li>Beside it, choose what the video starts as: <strong>In a corner</strong> (a round picture over the recording) or <strong>To cut to</strong> (another camera to switch to in the editor).</li><li>Your picture appears in a small round window over the screen. Move it wherever you like and check how you are framed.</li><li>Click <strong>Start recording</strong>. The round window stays up until you stop.</li></ol>
         <p>The round window is only for you: it is kept out of the recording, like the bar. What it shows is what the video will have, not a mirror. The × that appears when the pointer is over it puts it away.</p>
-        <h2>Choose a layout in the editor</h2>
+        <h2 id="choose-a-layout-in-the-editor">Choose a layout in the editor</h2>
         <div class="layouts" role="img" aria-label="The four layouts on a wide frame and on a vertical one: the recording in blue, the webcam in red">
 <div class="layout"><div class="pair"><svg viewBox="0 0 120.0 67.5" width="120" height="68" role="img" aria-hidden="true"><rect width="100%" height="100%" fill="#101726"/><rect x="0.0" y="0.0" width="120.0" height="67.5" fill="#3566f0"/><ellipse cx="107.4" cy="56.0" rx="9.0" ry="8.8" fill="#ff4d5e"/></svg><svg viewBox="0 0 67.5 120.0" width="68" height="120" role="img" aria-hidden="true"><rect width="100%" height="100%" fill="#101726"/><rect x="0.0" y="41.0" width="67.5" height="38.0" fill="#3566f0"/><ellipse cx="50.6" cy="100.2" rx="15.5" ry="15.6" fill="#ff4d5e"/></svg></div><span>Circle</span></div>
 <div class="layout"><div class="pair"><svg viewBox="0 0 120.0 67.5" width="120" height="68" role="img" aria-hidden="true"><rect width="100%" height="100%" fill="#101726"/><rect x="0.0" y="10.1" width="84.0" height="47.3" fill="#3566f0"/><rect x="84.0" y="0.0" width="36.0" height="67.5" fill="#ff4d5e"/></svg><svg viewBox="0 0 67.5 120.0" width="68" height="120" role="img" aria-hidden="true"><rect width="100%" height="100%" fill="#101726"/><rect x="0.0" y="0.0" width="67.5" height="38.0" fill="#3566f0"/><rect x="0.0" y="38.0" width="67.5" height="82.0" fill="#ff4d5e"/></svg></div><span>Split screen</span></div>
@@ -80,16 +81,38 @@
         <ol class="steps"><li>In the editor, click the webcam on the video (or its bar on the timeline) to select it.</li><li>In its panel, <strong>Layout</strong> has four buttons: <strong>Circle</strong>, <strong>Split screen</strong>, <strong>Split, this first</strong> and <strong>Full frame</strong>. Click one.</li><li>Adjust it: <strong>Zoom</strong> and the two sliders beside it (↔ ↕) choose which part of the webcam shows inside its shape. Holding Alt and dragging on it does the same.</li></ol>
         <div class="table"><table><thead><tr><th>Layout</th><th>What you get</th></tr></thead><tbody><tr><td><strong>Circle</strong></td><td>A round picture in the bottom right corner, over the recording. How a recording with a camera starts.</td></tr><tr><td><strong>Split screen</strong></td><td>The frame shared between the two. In a vertical or square video the recording is on top and the webcam underneath; in a wide one they are side by side.</td></tr><tr><td><strong>Split, this first</strong></td><td>The same with the webcam first: on top, or on the left.</td></tr><tr><td><strong>Full frame</strong></td><td>The webcam takes the whole frame for as long as it is on.</td></tr></tbody></table></div>
         <p>Each click on a layout is one step: <strong>Undo</strong> (Ctrl + Z) takes it back.</p>
-        <h2>For a reel</h2>
+        <h2 id="for-a-reel">For a reel</h2>
         <ol class="steps"><li>In the <strong>Frame</strong> card choose <strong>9:16 · vertical (reels, shorts)</strong>.</li><li>Select the webcam and click <strong>Split screen</strong>. The screen goes on top, whole and as wide as the frame; you take the rest underneath.</li><li>Use <strong>Zoom</strong> and ↕ to frame your face in your part.</li></ol>
         <p>A split shows the recording whole, so it switches the frame to <strong>Fit</strong>. If you change the shape of the video afterwards, click the layout again: the recording goes back to the middle when the frame changes.</p>
-        <h2>Good to know</h2>
+        <h2 id="good-to-know">Good to know</h2>
         <ul><li>A layout is for the whole video. What can change over time is when the webcam is on: <strong>From (s)</strong> and <strong>To (s)</strong> in its panel. A webcam at <strong>Full frame</strong> for ten seconds is a cut to you and back.</li><li><strong>Rectangle</strong>, <strong>Rounded</strong> and <strong>Circle</strong> change only its shape; <strong>Border</strong> and <strong>Shadow</strong> its edge.</li><li>Recorded <strong>To cut to</strong>, the webcam is in the <strong>Cameras</strong> card instead: it fills the frame during the stretches you give it, and director mode switches to it live.</li></ul>
         <nav class="next" aria-label="More tutorials">
           <a href="tutorial-auto-zoom.html"><span>Next</span>Auto-zoom and clicks</a>
           <a href="tutorials.html"><span>All</span>Every tutorial</a>
           <a href="https://github.com/scenebot-dev/website/releases/latest"><span>Free</span>Download Scenebot for Windows</a>
         </nav>
+        </div>
+        <aside class="doc-side">
+          <nav aria-label="On this page">
+            <strong>On this page</strong>
+            <a href="#record-the-webcam">Record the webcam</a>
+            <a href="#choose-a-layout-in-the-editor">Choose a layout in the editor</a>
+            <a href="#for-a-reel">For a reel</a>
+            <a href="#good-to-know">Good to know</a>
+          </nav>
+          <nav aria-label="Tutorials">
+            <strong>Tutorials</strong>
+            <a href="tutorial-record-your-screen.html">Record your screen</a>
+            <a href="tutorial-webcam.html" aria-current="page">Webcam and its layouts</a>
+            <a href="tutorial-auto-zoom.html">Auto-zoom and clicks</a>
+            <a href="tutorial-trim-and-cut.html">Trim, cut and speed</a>
+            <a href="tutorial-titles-and-background.html">Titles and background</a>
+            <a href="tutorial-subtitles.html">Subtitles and cutting by text</a>
+            <a href="tutorial-reels-and-people.html">Reels, people and director mode</a>
+            <a href="tutorial-export-and-share.html">Export and share</a>
+            <a href="webhooks.html">Webhooks</a>
+          </nav>
+        </aside>
       </article>
     </main>
 

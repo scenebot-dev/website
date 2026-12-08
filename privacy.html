@@ -65,28 +65,40 @@
     </header>
 
     <main id="main">
-      <article class="doc">
+      <article class="doc wide">
+        <div class="doc-main">
         <h1>Privacy</h1>
         <p class="lede">The short version: the app sends nothing about you to us, and this website sets no cookies. The rest of this page says exactly what happens, and when.</p>
         <p class="draft">Draft: the details marked in yellow are still to be filled in, and a lawyer should read this page before the site goes public.</p>
-        <h2>Who is responsible</h2>
+        <h2 id="who-is-responsible">Who is responsible</h2>
         <p>Scenebot is published by <mark>[to be filled in: the name of the person or company that publishes Scenebot]</mark>. For anything about privacy, write to <mark>[to be filled in: a contact email address]</mark>.</p>
-        <h2>The app</h2>
+        <h2 id="the-app">The app</h2>
         <p>Scenebot needs no account. Your recordings, projects, transcripts and settings are files on your own computer, and none of them is sent to us. The app reports no usage data and no errors.</p>
         <p>Recording, editing, transcription and finding people in a video all run on your computer. What a face reads like is used while a video is searched and is never written to a file.</p>
         <p>One request is made without your asking: once a day, and when it starts, the installed app asks GitHub whether a newer version has been published. The request carries the version of the app and, like any request, your IP address reaches GitHub, whose <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a> applies. A switch in the preferences turns it off.</p>
         <p>The first time you transcribe, and only after you agree, the app downloads the speech engine and a model from their public repositories.</p>
         <p>Anything else leaves your computer only through a connection you add yourself: a storage bucket of yours, a webhook, or a language model used with your own key. What is sent is what that connection is for (an exported video to your bucket, a short notice to your webhook, the text of a transcript to the language model), under the terms of that provider.</p>
         <p>An AI agent you connect through MCP sees what the tools return to it, such as a screenshot or a transcript, under the terms of whoever runs that agent. It cannot record your screen without asking you.</p>
-        <h2>This website</h2>
+        <h2 id="this-website">This website</h2>
         <p>The website has no accounts and no forms, and sets no cookies.</p>
         <p>Visits to this website are counted with Umami, which sets no cookies and builds no profile of you. It records the page, where the visit came from, the country and the kind of device and browser, as totals. It is not combined with anything else.</p>
         <p>Like every web server, the service that hosts the site keeps technical logs (IP address, time, the page asked for, browser) to keep it running and secure: the site is served by GitHub Pages, whose <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a> says what it keeps.</p>
         <p>Downloads and feedback are on GitHub. When you follow those links, GitHub is the one handling your data.</p>
-        <h2>Your rights</h2>
+        <h2 id="your-rights">Your rights</h2>
         <p>If you are in the European Union or the United Kingdom you can ask what data we hold about you, and have it corrected or deleted, by writing to <mark>[to be filled in: a contact email address]</mark>; given the above, the usual answer is that we hold none. You can also complain to your data protection authority.</p>
-        <h2>Changes</h2>
+        <h2 id="changes">Changes</h2>
         <p>If this page changes, its date changes with it. Last updated: 7 December 2026.</p>
+        </div>
+        <aside class="doc-side">
+          <nav aria-label="On this page">
+            <strong>On this page</strong>
+            <a href="#who-is-responsible">Who is responsible</a>
+            <a href="#the-app">The app</a>
+            <a href="#this-website">This website</a>
+            <a href="#your-rights">Your rights</a>
+            <a href="#changes">Changes</a>
+          </nav>
+        </aside>
       </article>
     </main>
 

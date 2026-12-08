@@ -64,29 +64,53 @@
     </header>
 
     <main id="main">
-      <article class="doc">
+      <article class="doc wide">
+        <div class="doc-main">
         <h1>Trim, cut, speed and transitions</h1>
         <p class="lede">Nothing here touches the recording: the edit is a list of what to leave out, applied when you export. Everything can be undone, today or next month.</p>
         <figure class="lead"><img src="assets/shots/transitions.webp" alt="The gallery of transitions in the Scenebot editor" width="1440" height="900" loading="eager" decoding="async" /></figure>
-        <h2>Trim the start and the end</h2>
+        <h2 id="trim-the-start-and-the-end">Trim the start and the end</h2>
         <ol class="steps"><li>Move the playhead to where the video should begin and click <strong>Start here</strong>.</li><li>Move it to where it should end and click <strong>End here</strong>.</li><li><strong>Reset trim</strong> brings the whole recording back.</li></ol>
         <p>The two numbers, <strong>Start (s)</strong> and <strong>End (s)</strong>, can also be typed.</p>
-        <h2>Cut something out of the middle</h2>
+        <h2 id="cut-something-out-of-the-middle">Cut something out of the middle</h2>
         <ol class="steps"><li>Put the playhead on the part to take out.</li><li>Click the scissors beside the time. One second is cut out at the playhead.</li><li>Drag the edges of the cut on the timeline until it covers exactly what should go.</li></ol>
         <p>Every cut is listed in the <strong>Cuts</strong> card, where it can be removed. With a transcript there is a quicker way: see <a href="tutorial-subtitles.html">Subtitles and cutting by text</a>.</p>
-        <h2>Transitions on the cuts</h2>
+        <h2 id="transitions-on-the-cuts">Transitions on the cuts</h2>
         <p>By default a cut is a plain cut. Each one has a mark on the timeline: click it to open the gallery of transitions (dissolve, through black or white, slides, wipes, zoom, blur) and pick one for that cut. In the <strong>Cuts</strong> card, the button that says <strong>Cut</strong> chooses one for all of them, and the list beside it how long it takes (0.3 to 1.5 s).</p>
         <p>A transition is made of what was cut, so the video is exactly as long as with plain cuts and nothing after it moves.</p>
-        <h2>Speed</h2>
+        <h2 id="speed">Speed</h2>
         <p><strong>Speed</strong> in the <strong>Video</strong> card plays the whole video from 0.5× to 4×. Subtitles, music and overlays keep their place.</p>
         <p><strong>Fade in</strong> and <strong>Fade out</strong> bring the video up from black and down to it, with its sound.</p>
-        <h2>Cleaner sound</h2>
+        <h2 id="cleaner-sound">Cleaner sound</h2>
         <p>In the <strong>Sound</strong> card, the cleaning list takes hum and noise out of the recording's own sound (light or strong), and <strong>Even loudness</strong> brings it to one level. The preview plays the sound as recorded: <strong>Listen</strong> plays eight seconds cleaned, to judge it before exporting.</p>
         <nav class="next" aria-label="More tutorials">
           <a href="tutorial-titles-and-background.html"><span>Next</span>Titles and background</a>
           <a href="tutorials.html"><span>All</span>Every tutorial</a>
           <a href="https://github.com/scenebot-dev/website/releases/latest"><span>Free</span>Download Scenebot for Windows</a>
         </nav>
+        </div>
+        <aside class="doc-side">
+          <nav aria-label="On this page">
+            <strong>On this page</strong>
+            <a href="#trim-the-start-and-the-end">Trim the start and the end</a>
+            <a href="#cut-something-out-of-the-middle">Cut something out of the middle</a>
+            <a href="#transitions-on-the-cuts">Transitions on the cuts</a>
+            <a href="#speed">Speed</a>
+            <a href="#cleaner-sound">Cleaner sound</a>
+          </nav>
+          <nav aria-label="Tutorials">
+            <strong>Tutorials</strong>
+            <a href="tutorial-record-your-screen.html">Record your screen</a>
+            <a href="tutorial-webcam.html">Webcam and its layouts</a>
+            <a href="tutorial-auto-zoom.html">Auto-zoom and clicks</a>
+            <a href="tutorial-trim-and-cut.html" aria-current="page">Trim, cut and speed</a>
+            <a href="tutorial-titles-and-background.html">Titles and background</a>
+            <a href="tutorial-subtitles.html">Subtitles and cutting by text</a>
+            <a href="tutorial-reels-and-people.html">Reels, people and director mode</a>
+            <a href="tutorial-export-and-share.html">Export and share</a>
+            <a href="webhooks.html">Webhooks</a>
+          </nav>
+        </aside>
       </article>
     </main>
 

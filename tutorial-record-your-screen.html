@@ -64,29 +64,53 @@
     </header>
 
     <main id="main">
-      <article class="doc">
+      <article class="doc wide">
+        <div class="doc-main">
         <h1>Record your screen</h1>
         <p class="lede">A recording in Scenebot is a project: the video, where you clicked and where the pointer went. This is how to make one, from the form to the editor.</p>
-        <h2>Start a recording</h2>
+        <h2 id="start-a-recording">Start a recording</h2>
         <ol class="steps"><li>Open Scenebot and click <strong>New recording</strong>, the first card of your projects.</li><li>Give it a <strong>Title</strong> if you like. Without one it is called "Untitled recording"; it can be renamed later.</li><li>Choose the <strong>Source</strong>: a whole screen or one window. A window opened after the list was made appears with the <strong>↻</strong> button beside it.</li><li>Tick the sound you want: <strong>Computer audio</strong> (what the computer plays) and <strong>Microphone</strong> (your voice). Both can be on.</li><li>Click <strong>Start recording</strong>. A countdown runs in the middle of the screen, then the recording begins.</li></ol>
         <p>Scenebot keeps its own windows out of the video, so it does not matter where its window is while you record.</p>
-        <h2>The options of the form</h2>
+        <h2 id="the-options-of-the-form">The options of the form</h2>
         <div class="table"><table><thead><tr><th>Option</th><th>What it does</th></tr></thead><tbody><tr><td><strong>Show shortcuts</strong></td><td>Notes the shortcuts you press (Ctrl + S, Alt + Tab, Esc…) so the video can show them as badges. Only shortcuts: what you type is never noted.</td></tr><tr><td><strong>Camera</strong></td><td>Records a webcam along with the screen, as its own video in the project. See <a href="tutorial-webcam.html">Record with your webcam</a>.</td></tr><tr><td><strong>Template</strong></td><td>A look you saved in the editor (background, zoom, texts, sound, subtitles) put on the recording as soon as it is saved.</td></tr></tbody></table></div>
-        <h2>While it records</h2>
+        <h2 id="while-it-records">While it records</h2>
         <figure><img src="assets/shots/recording-bar.webp" alt="The recording bar: a red dot, the time recorded, a pause button and a stop button" width="636" height="192" loading="lazy" decoding="async" /><figcaption>The bar that floats over the screen while you record. It is not in the video.</figcaption></figure>
         <p>A small bar floats over the screen with a pulsing red dot and the time recorded so far.</p>
         <ul><li><strong>Pause</strong> stops the recording without ending it: the dot turns amber and the time stands still. The same button resumes.</li><li><strong>Stop</strong> ends the recording and saves it.</li><li>Drag the bar by any part but its buttons to move it out of the way. It never takes the focus from the window you are recording.</li></ul>
         <p>Two shortcuts work from any app, with Scenebot out of sight: <strong>Ctrl + Shift + F9</strong> starts and stops a recording, and <strong>Ctrl + Shift + F10</strong> pauses and resumes it. They are listed in <strong>Preferences</strong> &gt; <strong>Recording</strong>.</p>
-        <h2>When you stop</h2>
+        <h2 id="when-you-stop">When you stop</h2>
         <p>The bar and the window say <strong>Saving…</strong> for a moment, a little longer when a camera was recorded. Then the editor opens on what you just recorded.</p>
         <p>To go back to your projects instead, open <strong>Preferences</strong> (the gear), choose <strong>Recording</strong> and turn off <strong>Open the editor when a recording ends</strong>. The new recording is then the first card of the list; a click on it opens the editor.</p>
-        <h2>The countdown</h2>
+        <h2 id="the-countdown">The countdown</h2>
         <p>In <strong>Preferences</strong> &gt; <strong>Recording</strong>, <strong>Countdown before a recording starts</strong> can be Off, 3, 5 or 10 seconds. Clicking the button again while it counts cancels it.</p>
         <nav class="next" aria-label="More tutorials">
           <a href="tutorial-webcam.html"><span>Next</span>Webcam and its layouts</a>
           <a href="tutorials.html"><span>All</span>Every tutorial</a>
           <a href="https://github.com/scenebot-dev/website/releases/latest"><span>Free</span>Download Scenebot for Windows</a>
         </nav>
+        </div>
+        <aside class="doc-side">
+          <nav aria-label="On this page">
+            <strong>On this page</strong>
+            <a href="#start-a-recording">Start a recording</a>
+            <a href="#the-options-of-the-form">The options of the form</a>
+            <a href="#while-it-records">While it records</a>
+            <a href="#when-you-stop">When you stop</a>
+            <a href="#the-countdown">The countdown</a>
+          </nav>
+          <nav aria-label="Tutorials">
+            <strong>Tutorials</strong>
+            <a href="tutorial-record-your-screen.html" aria-current="page">Record your screen</a>
+            <a href="tutorial-webcam.html">Webcam and its layouts</a>
+            <a href="tutorial-auto-zoom.html">Auto-zoom and clicks</a>
+            <a href="tutorial-trim-and-cut.html">Trim, cut and speed</a>
+            <a href="tutorial-titles-and-background.html">Titles and background</a>
+            <a href="tutorial-subtitles.html">Subtitles and cutting by text</a>
+            <a href="tutorial-reels-and-people.html">Reels, people and director mode</a>
+            <a href="tutorial-export-and-share.html">Export and share</a>
+            <a href="webhooks.html">Webhooks</a>
+          </nav>
+        </aside>
       </article>
     </main>
 

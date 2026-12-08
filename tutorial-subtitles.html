@@ -64,30 +64,55 @@
     </header>
 
     <main id="main">
-      <article class="doc">
+      <article class="doc wide">
+        <div class="doc-main">
         <h1>Subtitles, and cutting by the text</h1>
         <p class="lede">Scenebot writes down what is said on your own computer: no upload, no account. The transcript becomes the subtitles, and a way of cutting the video by reading it.</p>
         <figure class="lead"><img src="assets/shots/subtitles.webp" alt="Subtitles with a look over a video in the Scenebot editor" width="1440" height="900" loading="eager" decoding="async" /></figure>
-        <h2>Transcribe</h2>
+        <h2 id="transcribe">Transcribe</h2>
         <ol class="steps"><li>In the <strong>Transcript</strong> card choose the language, or leave <strong>Detect language</strong>.</li><li>Choose how careful it should be: <strong>Fast</strong>, <strong>Balanced</strong> or <strong>Best</strong>. Better takes longer.</li><li>Click <strong>Transcribe</strong>.</li></ol>
         <p>The first time, Scenebot asks before downloading the speech engine and a model. After that it works offline.</p>
-        <h2>Correct them</h2>
+        <h2 id="correct-them">Correct them</h2>
         <p>The subtitles are listed in the card. Click one to go to its moment, and edit its text to correct it. <strong>Reset</strong> goes back to what was heard.</p>
-        <h2>Their look</h2>
+        <h2 id="their-look">Their look</h2>
         <ul><li><strong>Size</strong>, the colour, <strong>Dark plate</strong> behind them, and whether they sit at the <strong>Bottom</strong>, the <strong>Middle</strong> or the <strong>Top</strong>.</li><li>A look like the titles have: choose one in the list, or click <strong>See all</strong> to pick it by eye.</li><li><strong>Light up each word as it is said</strong> colours each word at its moment, the way reels do.</li></ul>
-        <h2>Cut by reading</h2>
+        <h2 id="cut-by-reading">Cut by reading</h2>
         <p>Each subtitle has <strong>Cut</strong>: it takes that sentence out of the video. <strong>Keep</strong> brings it back.</p>
         <ul><li><strong>Cut the pauses</strong> takes out the stretches of more than a second in which nothing is said.</li><li><strong>Cut the fillers</strong> takes out the ums and ahs the transcript wrote down. It only knows the ones the transcriber kept, which are not all of them.</li></ul>
         <p>These are ordinary cuts: they show on the timeline and in the <strong>Cuts</strong> card, and can have transitions.</p>
-        <h2>Other languages</h2>
+        <h2 id="other-languages">Other languages</h2>
         <p>Scenebot does not translate by itself. An AI agent connected over MCP can read the subtitles, translate them and save the translation; <strong>Language</strong> in the card then chooses which one the video shows.</p>
-        <h2>As a file</h2>
+        <h2 id="as-a-file">As a file</h2>
         <p><strong>Subtitles (.srt)</strong> in the Export menu writes the subtitles the video shows as a file to upload beside it, timed for the finished video: trim, cuts and speed included.</p>
         <nav class="next" aria-label="More tutorials">
           <a href="tutorial-reels-and-people.html"><span>Next</span>Reels, people and director mode</a>
           <a href="tutorials.html"><span>All</span>Every tutorial</a>
           <a href="https://github.com/scenebot-dev/website/releases/latest"><span>Free</span>Download Scenebot for Windows</a>
         </nav>
+        </div>
+        <aside class="doc-side">
+          <nav aria-label="On this page">
+            <strong>On this page</strong>
+            <a href="#transcribe">Transcribe</a>
+            <a href="#correct-them">Correct them</a>
+            <a href="#their-look">Their look</a>
+            <a href="#cut-by-reading">Cut by reading</a>
+            <a href="#other-languages">Other languages</a>
+            <a href="#as-a-file">As a file</a>
+          </nav>
+          <nav aria-label="Tutorials">
+            <strong>Tutorials</strong>
+            <a href="tutorial-record-your-screen.html">Record your screen</a>
+            <a href="tutorial-webcam.html">Webcam and its layouts</a>
+            <a href="tutorial-auto-zoom.html">Auto-zoom and clicks</a>
+            <a href="tutorial-trim-and-cut.html">Trim, cut and speed</a>
+            <a href="tutorial-titles-and-background.html">Titles and background</a>
+            <a href="tutorial-subtitles.html" aria-current="page">Subtitles and cutting by text</a>
+            <a href="tutorial-reels-and-people.html">Reels, people and director mode</a>
+            <a href="tutorial-export-and-share.html">Export and share</a>
+            <a href="webhooks.html">Webhooks</a>
+          </nav>
+        </aside>
       </article>
     </main>
 

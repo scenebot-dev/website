@@ -64,27 +64,51 @@
     </header>
 
     <main id="main">
-      <article class="doc">
+      <article class="doc wide">
+        <div class="doc-main">
         <h1>Auto-zoom, click effects and the pointer</h1>
         <p class="lede">Scenebot notes where you click while you record. In the editor that becomes a camera that moves in on each click, without keyframes.</p>
         <figure class="lead"><img src="assets/shots/app-editor.webp" alt="The Scenebot editor with a recording, its timeline and the side panel" width="2160" height="1350" loading="eager" decoding="async" /></figure>
-        <h2>Turn it on</h2>
+        <h2 id="turn-it-on">Turn it on</h2>
         <p>A recording with clicks starts with auto-zoom on. It is in the <strong>Zoom and clicks</strong> card: <strong>Auto-zoom: follow each click with the camera</strong>. Play the video to see it.</p>
         <ul><li>The slider beside it is how far the camera goes in, from 1.2× to 3×.</li><li><strong>Motion</strong> is how fast it moves in and back out, for the whole video.</li><li>A recording with no clicks, or an imported video, has nothing to follow: the card says so.</li></ul>
-        <h2>One click at a time</h2>
+        <h2 id="one-click-at-a-time">One click at a time</h2>
         <p>Each click is a dot on the timeline. Click a dot to select that click; its own controls appear in the card:</p>
         <ul><li><strong>Zoom in on it</strong>: untick it and the camera stays wide through that click.</li><li><strong>Depth</strong> and <strong>Motion</strong> for this click only, when it should be closer or calmer than the rest.</li></ul>
-        <h2>Click effects</h2>
+        <h2 id="click-effects">Click effects</h2>
         <p><strong>Click effect</strong> marks each click in the picture: <strong>Ripple</strong>, <strong>Flash</strong>, <strong>Spot</strong>, or <strong>None</strong>.</p>
-        <h2>The pointer</h2>
+        <h2 id="the-pointer">The pointer</h2>
         <p><strong>Pointer</strong> draws another pointer over the recorded one, so it can be seen in a small video: <strong>Bigger arrow</strong>, <strong>Highlight</strong> or <strong>Ring</strong>, with its size and colour. <strong>Smooth the pointer's path</strong> evens out a shaky hand.</p>
-        <h2>Shortcuts on the video</h2>
+        <h2 id="shortcuts-on-the-video">Shortcuts on the video</h2>
         <p>If you ticked <strong>Show shortcuts</strong> when recording, each shortcut you pressed shows as a badge at its moment. <strong>Show the shortcuts pressed</strong>, in the same card, turns them off and on.</p>
         <nav class="next" aria-label="More tutorials">
           <a href="tutorial-trim-and-cut.html"><span>Next</span>Trim, cut and speed</a>
           <a href="tutorials.html"><span>All</span>Every tutorial</a>
           <a href="https://github.com/scenebot-dev/website/releases/latest"><span>Free</span>Download Scenebot for Windows</a>
         </nav>
+        </div>
+        <aside class="doc-side">
+          <nav aria-label="On this page">
+            <strong>On this page</strong>
+            <a href="#turn-it-on">Turn it on</a>
+            <a href="#one-click-at-a-time">One click at a time</a>
+            <a href="#click-effects">Click effects</a>
+            <a href="#the-pointer">The pointer</a>
+            <a href="#shortcuts-on-the-video">Shortcuts on the video</a>
+          </nav>
+          <nav aria-label="Tutorials">
+            <strong>Tutorials</strong>
+            <a href="tutorial-record-your-screen.html">Record your screen</a>
+            <a href="tutorial-webcam.html">Webcam and its layouts</a>
+            <a href="tutorial-auto-zoom.html" aria-current="page">Auto-zoom and clicks</a>
+            <a href="tutorial-trim-and-cut.html">Trim, cut and speed</a>
+            <a href="tutorial-titles-and-background.html">Titles and background</a>
+            <a href="tutorial-subtitles.html">Subtitles and cutting by text</a>
+            <a href="tutorial-reels-and-people.html">Reels, people and director mode</a>
+            <a href="tutorial-export-and-share.html">Export and share</a>
+            <a href="webhooks.html">Webhooks</a>
+          </nav>
+        </aside>
       </article>
     </main>
 

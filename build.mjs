@@ -662,6 +662,25 @@ ${GUIDES.map((g) => `          <li><a href="${g.file}"><strong>${g.crumb}</stron
 )
 const draft = !OWNER.name || !OWNER.email
 const hidden = (d) => d.robots || (draft && d.parts.length && !d.guide ? 'noindex' : '')
+// An address inside a page for each of its sections, from its title.
+const slug = (title) => title.toLowerCase().replace(/<[^>]*>/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+// Beside a long page: its sections, and for a tutorial the other tutorials.
+const aside = (d) => `
+        <aside class="doc-side">
+          <nav aria-label="On this page">
+            <strong>On this page</strong>
+${d.parts.map(([title]) => `            <a href="#${slug(title)}">${title}</a>`).join('\n')}
+          </nav>${
+            d.file.startsWith('tutorial-') || d.file === 'webhooks.html'
+              ? `
+          <nav aria-label="Tutorials">
+            <strong>Tutorials</strong>
+${GUIDES.map((g) => `            <a href="${g.file}"${g.file === d.file ? ' aria-current="page"' : ''}>${g.crumb}</a>`).join('\n')}
+            <a href="webhooks.html"${d.file === 'webhooks.html' ? ' aria-current="page"' : ''}>Webhooks</a>
+          </nav>`
+              : ''
+          }
+        </aside>`
 const text = (d) => `<!doctype html>
 <html lang="en">
   <head>
@@ -675,10 +694,12 @@ const text = (d) => `<!doctype html>
     ${bar(d.file)}
 
     <main id="main">
-      <article class="doc">
+      <article class="doc${d.parts.length ? ' wide' : d.guide ? ' list' : ''}">
+        <div class="doc-main">
         <h1>${d.h1}</h1>
         <p class="lede">${d.lede}</p>${d.image ? `\n        <figure class="lead">${shot(d.image[0], d.image[1], true)}</figure>` : ''}${d.parts.length && draft && !d.guide ? '\n        <p class="draft">Draft: the details marked in yellow are still to be filled in, and a lawyer should read this page before the site goes public.</p>' : ''}
-${d.parts.map(([title, ...paragraphs]) => `        <h2>${title}</h2>\n` + paragraphs.map((p) => (/^<(pre|div|ol|ul|figure)/.test(p) ? `        ${p}` : `        <p>${p}</p>`)).join('\n')).join('\n')}${d.after ?? ''}
+${d.parts.map(([title, ...paragraphs]) => `        <h2 id="${slug(title)}">${title}</h2>\n` + paragraphs.map((p) => (/^<(pre|div|ol|ul|figure)/.test(p) ? `        ${p}` : `        <p>${p}</p>`)).join('\n')).join('\n')}${d.after ?? ''}
+        </div>${d.parts.length ? aside(d) : ''}
       </article>
     </main>
 
