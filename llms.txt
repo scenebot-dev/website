@@ -13,4 +13,4 @@
 
 ## Source
 
-- [Repository](https://github.com/scenebot-dev/scenebot)
+- [Downloads and release notes](https://github.com/scenebot-dev/website/releases/latest)

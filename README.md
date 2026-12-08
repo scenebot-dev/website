@@ -38,8 +38,8 @@ Three settings at the top of `build.mjs`:
   every page; all three work without cookies, so no consent banner is needed, and the privacy page says which one is
   used. Clicks on the download link are counted as a "Download" event (Umami and Plausible).
 
-Also: the download and GitHub links point at `github.com/scenebot-dev/scenebot`, which answers 404 until the
-repository is public and a release is published. Serve `404.html` for addresses that do not exist (most static hosts
+The app's own repository is private, so the installers are published as releases of this repository, and the
+download buttons and the feedback link point here. Serve `404.html` for addresses that do not exist (most static hosts
 do it by themselves).
 
 ## What is in the pictures

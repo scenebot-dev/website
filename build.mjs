@@ -101,7 +101,6 @@ const bar = (current) => `<header class="bar" id="bar">
         <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mega">What it does</button>
         <a href="mcp.html"${current === 'mcp.html' ? ' aria-current="page"' : ''}>Agents</a>
         <a href="index.html#yours">Privacy</a>
-        <a href="https://github.com/scenebot-dev/scenebot">GitHub</a>
       </nav>
       <a class="button small" href="index.html#get">Get Scenebot</a>
       <div class="mega" id="mega">
@@ -123,8 +122,7 @@ const foot = () => `<footer class="foot">
       </div>
       <nav class="foot-links" aria-label="All pages">
 ${MENU.flatMap((g) => g.items).map((i) => `        <a href="${i.href}">${i.name}</a>`).join('\n')}
-        <a href="https://github.com/scenebot-dev/scenebot">GitHub</a>
-        <a href="https://github.com/scenebot-dev/scenebot/issues/new/choose">Send feedback</a>
+        <a href="https://github.com/scenebot-dev/website/issues/new">Send feedback</a>
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
       </nav>
@@ -226,8 +224,8 @@ ${p.more
         <h2>Get Scenebot</h2>
         <p>Scenebot is in early development. It runs on Windows 10 and 11 today, and a macOS version is being worked on. It is free software: no account, no watermark, and nothing about you is sent anywhere.</p>
         <div class="actions">
-          <a class="button" href="https://github.com/scenebot-dev/scenebot/releases/latest">Download for Windows</a>
-          <a class="link" href="https://github.com/scenebot-dev/scenebot">Source on GitHub</a>
+          <a class="button" href="https://github.com/scenebot-dev/website/releases/latest">Download for Windows</a>
+          <a class="link" href="https://github.com/scenebot-dev/website/releases/latest">Release notes</a>
         </div>
       </section>
     </main>
@@ -557,8 +555,8 @@ const TEXTS = [
         'This website',
         'The website has no accounts and no forms, and sets no cookies.',
         counted,
-        `Like every web server, the service that hosts the site keeps technical logs (IP address, time, the page asked for, browser) for a short time to keep it running and secure: ${missing('the hosting provider and how long it keeps logs')}.`,
-        'Downloads, the source code and feedback are on GitHub. When you follow those links, GitHub is the one handling your data.'
+        `Like every web server, the service that hosts the site keeps technical logs (IP address, time, the page asked for, browser) to keep it running and secure: ${'the site is served by GitHub Pages, whose <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a> says what it keeps'}.`,
+        'Downloads and feedback are on GitHub. When you follow those links, GitHub is the one handling your data.'
       ],
       [
         'Your rights',
@@ -578,7 +576,7 @@ const TEXTS = [
       [
         'The licence of the software',
         'Scenebot is licensed under the <a href="https://www.gnu.org/licenses/agpl-3.0.html">GNU Affero General Public License, version 3</a>. You may use it for any purpose, study it, change it and share it under the same licence. Where that licence and this page differ about the software, the licence is what counts.',
-        'Scenebot is distributed with other programs that keep their own licences, FFmpeg among them. They are listed in the third-party notices installed with the app and in its repository.'
+        'Scenebot is distributed with other programs that keep their own licences, FFmpeg among them. They are listed in the third-party notices installed with the app.'
       ],
       [
         'No warranty',
@@ -654,7 +652,7 @@ if (SITE) writeFileSync(join(here, 'CNAME'), new URL(SITE).hostname + String.fro
 writeFileSync(join(here, '.nojekyll'), '')
 writeFileSync(
   join(here, 'llms.txt'),
-  `# Scenebot\n\n> A screen recorder and video editor for Windows that AI agents drive over MCP: demo videos of your app, made by your AI agent. Free software (AGPL-3.0); everything runs on the user's computer.\n\n## Pages\n\n${PAGES.map((p) => `- [${p.crumb}](${address(p.file)}): ${p.description}`).join('\n')}\n\n## Source\n\n- [Repository](https://github.com/scenebot-dev/scenebot)\n`
+  `# Scenebot\n\n> A screen recorder and video editor for Windows that AI agents drive over MCP: demo videos of your app, made by your AI agent. Free software (AGPL-3.0); everything runs on the user's computer.\n\n## Pages\n\n${PAGES.map((p) => `- [${p.crumb}](${address(p.file)}): ${p.description}`).join('\n')}\n\n## Source\n\n- [Downloads and release notes](https://github.com/scenebot-dev/website/releases/latest)\n`
 )
 
 // The home page keeps its own body; its head, bar and footer are the shared ones.
