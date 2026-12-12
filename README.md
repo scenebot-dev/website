@@ -60,6 +60,10 @@ Google Search Console has the domain (verified by a TXT record at the DNS) and t
 site's IndexNow key: after changing pages, tell Bing, Yandex and the others with a POST to
 `https://api.indexnow.org/indexnow` listing the addresses of `sitemap.xml`.
 
+## Blog and comparisons
+
+`posts.mjs` holds the blog posts and the pages that compare Scenebot with another recorder (`scenebot-vs-*.html`); `blog.html` lists them. What a comparison says about the other product was read on that product's own site on the day in `READ`, and each page links to where: read those pages again before changing a row, and never write about another product from memory.
+
 ## Tutorials
 
 `tutorials.mjs` holds the tutorials as data (one page per task); `build.mjs` turns each into a page and makes

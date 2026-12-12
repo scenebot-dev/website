@@ -1027,3 +1027,27 @@ code {
   padding: 1px 4px;
   border-radius: 3px;
 }
+
+/* The blog: a video in a post, the day it was written, and the second list of its index. */
+.doc figure video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  background: #0f1730;
+}
+
+.doc .dated {
+  margin-top: 0.5rem;
+  color: var(--muted, #5b6478);
+  font-size: 0.95rem;
+}
+
+.doc .list-title {
+  margin: 2.5rem 0 0.75rem;
+  font-size: 1.25rem;
+}
+
+.doc pre {
+  overflow-x: auto;
+}

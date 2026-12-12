@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Product demos that do not go out of date | Scenebot blog</title>
+    <meta name="description" content="A product demo is out of date the day the interface changes. Scenebot 0.1.4 keeps the steps instead of the video: do it once in a browser, and record it again whenever you want." />
+    <link rel="canonical" href="https://scenebot.dev/blog-demos-that-do-not-go-out-of-date.html" />
+    <meta property="og:site_name" content="Scenebot" />
+    <meta property="og:title" content="Product demos that do not go out of date | Scenebot blog" />
+    <meta property="og:description" content="A product demo is out of date the day the interface changes. Scenebot 0.1.4 keeps the steps instead of the video: do it once in a browser, and record it again whenever you want." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://scenebot.dev/blog-demos-that-do-not-go-out-of-date.html" />
+    <meta property="og:image" content="https://scenebot.dev/assets/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f1f4f9" />
+    <link rel="icon" href="assets/icon.png" />
+    <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="f7b0e318-70bd-424d-a22c-73d31cc3fffa" data-domains="scenebot.dev,www.scenebot.dev"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the content</a>
+
+    <header class="bar" id="bar">
+      <a class="brand" href="index.html" aria-label="Scenebot, home">
+        <img src="assets/icon.png" alt="" width="28" height="28" />
+        <span class="wordmark">Scene<span>bot</span></span>
+      </a>
+      <nav aria-label="Site">
+        <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mega">What it does</button>
+        <a href="mcp.html">Agents</a>
+        <a href="index.html#yours">Privacy</a>
+      </nav>
+      <a class="button small" href="index.html#get">Get Scenebot</a>
+      <div class="mega" id="mega">
+        <div class="mega-group">
+          <p class="mega-title">What you make</p>
+          <ul>
+            <li><a href="product-demos.html"><strong>Product demos</strong><span>Your AI agent records your web app and makes the video again when it changes.</span></a></li>
+            <li><a href="podcast-video-editor.html"><strong>Interviews and podcasts</strong><span>Find the people, follow who you choose, and cut live in director mode.</span></a></li>
+            <li><a href="reels.html"><strong>Reels and shorts</strong><span>Short vertical clips out of a long video, never cut mid-sentence.</span></a></li>
+          </ul>
+        </div>
+        <div class="mega-group">
+          <p class="mega-title">The app</p>
+          <ul>
+            <li><a href="screen-recorder.html"><strong>Screen recorder</strong><span>A screen or a window, with a camera, that notes where you clicked.</span></a></li>
+            <li><a href="video-editor.html"><strong>Video editor</strong><span>Auto-zoom, titles, transitions, subtitles and export. The recording is never changed.</span></a></li>
+            <li><a href="mcp.html"><strong>AI agents (MCP)</strong><span>The tools Claude and other agents get, and what they must ask you first.</span></a></li>
+          </ul>
+        </div>
+        <div class="mega-group">
+          <p class="mega-title">Learn</p>
+          <ul>
+            <li><a href="tutorials.html"><strong>Tutorials</strong><span>Step by step: record, edit, make reels, export and share.</span></a></li>
+            <li><a href="tutorial-webcam.html"><strong>Webcam and its layouts</strong><span>See yourself while you record, then a circle, a split screen or the whole frame.</span></a></li>
+            <li><a href="webhooks.html"><strong>Webhooks</strong><span>Start a workflow when a recording, a transcript or an export is ready.</span></a></li>
+            <li><a href="blog.html"><strong>Blog</strong><span>What is new, how things are made, and how Scenebot compares.</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <article class="doc wide">
+        <div class="doc-main">
+        <h1>Product demos that do not go out of date</h1>
+        <p class="lede">A demo video is a recording of an interface that will change. Scenebot 0.1.4 keeps the steps instead: do the thing once in a browser, and the video can be made again next week, next release, or on a phone.</p>
+        <p class="dated"><time datetime="2026-12-12">12 December 2026</time></p>
+        <figure class="lead"><img src="assets/shots/web-scripts.webp" alt="The Web scripts view of Scenebot, with the steps of a made-up script" width="1920" height="1233" loading="eager" decoding="async" /></figure>
+        <h2 id="the-video-is-the-wrong-thing-to-keep">The video is the wrong thing to keep</h2>
+        <p>Everybody who has recorded a product demo knows the second recording. A button moved, a label changed, the plan names are new, and the video on the landing page shows an app that no longer exists. So you clear an afternoon, rehearse the clicks and record it all again.</p>
+        <p>What stays true between the two recordings is not the picture. It is the list of things you did: open this page, type a name, pick a plan, press the button. If that list is kept, the picture can be made again by a machine.</p>
+        <h2 id="do-it-once">Do it once</h2>
+        <p>Scenebot already played such lists, called web scripts, when an AI agent wrote them. From 0.1.4 you do not need an agent, or to write anything:</p>
+        <ol class="steps"><li>Open <strong>Web scripts</strong> and click <strong>Record steps</strong>.</li><li>A clean browser opens. Do what the video should show, once.</li><li>Close it. What you clicked, typed and scrolled is now a script.</li></ol>
+        <p>No video is made while you do it, and nothing leaves your computer. The script is a short list you can read and correct: each step says what it does and what on the page it acts on, by its id or by what a button says.</p>
+        <p><strong>Record the video</strong> then plays the steps in a browser of its own. The pointer glides to each target, every click is noted so the camera can move in on it, and the result opens in the editor as a project like any other.</p>
+        <h2 id="passwords-stay-out-of-it">Passwords stay out of it</h2>
+        <p>A demo of a real product usually starts by signing in, and a list of steps is a file. So what you type in a password field is never read while you record the steps: the step only says that a secret goes there.</p>
+        <p>When the video is recorded, you choose for each secret: Scenebot asks you for it every time, or keeps it on your computer, encrypted by Windows itself. Either way its value is in no script and no project.</p>
+        <h2 id="the-same-steps-another-screen">The same steps, another screen</h2>
+        <p>Because the steps are kept and not the pixels, the same script can be played on another screen. Change <strong>Desktop browser</strong> to <strong>Phone</strong> and the page is served its mobile layout and tapped instead of clicked; the video comes out upright, ready for a reel, and can sit inside the body of a phone.</p>
+        <figure><img src="assets/shots/frames.webp" alt="A made-up web app recorded as a desktop page inside a browser window, and on a phone inside a phone" width="2016" height="900" loading="lazy" decoding="async" /><figcaption>One made-up app, recorded twice from the same steps.</figcaption></figure>
+        <h2 id="what-it-does-not-do-yet">What it does not do yet</h2>
+        <p>It is the first version, and it has only been tried by us. While you record steps, these are not noted: choosing in a drop-down list, dragging, uploading a file, menus that open on hover, new tabs and frames inside a page. Steps can be added by hand for some of them.</p>
+        <p>If your app breaks it, <a href="https://github.com/scenebot-dev/website/issues/new">tell us where</a>. The <a href="tutorial-web-scripts.html">web scripts tutorial</a> goes through all of it step by step.</p>
+        <nav class="next" aria-label="More">
+          <a href="blog.html"><span>Blog</span>Every post</a>
+          <a href="tutorials.html"><span>Learn</span>Tutorials</a>
+          <a href="https://github.com/scenebot-dev/website/releases/latest"><span>Free</span>Download Scenebot for Windows</a>
+        </nav>
+        </div>
+        <aside class="doc-side">
+          <nav aria-label="On this page">
+            <strong>On this page</strong>
+            <a href="#the-video-is-the-wrong-thing-to-keep">The video is the wrong thing to keep</a>
+            <a href="#do-it-once">Do it once</a>
+            <a href="#passwords-stay-out-of-it">Passwords stay out of it</a>
+            <a href="#the-same-steps-another-screen">The same steps, another screen</a>
+            <a href="#what-it-does-not-do-yet">What it does not do yet</a>
+          </nav>
+          <nav aria-label="Blog">
+            <strong>Blog</strong>
+            <a href="scenebot-vs-screen-studio.html">Scenebot and Screen Studio</a>
+            <a href="scenebot-vs-loom.html">Scenebot and Loom</a>
+            <a href="scenebot-vs-obs-studio.html">Scenebot and OBS Studio</a>
+            <a href="scenebot-vs-camtasia.html">Scenebot and Camtasia</a>
+            <a href="blog-demos-that-do-not-go-out-of-date.html" aria-current="page">Demos that do not go out of date</a>
+            <a href="blog-a-promo-video-from-four-small-files.html">A promo video from four small files</a>
+          </nav>
+        </aside>
+      </article>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-top">
+        <span class="wordmark">Scene<span>bot</span></span>
+        <span>Free software under the AGPL-3.0.</span>
+      </div>
+      <nav class="foot-links" aria-label="All pages">
+        <a href="product-demos.html">Product demos</a>
+        <a href="podcast-video-editor.html">Interviews and podcasts</a>
+        <a href="reels.html">Reels and shorts</a>
+        <a href="screen-recorder.html">Screen recorder</a>
+        <a href="video-editor.html">Video editor</a>
+        <a href="mcp.html">AI agents (MCP)</a>
+        <a href="tutorials.html">Tutorials</a>
+        <a href="tutorial-webcam.html">Webcam and its layouts</a>
+        <a href="webhooks.html">Webhooks</a>
+        <a href="blog.html">Blog</a>
+        <a href="https://github.com/scenebot-dev/website/issues/new">Send feedback</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

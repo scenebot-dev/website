@@ -6,6 +6,7 @@ import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 import { tutorials } from './tutorials.mjs'
+import { posts } from './posts.mjs'
 
 const here = dirname(fileURLToPath(import.meta.url))
 const esc = (s) => s.split('&').join('&amp;').split('<').join('&lt;').split('>').join('&gt;').split('"').join('&quot;')
@@ -97,7 +98,8 @@ const MENU = [
     items: [
       { href: 'tutorials.html', name: 'Tutorials', says: 'Step by step: record, edit, make reels, export and share.' },
       { href: 'tutorial-webcam.html', name: 'Webcam and its layouts', says: 'See yourself while you record, then a circle, a split screen or the whole frame.' },
-      { href: 'webhooks.html', name: 'Webhooks', says: 'Start a workflow when a recording, a transcript or an export is ready.' }
+      { href: 'webhooks.html', name: 'Webhooks', says: 'Start a workflow when a recording, a transcript or an export is ready.' },
+      { href: 'blog.html', name: 'Blog', says: 'What is new, how things are made, and how Scenebot compares.' }
     ]
   }
 ]
@@ -672,6 +674,40 @@ ${GUIDES.map((g) => `          <li><a href="${g.file}"><strong>${g.crumb}</stron
   },
   ...GUIDES
 )
+// The blog: posts by date, and the pages that compare Scenebot with another recorder.
+const POSTS = posts({ shot }).map((p) => ({ ...p, guide: true }))
+const WRITTEN = POSTS.filter((p) => p.kind === 'post')
+const COMPARED = POSTS.filter((p) => p.kind === 'compare')
+const day = (date) => new Date(date + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
+for (const p of POSTS) {
+  p.lede = `${p.lede}</p>\n        <p class="dated"><time datetime="${p.date}">${day(p.date)}</time>`
+  p.after = `
+        <nav class="next" aria-label="More">
+          <a href="blog.html"><span>Blog</span>Every post</a>
+          <a href="tutorials.html"><span>Learn</span>Tutorials</a>
+          <a href="${DOWNLOAD}"><span>Free</span>Download Scenebot for Windows</a>
+        </nav>`
+}
+const postList = (items) => `
+        <ol class="guide-list">
+${items.map((p) => `          <li><a href="${p.file}"><strong>${p.crumb}</strong><span>${p.says}</span></a></li>`).join('\n')}
+        </ol>`
+TEXTS.splice(
+  TEXTS.findIndex((d) => d.file === '404.html'),
+  0,
+  {
+    file: 'blog.html',
+    guide: true,
+    crumb: 'Blog',
+    title: 'Scenebot blog: what is new and how things are made',
+    description: 'News of Scenebot, how its own videos are made, and honest comparisons with other screen recorders.',
+    h1: 'Blog',
+    lede: 'What is new in Scenebot, how we make our own videos with it, and how it compares with other recorders.',
+    parts: [],
+    after: postList(WRITTEN) + (COMPARED.length ? `\n        <h2 class="list-title">Compared with other recorders</h2>` + postList(COMPARED) : '')
+  },
+  ...POSTS
+)
 const draft = !OWNER.name || !OWNER.email
 const hidden = (d) => d.robots || (draft && d.parts.length && !d.guide ? 'noindex' : '')
 // An address inside a page for each of its sections, from its title.
@@ -689,6 +725,14 @@ ${d.parts.map(([title]) => `            <a href="#${slug(title)}">${title}</a>`)
             <strong>Tutorials</strong>
 ${GUIDES.map((g) => `            <a href="${g.file}"${g.file === d.file ? ' aria-current="page"' : ''}>${g.crumb}</a>`).join('\n')}
             <a href="webhooks.html"${d.file === 'webhooks.html' ? ' aria-current="page"' : ''}>Webhooks</a>
+          </nav>`
+              : ''
+          }${
+            POSTS.some((p) => p.file === d.file)
+              ? `
+          <nav aria-label="Blog">
+            <strong>Blog</strong>
+${POSTS.map((p) => `            <a href="${p.file}"${p.file === d.file ? ' aria-current="page"' : ''}>${p.crumb}</a>`).join('\n')}
           </nav>`
               : ''
           }

@@ -21,6 +21,13 @@
 - [Reels, people and director mode](https://scenebot.dev/tutorial-reels-and-people.html): Give a video another shape, find the people in it and follow who you choose, cut between them in director mode, and find reels in a long video.
 - [Web scripts](https://scenebot.dev/tutorial-web-scripts.html): Do something once on a web page and Scenebot keeps the steps: correct them, then record the video as often as you want, on a desktop or a phone screen.
 - [Export and share](https://scenebot.dev/tutorial-export-and-share.html): Choose where the video is going and export it as MP4 or GIF; upload it to your own bucket with a page to share it, and tell your workflows.
+- [Blog](https://scenebot.dev/blog.html): News of Scenebot, how its own videos are made, and honest comparisons with other screen recorders.
+- [Scenebot and Screen Studio](https://scenebot.dev/scenebot-vs-screen-studio.html): Screen Studio and Scenebot side by side: where each runs, what it costs, automatic zoom, where recordings live, editing and AI agents. With when Screen Studio is the better choice.
+- [Scenebot and Loom](https://scenebot.dev/scenebot-vs-loom.html): Loom and Scenebot side by side: where each runs, what it costs, automatic zoom, where recordings live, editing and AI agents. With when Loom is the better choice.
+- [Scenebot and OBS Studio](https://scenebot.dev/scenebot-vs-obs-studio.html): OBS Studio and Scenebot side by side: where each runs, what it costs, automatic zoom, where recordings live, editing and AI agents. With when OBS Studio is the better choice.
+- [Scenebot and Camtasia](https://scenebot.dev/scenebot-vs-camtasia.html): Camtasia and Scenebot side by side: where each runs, what it costs, automatic zoom, where recordings live, editing and AI agents. With when Camtasia is the better choice.
+- [Demos that do not go out of date](https://scenebot.dev/blog-demos-that-do-not-go-out-of-date.html): A product demo is out of date the day the interface changes. Scenebot 0.1.4 keeps the steps instead of the video: do it once in a browser, and record it again whenever you want.
+- [A promo video from four small files](https://scenebot.dev/blog-a-promo-video-from-four-small-files.html): How the 45-second Scenebot video was made without opening an editor: four demo files, one command each, and the same command makes it again when the app changes.
 
 ## Source
 
