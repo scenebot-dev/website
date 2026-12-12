@@ -262,13 +262,13 @@ const PAGES = [
       {
         h2: 'Recorded in a browser of its own',
         p: 'A web script is a list of steps: go here, click this, type that, wait for this to show. Scenebot plays them in its own browser window and records only the page, so your desktop, your notifications and your other tabs are never in the video.',
-        points: ['A pointer glides to each target, so the viewer sees where the click is going.', 'Every run starts from a clean profile, with no cookies and no logins of yours: a demo that signs in does it as one of its steps.', 'It uses the Edge or Chrome already on the computer. No browser is downloaded.', 'If a step fails, you are told which one, and the video up to there is kept.'],
+        points: ['A pointer glides to each target, so the viewer sees where the click is going.', 'Every run starts from a clean profile, with no cookies and no logins of yours: a demo that signs in does it as one of its steps.', 'It uses the Edge or Chrome already on the computer. No browser is downloaded.', 'On a phone or a tablet too, upright or on its side: the page is served its mobile layout and tapped instead of clicked, and the video is as sharp as the screen. The small phone is a 1080 x 1920 reel to the pixel.', 'If a step fails, you are told which one, and the video up to there is kept.'],
         media: { img: 'app-editor.png', alt: 'The Scenebot editor on a recorded web form, the camera moved in on the button that was just clicked', caption: 'What a web script leaves: a project, open in the editor.' }
       },
       {
         h2: 'The camera follows every click',
         p: 'A demo recorded by a script starts with auto-zoom on: the camera moves in on each click and typed field, pans between targets that are close together and pulls back when the page scrolls or changes.',
-        points: ['Set how far in and how fast, for the whole video or for one click.', 'Mark clicks with a ripple, a flash or a spot.', 'Put the video on a background with rounded corners and a shadow.', 'Add a voice-over read by a voice of your computer, and titles in fourteen styles.', 'Save the look as a template so every demo of the product matches.'],
+        points: ['Set how far in and how fast, for the whole video or for one click.', 'Mark clicks with a ripple, a flash or a spot.', 'Put the video on a background with rounded corners and a shadow, inside the frame of a phone, a tablet or a browser window.', 'Add a voice-over read by a voice of your computer, and titles in fourteen styles.', 'Save the look as a template so every demo of the product matches.'],
         media: { img: 'export.png', alt: 'The editor with the demo on a blue gradient background and the export menu open', caption: 'The same recording on a background, ready to export.' }
       },
       {
@@ -503,7 +503,7 @@ const PAGES = [
         tools: [
           ['screenshot', 'A still picture of a screen or a window, so the agent can see it.'],
           ['start_recording', 'Starts a recording, and can stop it by itself after a time. Pause, resume and stop have tools too.'],
-          ['run_web_script', 'Plays a list of steps in a browser of its own and records the page.'],
+          ['run_web_script', 'Plays a list of steps in a browser of its own and records the page, as a desktop browser or on a phone or tablet screen.'],
           ['run_desktop_script', 'Plays steps with the real mouse and keyboard, after you approve each run.'],
           ['edit_project', 'Saves an edit: trim, cuts, zoom, titles, subtitles, the frame and who it follows.'],
           ['transcribe_project', 'Transcribes a recording locally; get_transcript returns the timed text, with who seems to speak.'],

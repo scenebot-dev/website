@@ -229,7 +229,7 @@ export function tutorials({ shot }) {
       file: 'tutorial-titles-and-background.html',
       crumb: 'Titles and background',
       title: 'Titles, shapes, background, cover and ending | Scenebot tutorial',
-      description: 'Add titles with a look, arrows and shapes, pictures, music and a voice-over; put the video on a background; begin with a cover and finish with an ending.',
+      description: 'Add titles with a look, arrows and shapes, pictures, music and a voice-over; put the video on a background, in a phone or a browser window; add a cover and an ending.',
       h1: 'Titles, shapes and the background',
       lede: 'Everything laid over the video is an overlay: it has a place, a moment it comes on and a moment it goes. The editor shows it exactly as the export will draw it.',
       says: 'Titles with a look, arrows, pictures, music, a background, a cover and an ending.',
@@ -274,6 +274,26 @@ export function tutorials({ shot }) {
             '<strong>Size</strong> is how much of the frame the video takes, and <strong>Centre</strong> puts it back in the middle.',
             '<strong>Corners</strong> rounds the video\'s corners, and <strong>Shadow</strong> lifts it off the background.'
           ])
+        ],
+        [
+          'A phone, a tablet or a browser window around it',
+          'With the video on a background, <strong>Frame</strong> in the same card draws something around it:',
+          table(
+            ['Frame', 'What is drawn'],
+            [
+              ['<strong>Browser, dots on the left</strong>', 'A window with a title bar above the video: three dots, and an address bar in the middle.'],
+              ['<strong>Browser, buttons on the right</strong>', 'The same window with the address on the left and its three buttons at the far end.'],
+              ['<strong>Phone</strong>', 'The body of a phone, with its buttons on its long sides. It follows the shape of the video, upright or on its side.'],
+              ['<strong>Tablet</strong>', 'A wider edge, with the camera in it.']
+            ]
+          ),
+          list([
+            'The list beside it makes the frame <strong>Dark</strong> or <strong>Light</strong>.',
+            'For a browser, <strong>Address</strong> is what its address bar says. A page recorded by an AI agent starts with its own address there.',
+            'If the frame would not be whole on the picture, the video is made a little smaller and the frame is put in the middle. <strong>Size</strong> still changes it afterwards.',
+            'A phone and a tablet have corners of their own, so <strong>Corners</strong> is off for them.'
+          ]),
+          'The phone and the tablet suit a page recorded on that screen. An agent can record one that way: see <a href="product-demos.html">Product demos</a>.'
         ],
         [
           'A cover and an ending',
