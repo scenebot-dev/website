@@ -272,6 +272,12 @@ const PAGES = [
         media: { img: 'export.png', alt: 'The editor with the demo on a blue gradient background and the export menu open', caption: 'The same recording on a background, ready to export.' }
       },
       {
+        h2: 'In a browser window, or on a phone',
+        p: 'The same steps can be played on a phone or a tablet screen instead of a desktop browser: the page is served its mobile layout and tapped instead of clicked. Either way, the video can sit inside a frame drawn around it.',
+        points: ['Four mobile screens, upright or on their side. The small phone records a 1080 x 1920 video, a reel to the pixel.', 'A browser window with its dots on the left or its buttons on the right, and an address bar that says what you write.', 'The body of a phone or a tablet, dark or light.', 'Mobile recordings have about twenty pictures a second, against thirty for a desktop page.'],
+        media: { img: 'frames.png', alt: 'A made-up web app recorded twice: as a desktop page inside a browser window, and on a phone inside the body of a phone', caption: 'One made-up app, recorded as a desktop page and on a phone, each in its frame.' }
+      },
+      {
         h2: 'When the app changes, make the video again',
         p: 'A demo goes out of date the day the interface changes. Keep the steps, the edit and the export in one file, and Scenebot makes the whole video from it with one command, with no window and nothing to click.',
         points: ['It ends with an exit code and prints the result as JSON, so it fits in a script or a scheduled job on a Windows machine.', 'It only plays web scripts, never your screen: that is what lets it run without asking.', 'The project it makes is in your library like any other, to open and adjust.'],

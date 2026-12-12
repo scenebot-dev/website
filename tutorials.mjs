@@ -278,6 +278,7 @@ export function tutorials({ shot }) {
         [
           'A phone, a tablet or a browser window around it',
           'With the video on a background, <strong>Frame</strong> in the same card draws something around it:',
+          figure(shot('frames', 'A web app inside a browser window frame, and the same app on a phone inside a phone frame'), 'A browser window with dots on the left, and a phone. Both are drawn by Scenebot around the recording.'),
           table(
             ['Frame', 'What is drawn'],
             [
