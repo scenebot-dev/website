@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Your agent</title>
+<!-- A made-up chat with an AI agent, for the promo video. It is nobody's product and answers with fixed lines. -->
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; height: 100vh; display: grid; grid-template-rows: auto 1fr auto; background: #0f1320; color: #e8ebf4; font: 27px/1.45 'Segoe UI', system-ui, sans-serif; }
+  header { padding: 20px 40px; border-bottom: 1px solid #222a3d; color: #9aa3b8; font-size: 21px; }
+  header b { color: #e8ebf4; font-weight: 600; }
+  main { padding: 44px 0; overflow: hidden; }
+  .col { width: 1180px; margin: 0 auto; display: grid; gap: 22px; align-content: start; }
+  .msg { padding: 18px 26px; border-radius: 20px; max-width: 86%; }
+  .me { justify-self: end; background: #2a4fd6; color: #fff; }
+  .agent { justify-self: start; background: #1a2135; border: 1px solid #262f47; }
+  .tool { justify-self: start; display: flex; gap: 10px; align-items: center; padding: 12px 20px; border: 2px dashed #36415f; border-radius: 14px; color: #9aa3b8; font: 21px/1.4 Consolas, monospace; }
+  .tool i { width: 13px; height: 13px; border-radius: 50%; background: #5b8cff; }
+  .tool.ok i { background: #4cd08a; }
+  footer { padding: 20px 0 44px; }
+  .box { width: 1180px; margin: 0 auto; display: flex; gap: 14px; padding: 12px; border: 2px solid #2b3550; border-radius: 22px; background: #151b2c; }
+  #prompt { flex: 1; border: 0; outline: 0; background: transparent; color: inherit; font: inherit; padding: 12px 16px; }
+  #send { border: 0; border-radius: 14px; padding: 12px 28px; background: #2a4fd6; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+</style>
+</head>
+<body>
+<header><b>Your agent</b> &nbsp; connected to Scenebot</header>
+<main><div class="col" id="log"></div></main>
+<footer><div class="box"><input id="prompt" placeholder="Ask for a video" autocomplete="off" /><button id="send">Send</button></div></footer>
+<script>
+const log = document.getElementById('log'), prompt = document.getElementById('prompt')
+const add = (cls, html) => { const d = document.createElement('div'); d.className = cls; d.innerHTML = html; log.append(d); return d }
+const later = (ms) => new Promise((r) => setTimeout(r, ms))
+async function send() {
+  const text = prompt.value.trim()
+  if (!text) return
+  prompt.value = ''
+  add('msg me', text.replace(/</g, '&lt;'))
+  await later(700)
+  add('msg agent', 'I will play it in a browser, record it and edit it.')
+  await later(900)
+  const run = add('tool', '<i></i>run_web_script: 9 steps')
+  await later(1500)
+  run.className = 'tool ok'
+  const edit = add('tool', '<i></i>edit_project: auto-zoom, background, window frame')
+  await later(1200)
+  edit.className = 'tool ok'
+  const out = add('tool', '<i></i>export: mp4')
+  await later(1200)
+  out.className = 'tool ok'
+  add('msg agent', 'Done: create-a-workspace.mp4, 14 seconds.')
+}
+document.getElementById('send').onclick = send
+prompt.onkeydown = (e) => { if (e.key === 'Enter') send() }
+</script>
+</body>
+</html>

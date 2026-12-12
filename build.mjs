@@ -257,7 +257,7 @@ const PAGES = [
     h1: 'Product demos your AI agent records for you.',
     lede: 'Say what to show. Scenebot plays the steps in a browser of its own, moves the camera in on every click and hands back the video. When the interface changes, the same steps make the demo again.',
     also: { href: 'mcp.html', says: 'How an agent connects' },
-    media: { video: 'demo.mp4', poster: 'demo-poster.jpg', width: 1280, height: 720, alt: 'A nine-second demo: a form is filled in to create a workspace, and the camera moves in on each click', caption: 'Made by Scenebot from nine steps, of a made-up app. Nothing in it was edited by hand.' },
+    media: { video: 'promo.mp4', poster: 'promo-poster.jpg', width: 1920, height: 1080, alt: 'A 45-second video in four scenes: an agent is asked for a demo, the demo of a web form with the camera moving in on each click, the same steps on a phone, and the steps kept in the app', caption: 'Four scenes, each recorded and edited by Scenebot from a few steps, of a made-up app and a made-up chat. Only the joins between scenes were made outside it.' },
     sections: [
       {
         h2: 'Recorded in a browser of its own',
