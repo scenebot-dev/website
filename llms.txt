@@ -19,6 +19,7 @@
 - [Titles and background](https://scenebot.dev/tutorial-titles-and-background.html): Add titles with a look, arrows and shapes, pictures, music and a voice-over; put the video on a background, in a phone or a browser window; add a cover and an ending.
 - [Subtitles and cutting by text](https://scenebot.dev/tutorial-subtitles.html): Transcribe on your own computer, correct the subtitles, give them a look, light up each word, cut pauses and fillers, and export an .srt file.
 - [Reels, people and director mode](https://scenebot.dev/tutorial-reels-and-people.html): Give a video another shape, find the people in it and follow who you choose, cut between them in director mode, and find reels in a long video.
+- [Web scripts](https://scenebot.dev/tutorial-web-scripts.html): Do something once on a web page and Scenebot keeps the steps: correct them, then record the video as often as you want, on a desktop or a phone screen.
 - [Export and share](https://scenebot.dev/tutorial-export-and-share.html): Choose where the video is going and export it as MP4 or GIF; upload it to your own bucket with a page to share it, and tell your workflows.
 
 ## Source

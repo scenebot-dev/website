@@ -48,7 +48,7 @@ do it by themselves).
   `assets/demo.json`, of a made-up app (`demo-source/app.html`). `demo-source/make-demo.mjs` is the script that
   served that page, ran Scenebot and took the editor's screenshots; it expects the Scenebot repository beside this
   folder and writes into `assets/`.
-- `assets/shots/*.webp` are made from the PNGs in `demo-source/shots` (their sizes are read from those). `app-*` are screenshots of the real editor on that recording. `frames` is made by `demo-source/make-frames.mjs`: the same made-up app recorded in a window frame and on a phone.
+- `assets/shots/*.webp` are made from the PNGs in `demo-source/shots` (their sizes are read from those). `app-*` are screenshots of the real editor on that recording. `web-scripts` is the Web scripts view of the app in a throwaway profile with two made-up scripts. `frames` is made by `demo-source/make-frames.mjs`: the same made-up app recorded in a window frame and on a phone.
 - `assets/shots/reel.png` and `share.png` show stock footage from Pexels (free to use under the Pexels licence);
   the title, the episode and the transcript in them are made up.
 - `assets/icon.png` is Scenebot's own icon.

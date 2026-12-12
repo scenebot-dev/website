@@ -272,6 +272,12 @@ const PAGES = [
         media: { img: 'export.png', alt: 'The editor with the demo on a blue gradient background and the export menu open', caption: 'The same recording on a background, ready to export.' }
       },
       {
+        h2: 'Or do it once yourself',
+        p: 'The steps do not have to be written. Open Web scripts, record the steps by doing the thing once in a browser Scenebot opens, and they are kept as a script you can correct and record as a video whenever you want.',
+        points: ['What you click, type and scroll becomes steps. No video is made while you do it.', 'What goes in a password field is never read: you keep it encrypted on your computer, or type it each time.', 'Each step can be changed, moved, removed or added to in the window.', 'The <a href="tutorial-web-scripts.html">web scripts tutorial</a> goes through it step by step.'],
+        media: { img: 'web-scripts.png', alt: 'The Web scripts view of Scenebot with the steps of a made-up script: go to, type, a secret, click, wait for, scroll, press', caption: 'The steps of a made-up script, as they are kept and corrected.' }
+      },
+      {
         h2: 'In a browser window, or on a phone',
         p: 'The same steps can be played on a phone or a tablet screen instead of a desktop browser: the page is served its mobile layout and tapped instead of clicked. Either way, the video can sit inside a frame drawn around it.',
         points: ['Four mobile screens, upright or on their side. The small phone records a 1080 x 1920 video, a reel to the pixel.', 'A browser window with its dots on the left or its buttons on the right, and an address bar that says what you write.', 'The body of a phone or a tablet, dark or light.', 'Mobile recordings have about twenty pictures a second, against thirty for a desktop page.'],

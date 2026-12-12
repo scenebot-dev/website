@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Record a web demo by doing it once | Scenebot tutorial</title>
+    <meta name="description" content="Do something once on a web page and Scenebot keeps the steps: correct them, then record the video as often as you want, on a desktop or a phone screen." />
+    <link rel="canonical" href="https://scenebot.dev/tutorial-web-scripts.html" />
+    <meta property="og:site_name" content="Scenebot" />
+    <meta property="og:title" content="Record a web demo by doing it once | Scenebot tutorial" />
+    <meta property="og:description" content="Do something once on a web page and Scenebot keeps the steps: correct them, then record the video as often as you want, on a desktop or a phone screen." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://scenebot.dev/tutorial-web-scripts.html" />
+    <meta property="og:image" content="https://scenebot.dev/assets/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f1f4f9" />
+    <link rel="icon" href="assets/icon.png" />
+    <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="f7b0e318-70bd-424d-a22c-73d31cc3fffa" data-domains="scenebot.dev,www.scenebot.dev"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the content</a>
+
+    <header class="bar" id="bar">
+      <a class="brand" href="index.html" aria-label="Scenebot, home">
+        <img src="assets/icon.png" alt="" width="28" height="28" />
+        <span class="wordmark">Scene<span>bot</span></span>
+      </a>
+      <nav aria-label="Site">
+        <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mega">What it does</button>
+        <a href="mcp.html">Agents</a>
+        <a href="index.html#yours">Privacy</a>
+      </nav>
+      <a class="button small" href="index.html#get">Get Scenebot</a>
+      <div class="mega" id="mega">
+        <div class="mega-group">
+          <p class="mega-title">What you make</p>
+          <ul>
+            <li><a href="product-demos.html"><strong>Product demos</strong><span>Your AI agent records your web app and makes the video again when it changes.</span></a></li>
+            <li><a href="podcast-video-editor.html"><strong>Interviews and podcasts</strong><span>Find the people, follow who you choose, and cut live in director mode.</span></a></li>
+            <li><a href="reels.html"><strong>Reels and shorts</strong><span>Short vertical clips out of a long video, never cut mid-sentence.</span></a></li>
+          </ul>
+        </div>
+        <div class="mega-group">
+          <p class="mega-title">The app</p>
+          <ul>
+            <li><a href="screen-recorder.html"><strong>Screen recorder</strong><span>A screen or a window, with a camera, that notes where you clicked.</span></a></li>
+            <li><a href="video-editor.html"><strong>Video editor</strong><span>Auto-zoom, titles, transitions, subtitles and export. The recording is never changed.</span></a></li>
+            <li><a href="mcp.html"><strong>AI agents (MCP)</strong><span>The tools Claude and other agents get, and what they must ask you first.</span></a></li>
+          </ul>
+        </div>
+        <div class="mega-group">
+          <p class="mega-title">Learn</p>
+          <ul>
+            <li><a href="tutorials.html"><strong>Tutorials</strong><span>Step by step: record, edit, make reels, export and share.</span></a></li>
+            <li><a href="tutorial-webcam.html"><strong>Webcam and its layouts</strong><span>See yourself while you record, then a circle, a split screen or the whole frame.</span></a></li>
+            <li><a href="webhooks.html"><strong>Webhooks</strong><span>Start a workflow when a recording, a transcript or an export is ready.</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <article class="doc wide">
+        <div class="doc-main">
+        <h1>Web scripts</h1>
+        <p class="lede">A web script is the steps of something done on a web page: open it, click here, type there. Scenebot plays them in a browser of its own and records the video. Because the steps are kept, the video can be made again when the page changes.</p>
+        <figure class="lead"><img src="assets/shots/web-scripts.webp" alt="The Web scripts view of Scenebot: two scripts on the left and the eight steps of one of them, with a secret in place of the password" width="1920" height="1233" loading="eager" decoding="async" /></figure>
+        <h2 id="record-the-steps">Record the steps</h2>
+        <ol class="steps"><li>In the main window, click <strong>Web scripts</strong>, then <strong>Record steps</strong>.</li><li>Write the address of the page to start on and choose the screen: a desktop browser, a phone or a tablet.</li><li>Click <strong>Open the browser</strong>. A clean browser opens, signed out of everything.</li><li>Do what the video should show, once. What you click, type and scroll becomes steps; the count goes up in Scenebot as you go.</li><li>Close that browser, or click <strong>Finish</strong>. The script is kept under the name of the page.</li></ol>
+        <p>No video is made while you record steps, and nothing leaves your computer.</p>
+        <h2 id="correct-them">Correct them</h2>
+        <p>Each step is a row: what it does, what on the page it acts on, and the pause after it. Changes are saved as you make them; while a step is incomplete, a line says which one and nothing is saved.</p>
+        <div class="table"><table><thead><tr><th>Step</th><th>What it does</th></tr></thead><tbody><tr><td><strong>Go to</strong></td><td>Opens an address. The first step is always one.</td></tr><tr><td><strong>Click</strong></td><td>Clicks something, or taps it on a mobile screen.</td></tr><tr><td><strong>Type</strong></td><td>Types a text into a field, key by key.</td></tr><tr><td><strong>Press</strong></td><td>Presses a key or a chord: Enter, Tab, Control+A.</td></tr><tr><td><strong>Point at</strong></td><td>Moves the pointer over something, for menus that open that way.</td></tr><tr><td><strong>Scroll</strong></td><td>Scrolls by a number of pixels, or until something is in view.</td></tr><tr><td><strong>Wait</strong></td><td>Waits a fixed time.</td></tr><tr><td><strong>Wait for</strong></td><td>Waits until something appears. Steadier than a fixed wait.</td></tr></tbody></table></div>
+        <p>A step names what it acts on by an id or by what a button says, such as <code>button:has-text("Save")</code>. If a step stops working after the page changes, that is the field to correct.</p>
+        <p>The arrows move a step earlier or later, × takes it out, and <strong>Add a step</strong> puts a new one at the end.</p>
+        <h2 id="passwords-and-other-secrets">Passwords and other secrets</h2>
+        <p>What you type in a password field is never read while recording steps. The step only says that a secret goes there, and its value is in no script and no project.</p>
+        <ul><li><strong>Keep it</strong> stores the value on your computer, encrypted, and the video is recorded without asking.</li><li>Otherwise Scenebot asks for it each time you record the video, and types it into the page only.</li><li>Tick <strong>Secret</strong> on any Type step to treat its text the same way.</li></ul>
+        <p>The browser that plays a script starts signed out, so a script for a page behind a sign-in has to sign in as its first steps.</p>
+        <h2 id="record-the-video">Record the video</h2>
+        <ol class="steps"><li>Choose the screen at the top of the script. The same steps can be recorded on a desktop browser and on a phone.</li><li>Click <strong>Record the video</strong>. The steps are played out of sight; a line shows how far they have got.</li><li>The video opens in the editor as a new project, with every click noted for <a href="tutorial-auto-zoom.html">auto-zoom</a>.</li></ol>
+        <p>Record it again whenever the page changes: the script stays in <strong>Web scripts</strong>.</p>
+        <h2 id="what-is-not-recorded-yet">What is not recorded yet</h2>
+        <p>Choosing in a drop-down list, dragging, uploading a file, menus that open on hover, new tabs and frames inside a page are not noted while you record steps. Add those steps by hand where you can, such as <strong>Point at</strong> for a menu.</p>
+        <p><strong>Copy as JSON</strong> gives the script as an AI agent takes it; see <a href="mcp.html">Scenebot for AI agents</a>. A script with a secret can only be recorded from the app.</p>
+        <nav class="next" aria-label="More tutorials">
+          <a href="tutorial-export-and-share.html"><span>Next</span>Export and share</a>
+          <a href="tutorials.html"><span>All</span>Every tutorial</a>
+          <a href="https://github.com/scenebot-dev/website/releases/latest"><span>Free</span>Download Scenebot for Windows</a>
+        </nav>
+        </div>
+        <aside class="doc-side">
+          <nav aria-label="On this page">
+            <strong>On this page</strong>
+            <a href="#record-the-steps">Record the steps</a>
+            <a href="#correct-them">Correct them</a>
+            <a href="#passwords-and-other-secrets">Passwords and other secrets</a>
+            <a href="#record-the-video">Record the video</a>
+            <a href="#what-is-not-recorded-yet">What is not recorded yet</a>
+          </nav>
+          <nav aria-label="Tutorials">
+            <strong>Tutorials</strong>
+            <a href="tutorial-record-your-screen.html">Record your screen</a>
+            <a href="tutorial-webcam.html">Webcam and its layouts</a>
+            <a href="tutorial-auto-zoom.html">Auto-zoom and clicks</a>
+            <a href="tutorial-trim-and-cut.html">Trim, cut and speed</a>
+            <a href="tutorial-titles-and-background.html">Titles and background</a>
+            <a href="tutorial-subtitles.html">Subtitles and cutting by text</a>
+            <a href="tutorial-reels-and-people.html">Reels, people and director mode</a>
+            <a href="tutorial-web-scripts.html" aria-current="page">Web scripts</a>
+            <a href="tutorial-export-and-share.html">Export and share</a>
+            <a href="webhooks.html">Webhooks</a>
+          </nav>
+        </aside>
+      </article>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-top">
+        <span class="wordmark">Scene<span>bot</span></span>
+        <span>Free software under the AGPL-3.0.</span>
+      </div>
+      <nav class="foot-links" aria-label="All pages">
+        <a href="product-demos.html">Product demos</a>
+        <a href="podcast-video-editor.html">Interviews and podcasts</a>
+        <a href="reels.html">Reels and shorts</a>
+        <a href="screen-recorder.html">Screen recorder</a>
+        <a href="video-editor.html">Video editor</a>
+        <a href="mcp.html">AI agents (MCP)</a>
+        <a href="tutorials.html">Tutorials</a>
+        <a href="tutorial-webcam.html">Webcam and its layouts</a>
+        <a href="webhooks.html">Webhooks</a>
+        <a href="https://github.com/scenebot-dev/website/issues/new">Send feedback</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

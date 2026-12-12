@@ -411,6 +411,72 @@ export function tutorials({ shot }) {
       ]
     },
     {
+      file: 'tutorial-web-scripts.html',
+      crumb: 'Web scripts',
+      title: 'Record a web demo by doing it once | Scenebot tutorial',
+      description: 'Do something once on a web page and Scenebot keeps the steps: correct them, then record the video as often as you want, on a desktop or a phone screen.',
+      h1: 'Web scripts',
+      lede: 'A web script is the steps of something done on a web page: open it, click here, type there. Scenebot plays them in a browser of its own and records the video. Because the steps are kept, the video can be made again when the page changes.',
+      says: 'Do it once in a browser, keep the steps, and record the video whenever you want.',
+      image: ['web-scripts', 'The Web scripts view of Scenebot: two scripts on the left and the eight steps of one of them, with a secret in place of the password'],
+      parts: [
+        [
+          'Record the steps',
+          steps([
+            'In the main window, click <strong>Web scripts</strong>, then <strong>Record steps</strong>.',
+            'Write the address of the page to start on and choose the screen: a desktop browser, a phone or a tablet.',
+            'Click <strong>Open the browser</strong>. A clean browser opens, signed out of everything.',
+            'Do what the video should show, once. What you click, type and scroll becomes steps; the count goes up in Scenebot as you go.',
+            'Close that browser, or click <strong>Finish</strong>. The script is kept under the name of the page.'
+          ]),
+          'No video is made while you record steps, and nothing leaves your computer.'
+        ],
+        [
+          'Correct them',
+          'Each step is a row: what it does, what on the page it acts on, and the pause after it. Changes are saved as you make them; while a step is incomplete, a line says which one and nothing is saved.',
+          table(
+            ['Step', 'What it does'],
+            [
+              ['<strong>Go to</strong>', 'Opens an address. The first step is always one.'],
+              ['<strong>Click</strong>', 'Clicks something, or taps it on a mobile screen.'],
+              ['<strong>Type</strong>', 'Types a text into a field, key by key.'],
+              ['<strong>Press</strong>', 'Presses a key or a chord: Enter, Tab, Control+A.'],
+              ['<strong>Point at</strong>', 'Moves the pointer over something, for menus that open that way.'],
+              ['<strong>Scroll</strong>', 'Scrolls by a number of pixels, or until something is in view.'],
+              ['<strong>Wait</strong>', 'Waits a fixed time.'],
+              ['<strong>Wait for</strong>', 'Waits until something appears. Steadier than a fixed wait.']
+            ]
+          ),
+          'A step names what it acts on by an id or by what a button says, such as <code>button:has-text("Save")</code>. If a step stops working after the page changes, that is the field to correct.',
+          'The arrows move a step earlier or later, × takes it out, and <strong>Add a step</strong> puts a new one at the end.'
+        ],
+        [
+          'Passwords and other secrets',
+          'What you type in a password field is never read while recording steps. The step only says that a secret goes there, and its value is in no script and no project.',
+          list([
+            '<strong>Keep it</strong> stores the value on your computer, encrypted, and the video is recorded without asking.',
+            'Otherwise Scenebot asks for it each time you record the video, and types it into the page only.',
+            'Tick <strong>Secret</strong> on any Type step to treat its text the same way.'
+          ]),
+          'The browser that plays a script starts signed out, so a script for a page behind a sign-in has to sign in as its first steps.'
+        ],
+        [
+          'Record the video',
+          steps([
+            'Choose the screen at the top of the script. The same steps can be recorded on a desktop browser and on a phone.',
+            'Click <strong>Record the video</strong>. The steps are played out of sight; a line shows how far they have got.',
+            'The video opens in the editor as a new project, with every click noted for <a href="tutorial-auto-zoom.html">auto-zoom</a>.'
+          ]),
+          'Record it again whenever the page changes: the script stays in <strong>Web scripts</strong>.'
+        ],
+        [
+          'What is not recorded yet',
+          'Choosing in a drop-down list, dragging, uploading a file, menus that open on hover, new tabs and frames inside a page are not noted while you record steps. Add those steps by hand where you can, such as <strong>Point at</strong> for a menu.',
+          '<strong>Copy as JSON</strong> gives the script as an AI agent takes it; see <a href="mcp.html">Scenebot for AI agents</a>. A script with a secret can only be recorded from the app.'
+        ]
+      ]
+    },
+    {
       file: 'tutorial-export-and-share.html',
       crumb: 'Export and share',
       title: 'Export a video and share it with a link | Scenebot tutorial',
