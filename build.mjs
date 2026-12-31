@@ -387,6 +387,11 @@ const PAGES = [
         media: { img: 'app-editor.png', alt: 'The editor with the camera moved in on a click of a recording', caption: 'The preview follows the camera as the export will.' }
       },
       {
+        h2: 'Several videos on screen at once',
+        p: 'Add the video of another camera or a phone and pick a layout in the Cameras card: the two are on screen together, one over the other in a vertical video, side by side in a wide one. There are layouts for up to six pictures.',
+        points: ['Choose what each part shows, move and zoom its picture, and swap parts.', 'Lines, round corners and a dissolve.', 'The sound stays the one of the recording.']
+      },
+      {
         h2: 'Subtitles made on your computer',
         p: 'What is said is transcribed locally with Whisper: no sound is sent anywhere. Correct the text in a list, split and join lines, and drag them on the timeline.',
         points: ['Drawn plain or in any of the title looks, lighting up each word as it is said.', 'Cut the video from the text: take a line out, or all the long pauses at once.', 'Other languages: an agent can translate the subtitles and save each language with the project.', 'Export them as an SRT or WebVTT file as well.'],
@@ -433,6 +438,11 @@ const PAGES = [
         h2: 'More than one camera',
         p: 'Add the videos of other cameras that filmed the same moment, a second camera or a phone. Scenebot lines each one up with the recording by their sound.',
         points: ['Each camera has a key in director mode and a row on the timeline.', 'Cameras can dissolve into each other instead of cutting.', '"Cut by sound" does the cutting when each camera recorded its own microphone: each shows while its sound is the loudest.', 'A wide camera in a vertical video is cropped around the person it films.']
+      },
+      {
+        h2: 'Several pictures at once',
+        p: 'Six layouts share the screen between the people found, the other cameras and the recording: two, three, one over two, four, five or six. They are a cut like any other, live in director mode or from where the playhead is.',
+        points: ['Click a part to choose what it shows, drag it to place its picture, and swap two parts.', 'Lines with a colour of your own, round corners, and a dissolve in and out.', 'Each part is filled by cropping its picture.', 'An agent can lay them out too.']
       },
       {
         h2: 'What is said, on the video',
